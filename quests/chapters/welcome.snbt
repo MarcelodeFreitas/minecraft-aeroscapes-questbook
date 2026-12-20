@@ -1,103 +1,75 @@
 {
-	default_hide_dependency_lines: false
-	default_quest_shape: ""
 	filename: "welcome"
-	group: ""
-	icon: {
-		components: {
-			"ftbquests:icon": "cas:textures/quest/sky_logo.png"
-		}
-		id: "ftbquests:custom_icon"
-	}
-	id: "714BED084D92B8FB"
-	images: []
-	order_index: 0
-	quest_links: []
+	id: "0215D27F91E7C457"
 	quests: [
 		{
 			dependencies: [
-				"2A373774987EE8AC"
-				"77E8C874897E43DB"
+				"55CCB153EED9552E"
+				"B825DA3D986116D7"
 			]
 			icon: {
-				components: {
-					"ftbquests:icon": "cas:textures/quest/sky_logo.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "aeronautics:aviators_goggles"
 			}
-			icon_scale: 1.3d
-			id: "33CA43DD32CBFF1F"
+			id: "42A2598A22C260F1"
 			rewards: [
 				{
-					id: "22BC1982BCCD2451"
+					id: "BDD16B81EE494FFF"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "A7506FA0F2A1CB0E"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 2
+					id: "D69DA3BE04303B8E"
 					item: {
-						components: {
-							"minecraft:custom_name": "{\"color\":\"#049EA8\",\"italic\":false,\"text\":\"LupinYT\"}"
-							"minecraft:lore": [
-								"{\"color\":\"#0778B0\",\"italic\":false,\"text\":\"Modpack Developer\"}"
-							]
-							"minecraft:profile": {
-								id: [
-									"I;"
-									199678548
-									-1868085786
-									-1836668435
-									141584673
-								]
-								name: "LupinYT"
-								properties: [
-									{
-										name: "textures"
-										signature: "bF1HzhnQHSoDSvD+sJDxzbLyVxpmBy2NJ7ZwhybTSTvBRpGmMiWishH0wD9E+j/cN2X2KpOEXadw4hfiKkylhF9l/QCSct3lYwZRdVNm+vEwjnPZdxUBvnk8AzLgZTZ1wXDPq2+5Jjr5T6nt6wQUie4FCshW1MWSbRW2aaNDHc2G45bIzZCEpIOMNIxSeZeDb9+zkFFgolf6E6XaB9F5lTybh++wz4rvcE0c8DDyXxher/bjMGrEKyOQqJ0e58xlMUm81Um1AaZwe9rGU6JnC2xfGLihgpBB7Dsfz8GqH3AcK1PQQzocuupqCXayLJZf85mul+hzNARSFoBc22+mVlkgI8Zu6g1uIH5ETtEOPJ9vMf6TVs7Tvst4K0pHIvfD8LBzH3zFPBTiFipqN+di+62KasYacyI27Bc1J/VyvikB6q+uorCfnfuELggeuxL2oAS78rrzr+qa7xqD4bzg7osc5qaDk/jnahswuzZ6takk/R//OwToAKlsvpG8dwoycGRwcHSc/xiKSAfPzE/+oq1camc1Fg5egqCZssgqRArz0ztrCTO2XD9ddk5yXoe9jVynt1HdUWZTzw5e/ky0IPGg6S1rfIZvUgCEQN/mtkP7cFHZh7E9AslVAnsXNxkEXc9l5YMxUO6sReGq5Gl3UWd3q1M3hFFZTI8yfnDEN3g="
-										value: "ewogICJ0aW1lc3RhbXAiIDogMTc3OTYzMzYzNjAyMiwKICAicHJvZmlsZUlkIiA6ICIwYmU2ZGE1NDkwYTc0NWU2OTI4NmE5ZWQwODcwNjkyMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJMdXBpbllUIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzc0ODQ1ZGI5Njk3MmZkYzY4OGRkZTNkZDgyNzJkZTgwYmE0YjA4MmJiNjI1NjhjOWUzMDZhY2NlODgzYzZiOTMiCiAgICB9CiAgfQp9"
-									}
-								]
-							}
-							"minecraft:rarity": "epic"
-						}
 						count: 1
-						id: "minecraft:player_head"
+						id: "minecraft:netherite_ingot"
 					}
 					type: "item"
 				}
 				{
-					id: "26961649C89260A2"
+					count: 64
+					id: "796D40A00BA3DACB"
 					item: {
-						components: {
-							"minecraft:custom_name": "{\"color\":\"#A700F5\",\"italic\":false,\"text\":\"GABRIELE_333\"}"
-							"minecraft:lore": [
-								"{\"italic\":false,\"text\":\"Quests Developer\"}"
-							]
-							"minecraft:profile": {
-								id: [
-									"I;"
-									-1173522245
-									-1670361890
-									-2093063134
-									1282665383
-								]
-								name: "GABRIELE_333"
-								properties: [
-									{
-										name: "textures"
-										signature: "qQzQHpQJT/6ly7dWAxwQDqmxXAG+V45fYteP9fGLOrG5rfnfpfXBKt7rGikjcpkPf6iJdMOIgCXkzz4vLSmUGLpvxzFPL6lcmhX0O9x48NcGQYgRRAZ6XA1/C5Um139wdX3FF84oY50kBjqlu7Ml0TYyb5ZXOKuIZSZJHLjsBj5dhcm2yGi1d4YJKE7NNojVyDl2HF34u9lcnmSfWQ11PSfjtwnJXjeXhI2l+YkcnBux9EO/I45/MGu1C1Vdrgnb8W0SzqVmIB0cyrmvj8K++u5LyZn++BTrNdZhgVsnqEb5VvoyV11WaAkM+8eoUfo51T2nEuJ0jn74BF9+kFHCHNuGCTe/gE+KdPyyQ2+pgcxEOxoyWIwBPQPS9uXfBfx+5YKcyCJkr8uFkv16Vm5rGfWueChpWWIzNrDZUGoC6UaiztwqzsbvOEAD4JYslrIajwROjqmJ4kmzvNUUpCTsuRc/o8NGapggsf1JOOTp3nrPqEeaS1tVSzw+JDlNP3Ij9MBRzn70w3tzVHTk0Pxdd/R4POhpLGH4fJwwau38Xve52HAwvF6TLb3Vv0Gw5N075W54ZftlBdhRQOQ5xMMxb6KBwPlzXfETxv+6goL1KEUyk8lOF1JScErEI0nOIbWKBisCB8bZ8Ue8+VUcixzlSO5mQuE8caxd4lW0IxX77G0="
-										value: "ewogICJ0aW1lc3RhbXAiIDogMTc3OTYzMzU4MzU3MSwKICAicHJvZmlsZUlkIiA6ICJiYTBkNzhiYjljNzA0Y2RlODMzZTY0MjI0YzczZWJhNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJHQUJSSUVMRV8zMzMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGExMzZkNWM4ZjI1MGZiZDA3NDU4YTliM2JiYmI0M2I2ODkyMjkxNTViMWRiNzE5Y2I4NzE1YmMxMGVlNGE2NCIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Q5ZDgyYWIxN2ZkOTIwMjJkYmQ0YTg2Y2RlNGMzODJhNzU0MGUxMTdmYWU3YjlhMjg1MzY1ODUwNWE4MDYyNSIKICAgIH0KICB9Cn0="
-									}
-								]
-							}
-							"minecraft:rarity": "epic"
-						}
 						count: 1
-						id: "minecraft:player_head"
+						id: "minecraft:firework_rocket"
 					}
 					type: "item"
+				}
+				{
+					count: 3
+					id: "FFFE4CE79F079E44"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "25D4BBB315AB2F9A"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "410D0AEBE916323D"
+					table_id: 12306768163011796568
+					type: "all_table"
 				}
 			]
-			shape: "square"
-			size: 2.5d
+			shape: "hexagon"
+			size: 3.0d
 			tasks: [
 				{
-					id: "515B72D378D7A437"
+					id: "FC2454D0060CA511"
 					type: "checkmark"
 				}
 			]
@@ -106,170 +78,106 @@
 		}
 		{
 			dependencies: [
-				"58E158C8F2C04BEB"
-				"6887C6B7ED8727B3"
-				"03CB4B44E73A22B3"
-				"7157002074776C07"
-				"2D70F503EA6F2994"
-				"4CD822763FCBF7EF"
-				"705C8ABB2339A5D5"
-				"65715BCC3BF025C1"
-				"3EC84EB6EA2E0FDC"
-				"7EF33147EAB0130A"
-				"4C8DDA689FE8369D"
-				"7E7202497F167C39"
-				"40FB7ECF967AE45A"
-				"0E78B1230C3C72FF"
-				"5DC411437882B19D"
-				"5C6E945F38EA9846"
-				"6BC833A2D916A0DC"
-				"17E782AB29435F2A"
-				"053FDD5AD459D89A"
-				"0D84377B8557480E"
-				"5D745773CEA7E388"
-				"2CF12EE122D19969"
-				"654FBC78D1C3B35D"
-				"0840C62E91BAD7FE"
-				"25B581A958F22442"
-				"500FA9792456C013"
-				"30AE6897560E6C83"
-				"794C0CD2DA500874"
-				"18594A0013B696D4"
-				"5287D9F564797135"
-				"00F44F4FA88A59F9"
-				"74AD9C3B54878FDB"
-				"4058BCBC7493D7BB"
-				"4AA6E52423B4A264"
-				"675A9530C02D7A94"
-				"2F7C30CFCD7A1215"
-				"78E10AA674653EFE"
-				"045FBC3A653F7687"
-				"38EC378844976A93"
-				"20E81D9330FA1564"
-				"6142979F2E5E54E5"
-				"599CBC177D3D745D"
-			]
-			icon: {
-				components: {
-					"ftbquests:icon": "cas:textures/quest/aero/aeronautics.png"
-				}
-				id: "ftbquests:custom_icon"
-			}
-			icon_scale: 1.2d
-			id: "2A373774987EE8AC"
-			shape: "hexagon"
-			size: 1.75d
-			tasks: [
-				{
-					id: "26E8713A130BD1A7"
-					type: "checkmark"
-				}
-			]
-			x: -1.96875d
-			y: -3.0625d
-		}
-		{
-			dependencies: [
-				"22421ABC611185EF"
-				"4A7F96E62A5845C5"
-				"7255FEF2BA0A51A9"
-				"7322A19FDA5B78E1"
-				"6E8C6A4A07957E5A"
-				"76919513DA354DBC"
-				"35639D4A6DDF6FF9"
-				"30A84C6A54BD336E"
-				"4266BF7FCE3B4330"
-				"08AF9A4BF08A3178"
-				"4941F57A0BC50DE6"
-				"38E9C4DB82B1279A"
-				"3DEEF14AE5A86311"
-				"0BBE6CADED48A971"
-				"3C6E18AC535941AB"
-				"5BDBD5D3B766B55C"
-				"4181323BF72047A9"
-				"7C074B5E2A0EAA63"
-				"75E7216AB5411DF6"
-				"0756F9AE5F2C72EF"
-				"46004D01A142777E"
-				"2A1672C12095B77D"
-				"2C1CBD078BDBA583"
-				"5E56F602B8815496"
-				"719218CEA358D540"
-				"1DBA8DD396081924"
-				"23A9A2D399A7BF94"
-				"77538A08DA40D357"
-				"4B976C143EDA4317"
-				"541F19F64E5106E5"
-				"2A404708E175235F"
-				"7E2188DA059C8005"
-				"77C3D285E52CCA0E"
-				"3324850B36696E23"
-				"6350ADB7540C368D"
-				"7917E75BBA3F0614"
-				"732D1A96512F2BFD"
 				"4BB13C80196FD034"
-				"768789FEB6EBB8F8"
-				"22A7A43271207EDE"
-				"075E97B2BB5F93DF"
-				"2CD70FCC8B119D7A"
-				"4E5C6F23628A9982"
-				"53C0234C053BF0CF"
-				"24DDED464AE48E05"
-				"54778BD66812A1CF"
-				"626580DB654F128D"
-				"21B40BEC30B40491"
-				"147FC2959F9FC5F5"
-				"24CFA0022432887E"
-				"13782C30B48A2E4F"
-				"7AAB0FDFAB0979F3"
-				"19754AE8C11A6317"
-				"55CB7F7C1F982DBF"
-				"5C2108BD3DEEB0E6"
-				"61348E2551E8AD6C"
-				"1FDBB75ECD39FB24"
-				"66D9F91519D52482"
-				"1B04A295850D0F00"
-				"5A2450162FD24F7E"
-				"1B65E8BE91A087DA"
-				"4C7CD3858A2BE870"
-				"1D00D782B8F0B6D6"
-				"2E8B8DBE61162084"
-				"62BAE54B507B7A21"
-				"35C37231C1C86294"
-				"21A830CC8DAD6566"
-				"50CE0BD7B0BC4017"
 				"7703F0CA1A8AB6F9"
-				"2F0B0D4401AA455E"
-				"135E27A19B935CD7"
-				"218D2983736284D7"
-				"4512B97451C2221F"
-				"566D6390193DD77D"
-				"018C899D0D27FAF7"
-				"302D29E43E9C9A94"
 				"0E5FC39E6C71A872"
-				"74C6ABAB8291BC3B"
-				"3617DE87C4E1BCB9"
-				"3A2633B6030BBC52"
-				"6D03D3B4D83C1840"
-				"4F38ABDB12AD7680"
-				"7B5DF264A026BBD0"
-				"383D6F1A001A0AEC"
-				"743C84D1D94C5670"
+				"4B976C143EDA4317"
+				"1837076B0EA3C11A"
+				"4266BF7FCE3B4330"
+				"4C7CD3858A2BE870"
 				"6819665DA7028C9E"
 				"53ADE53114671F23"
-				"6A84FC7CC5304E10"
-				"5AFD4912CC8FBBB8"
-				"76CCE7B3F1922436"
-				"632D1A4B5C9F4222"
-				"6CD96328B7567F46"
-				"1837076B0EA3C11A"
-				"177C0E37A35A14F4"
-				"51CCB7ACFD7B45F1"
+				"3324850B36696E23"
 				"45BA5B8A785E1B82"
-				"09BE3D92053AE1F8"
-				"197AB0E07A40512F"
+				"3A2633B6030BBC52"
+				"732D1A96512F2BFD"
+				"5BDBD5D3B766B55C"
+				"54778BD66812A1CF"
+				"2A404708E175235F"
+				"2CD70FCC8B119D7A"
+				"46004D01A142777E"
+				"50CE0BD7B0BC4017"
+				"7322A19FDA5B78E1"
+				"3DEEF14AE5A86311"
+				"7AAB0FDFAB0979F3"
+				"1D00D782B8F0B6D6"
+				"77538A08DA40D357"
+				"768789FEB6EBB8F8"
+				"76CCE7B3F1922436"
+				"6A84FC7CC5304E10"
+				"76919513DA354DBC"
+				"35639D4A6DDF6FF9"
+				"24DDED464AE48E05"
+				"4E5C6F23628A9982"
+				"7B5DF264A026BBD0"
 				"3562111D841CF498"
+				"61348E2551E8AD6C"
+				"0756F9AE5F2C72EF"
+				"13782C30B48A2E4F"
+				"3617DE87C4E1BCB9"
+				"51CCB7ACFD7B45F1"
+				"19754AE8C11A6317"
 				"0EE2E9EB6DC01E34"
+				"197AB0E07A40512F"
+				"4A7F96E62A5845C5"
+				"30A84C6A54BD336E"
+				"75E7216AB5411DF6"
+				"6CD96328B7567F46"
+				"09BE3D92053AE1F8"
+				"7255FEF2BA0A51A9"
+				"21B40BEC30B40491"
+				"2F0B0D4401AA455E"
+				"075E97B2BB5F93DF"
+				"6D03D3B4D83C1840"
+				"23A9A2D399A7BF94"
+				"177C0E37A35A14F4"
+				"7917E75BBA3F0614"
+				"5A2450162FD24F7E"
+				"5AFD4912CC8FBBB8"
+				"4F38ABDB12AD7680"
+				"55CB7F7C1F982DBF"
+				"147FC2959F9FC5F5"
+				"7C074B5E2A0EAA63"
+				"632D1A4B5C9F4222"
+				"21A830CC8DAD6566"
+				"1B04A295850D0F00"
+				"7E2188DA059C8005"
+				"2A1672C12095B77D"
+				"74C6ABAB8291BC3B"
+				"541F19F64E5106E5"
+				"2C1CBD078BDBA583"
+				"018C899D0D27FAF7"
+				"08AF9A4BF08A3178"
+				"135E27A19B935CD7"
+				"38E9C4DB82B1279A"
+				"302D29E43E9C9A94"
+				"383D6F1A001A0AEC"
+				"2E8B8DBE61162084"
+				"566D6390193DD77D"
+				"743C84D1D94C5670"
+				"62BAE54B507B7A21"
+				"1B65E8BE91A087DA"
+				"53C0234C053BF0CF"
+				"6350ADB7540C368D"
+				"24CFA0022432887E"
+				"719218CEA358D540"
+				"4181323BF72047A9"
+				"35C37231C1C86294"
+				"218D2983736284D7"
+				"0BBE6CADED48A971"
+				"5E56F602B8815496"
+				"3C6E18AC535941AB"
+				"77C3D285E52CCA0E"
+				"22A7A43271207EDE"
+				"4941F57A0BC50DE6"
+				"66D9F91519D52482"
+				"4512B97451C2221F"
+				"5C2108BD3DEEB0E6"
+				"6E8C6A4A07957E5A"
+				"1FDBB75ECD39FB24"
+				"1DBA8DD396081924"
+				"22421ABC611185EF"
+				"626580DB654F128D"
 			]
 			icon: {
 				components: {
@@ -277,18 +185,173 @@
 				}
 				id: "ftbquests:custom_icon"
 			}
-			icon_scale: 1.2d
-			id: "77E8C874897E43DB"
+			id: "55CCB153EED9552E"
+			rewards: [
+				{
+					id: "42E708DAFD04100E"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "01BDA2A03C913473"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 8
+					id: "6ADB7FB5D2835EF5"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "8CE99D90965EFDFE"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "9032FB7965C05B55"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "D0C532059E79894D"
+					table_id: 6704950263480445377
+					type: "random"
+				}
+			]
 			shape: "hexagon"
 			size: 1.75d
 			tasks: [
 				{
-					id: "26F26395EF3BD96A"
+					id: "7542A27FCC560815"
 					type: "checkmark"
 				}
 			]
-			x: 1.96875d
-			y: -3.0625d
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"500FA9792456C013"
+				"65715BCC3BF025C1"
+				"6887C6B7ED8727B3"
+				"7E7202497F167C39"
+				"053FDD5AD459D89A"
+				"74AD9C3B54878FDB"
+				"2D70F503EA6F2994"
+				"5287D9F564797135"
+				"4C8DDA689FE8369D"
+				"38EC378844976A93"
+				"5C6E945F38EA9846"
+				"3EC84EB6EA2E0FDC"
+				"794C0CD2DA500874"
+				"4058BCBC7493D7BB"
+				"4CD822763FCBF7EF"
+				"654FBC78D1C3B35D"
+				"00F44F4FA88A59F9"
+				"599CBC177D3D745D"
+				"58E158C8F2C04BEB"
+				"2F7C30CFCD7A1215"
+				"30AE6897560E6C83"
+				"20E81D9330FA1564"
+				"18594A0013B696D4"
+				"0E78B1230C3C72FF"
+				"7157002074776C07"
+				"25B581A958F22442"
+				"6BC833A2D916A0DC"
+				"40FB7ECF967AE45A"
+				"705C8ABB2339A5D5"
+				"0840C62E91BAD7FE"
+				"4AA6E52423B4A264"
+				"6142979F2E5E54E5"
+				"5D745773CEA7E388"
+				"17E782AB29435F2A"
+				"5DC411437882B19D"
+				"2CF12EE122D19969"
+				"03CB4B44E73A22B3"
+				"7EF33147EAB0130A"
+				"675A9530C02D7A94"
+				"045FBC3A653F7687"
+				"0D84377B8557480E"
+				"78E10AA674653EFE"
+				"574C7772730A1CC1"
+				"B9CE85C5A284D6E0"
+				"C4058F320632113D"
+				"874477FFDA223E45"
+				"6E3D443D2716F4B1"
+				"6DCB38C89448B966"
+			]
+			icon: {
+				id: "aeronautics:white_envelope"
+			}
+			id: "B825DA3D986116D7"
+			rewards: [
+				{
+					id: "C7ED2D5A92498BB3"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "FB593D9E7E360E41"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 8
+					id: "BF12746F905B3292"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "23BB8D4788A8A5E2"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "C0BCFD20E4A9CE9E"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "8C78E432B20A25EF"
+					table_id: 8057626479548051970
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "E77E3C98BCE1F8D3"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
 		}
 	]
 }

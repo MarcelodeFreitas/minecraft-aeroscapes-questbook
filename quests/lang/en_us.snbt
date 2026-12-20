@@ -1,4 +1,6 @@
 {
+	chapter.0215D27F91E7C457.chapter_subtitle: "From cobbled tools to the skies — and beyond."
+	chapter.0215D27F91E7C457.title: "&b&lWelcome to Aeroscapes"
 	chapter.0B412E60DD1B129A.title: " Deep Seas"
 	chapter.110A2D82AA29D087.title: "Create Power Loader"
 	chapter.13EC1FC7D05736DB.title: " Create Copycats+"
@@ -36,7 +38,7 @@
 	chapter_group.4790991458FCADEF.title: "&5&l<< Automation >>&r&r"
 	chapter_group.596B51337CD9175E.title: "&3&l<< Decoration >>&r&r"
 	chapter_group.5E938F8E1204DE84.title: "Aeronautics"
-	file.0000000000000001.title: " Create Aeronautics: Skybound"
+	file.0000000000000001.title: "Aeroscapes"
 	quest.0057091087F93369.quest_subtitle: "Decoration Block"
 	quest.00ACD837E30165B3.quest_desc: [
 		"Generates rotational energy from FE. Can act as a peripheral for ComputerCraft. Enables bridging between electrical mods and Create's kinetic systems."
@@ -513,6 +515,7 @@
 	quest.191A2F855396BDCD.quest_desc: [
 		"Automatically refills gadgets and armor that use fuel."
 	]
+	quest.19754AE8C11A6317.title: "Deployer"
 	quest.1978F486110CBC58.quest_desc: [
 		"It works exactly like the standard Large Tire - only the color changes. Craft a Large Tire together with cyan dye to make it."
 	]
@@ -712,6 +715,7 @@
 		""
 		"&l&n&4BUGGED, DON'T CRAFT&r&r&r"
 	]
+	quest.22421ABC611185EF.title: "Full Steam Ahead!"
 	quest.224B05FA6B4DDAC3.quest_subtitle: "Decoration Block"
 	quest.22A7A43271207EDE.quest_desc: [
 		"Create a Train with at least 6 Carriages"
@@ -1045,6 +1049,7 @@
 		"Crush any Netherite item between two Crushing Wheels"
 	]
 	quest.330AEE6657D71B98.title: "Netherite Shard"
+	quest.3324850B36696E23.title: "Iron Sheet"
 	quest.337A6F12AA7787A7.quest_desc: [
 		"It behaves exactly like Levitite. Make it by holding white dye in your offhand while crystallizing Levitite Blend."
 	]
@@ -1154,6 +1159,7 @@
 	]
 	quest.37F5736AE870A237.quest_subtitle: "Controls the rotation of a cannon mount"
 	quest.380EAB5C20B79421.quest_subtitle: "Decoration Block"
+	quest.383D6F1A001A0AEC.title: "Chute"
 	quest.3843E8F66DE41E4A.quest_subtitle: "Decoration Block"
 	quest.384E1F8C7B6B590B.quest_desc: [
 		"The Revolver fires Revolver Rounds from a rotating cylinder, six shots before reloading. It accepts upgrades like long barrels, chamber belts and auto-fire."
@@ -1268,6 +1274,7 @@
 	quest.3DD31828D9BB77F2.quest_desc: [
 		"Crush any Diamond item between two Crushing Wheels"
 	]
+	quest.3DEEF14AE5A86311.title: "Copper Casing"
 	quest.3E26F6522B3D3E58.quest_desc: [
 		"It works exactly like the standard Monstrous Tire - only the color changes. Craft a Monstrous Tire together with green dye to make it."
 	]
@@ -1371,6 +1378,8 @@
 		"A transparent variant of Reactor Casing, for building windows into your reactor while keeping it sealed."
 	]
 	quest.4294F26E8D2BA9CB.quest_subtitle: "See-through reactor wall"
+	quest.42A2598A22C260F1.quest_desc: "Every contraption, every flight, every feast — you have come from cobbled tools to the skies. Claim this node when the whole book stands complete behind you."
+	quest.42A2598A22C260F1.title: "Aeroscapes — The Summit"
 	quest.42A7F6375FDC57BD.quest_desc: [
 		"It behaves exactly like Levitite. Make it by holding black dye in your offhand while crystallizing Levitite Blend."
 	]
@@ -1730,6 +1739,7 @@
 		"Solar panels that capture daylight to generate heat energy."
 	]
 	quest.53839611482E91A6.quest_subtitle: "Generates heat from sunlight"
+	quest.53ADE53114671F23.title: "Copper Sheet"
 	quest.53C002F2ABE538B0.quest_subtitle: "Decoration Block"
 	quest.53C0234C053BF0CF.quest_desc: [
 		"Place a Stock Link to start a new Logistics Network. Right-click a placed Stock Link before placement to share that link’s network. Place the link on a Packager to connect the packager’s connected inventory to the network."
@@ -1762,6 +1772,7 @@
 	quest.546C27255A22817C.quest_desc: [
 		"Enables advanced mobility: Quantum Drive allows short-range teleportation."
 	]
+	quest.54778BD66812A1CF.title: "Fluid Pipe"
 	quest.54E2B7BC6C3019C4.quest_desc: [
 		"Provides directional thrust when powered by Redstone and supplied with FE energy - clean, fuel-free propulsion if you have the electricity to spare."
 	]
@@ -1789,6 +1800,8 @@
 		"Place or destroy blocks around the wand to have it mirror the action to the other side(s). Placing takes the appropriate blocks from the inventory, and destroying spawns all the items at the block destroyed by the player."
 	]
 	quest.55CB7F7C1F982DBF.quest_subtitle: "The Wand Of Symmetry is a helpful building tool that mirrors blocks placed."
+	quest.55CCB153EED9552E.quest_desc: "Master Create's machinery — the foundation of every airship."
+	quest.55CCB153EED9552E.title: "The Industrial Rise"
 	quest.55DBEABEF5174219.quest_desc: [
 		"It adds rocket-style thrusters, wings, burners and fuel systems so you can power and steer your craft with raw thrust."
 	]
@@ -1894,6 +1907,7 @@
 	]
 	quest.5AE426F22CB8BF98.quest_subtitle: "The Joystick Module is a two-axis stick you mount on a console."
 	quest.5AF1979C8EE3249D.quest_subtitle: "Decoration Block"
+	quest.5AFD4912CC8FBBB8.title: "Sturdy Sheet"
 	quest.5B057D497F07981D.quest_subtitle: "Decoration Block"
 	quest.5B20D67059C6ACBD.quest_desc: [
 		"A cylindrical, boiler-shaped block for building the body of steam locomotives. Comes in all sixteen dye colours to match your livery."
@@ -1909,6 +1923,7 @@
 		"A longer barrel for the Revolver, boosting range and accuracy in exchange for slightly slower handling."
 	]
 	quest.5B63F1DDEF9ABFF4.quest_subtitle: "Revolver barrel upgrade"
+	quest.5BDBD5D3B766B55C.title: "Copper Sheet Mastery"
 	quest.5BE34A7DF70B1E7F.quest_subtitle: "Decoration Block"
 	quest.5C2108BD3DEEB0E6.quest_desc: [
 		"The Spout is a block used for filling liquid containers such as bottles or buckets, or crafting with liquids."
@@ -2037,6 +2052,7 @@
 		"Biomass made from organic matter, the intermediate step toward biofuel and solid biomass pellets."
 	]
 	quest.62671BDA7C583957.quest_subtitle: "Compostable fuel base"
+	quest.62BAE54B507B7A21.title: "Storage & Vaults"
 	quest.62DB74C03D100293.quest_subtitle: "Decoration Block"
 	quest.62E16AC3521529A6.quest_desc: [
 		"A shoulder Stock steadies a firearm, reducing recoil and spread for more accurate, controlled fire."
@@ -2149,6 +2165,7 @@
 		"A cylindrical, boiler-shaped block for building the body of steam locomotives. Comes in all sixteen dye colours to match your livery."
 	]
 	quest.680DB44761CE8160.quest_subtitle: "Decorative boiler block"
+	quest.6819665DA7028C9E.title: "Golden Sheet"
 	quest.6832CFEAFA7922E8.quest_desc: [
 		"A device that produces immense stress when powered, halting the network by overstressing it"
 	]
@@ -2197,6 +2214,7 @@
 	quest.6A25B4076E0CC9CD.quest_subtitle: "Marks an area off-limits to your guns"
 	quest.6A2D63867E5FDE2A.quest_subtitle: "Decoration Block"
 	quest.6A6CEE66F2315D7B.quest_subtitle: "Decoration Block"
+	quest.6A84FC7CC5304E10.title: "Brass Ingot"
 	quest.6A891A299CB4627F.quest_desc: [
 		"Power it with redstone and feed it Turpentine through a pipe to push your craft. Its throttle scales with the redstone signal."
 	]
@@ -2249,6 +2267,8 @@
 		"Mount it on a Control Desk to control pitch and roll on two axes. Each direction transmits on its own Redstone Link frequency, with power matching the yoke's movement."
 	]
 	quest.6D770F5E05CB1BF4.quest_subtitle: "The Yoke Module is a mounted aircraft yoke."
+	quest.6DCB38C89448B966.quest_desc: "Self-aiming thrust, steam lift and a hull that shimmers with pearlescent levitite. The trial of a true skyfarer — the sky is yours."
+	quest.6DCB38C89448B966.title: "Skyfarer"
 	quest.6DE61A1D5AEE2153.quest_desc: [
 		"It works exactly like the standard Tire - only the color changes. Craft a Tire together with white dye to make it."
 	]
@@ -2278,6 +2298,8 @@
 		"A decorative panel with a diagonal 'slashed' cut, for adding colour and detail to trains, carriages and stations. Available in all sixteen dye colours."
 	]
 	quest.6E3CE8CCE59764E6.quest_subtitle: "Decorative train panelling"
+	quest.6E3D443D2716F4B1.quest_desc: "Trade the wheel for precision — joystick control for your contraption."
+	quest.6E3D443D2716F4B1.title: "Joystick Controls"
 	quest.6E4549AB2029BB05.quest_subtitle: "Decoration Block"
 	quest.6E4C87C949D196E1.quest_desc: [
 		"Crush a Feather or any Arror between two Crushing Wheels"
@@ -2369,6 +2391,7 @@
 		"A decorative panel with a diagonal 'slashed' cut, for adding colour and detail to trains, carriages and stations. Available in all sixteen dye colours."
 	]
 	quest.723479C71262BA85.quest_subtitle: "Decorative train panelling"
+	quest.7255FEF2BA0A51A9.title: "Cuckoo Clock"
 	quest.727968EAA2864242.quest_desc: [
 		"Right click a Ghast with an empty Chunk Loader to capture it."
 	]
@@ -2454,6 +2477,7 @@
 	quest.7540DDBD4DB959BD.quest_subtitle: "Decoration Block"
 	quest.756E05D2EDB0D69E.quest_subtitle: "Decoration Block"
 	quest.75DDDB65930D90BB.quest_subtitle: "Decoration Block"
+	quest.75E7216AB5411DF6.title: "Mechanical Saw"
 	quest.763A7822DE6E05FA.quest_desc: [
 		""
 		"[ { \"text\": \"Create Big Cannons\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1C33870BEE8D21BA\" } } ]"
@@ -2485,6 +2509,7 @@
 	]
 	quest.76919513DA354DBC.quest_subtitle: "The Gearbox is a block used to transfer Rotational power in 4 directions, either horizontally or vertically."
 	quest.769EFC34C1F05AFC.quest_subtitle: "Decoration Block"
+	quest.76CCE7B3F1922436.title: "Mechanical Mixer"
 	quest.76CF45AA7A6A107E.quest_desc: [
 		"Standard Revolver Rounds for everyday use, plus Piercing Rounds that punch through armour and tougher foes."
 	]
@@ -2574,6 +2599,7 @@
 	quest.7AAB0FDFAB0979F3.quest_subtitle: "The Steam Whistle is a musical block activated by redstone."
 	quest.7B1ED64FF75CBD29.quest_subtitle: "Decoration Block"
 	quest.7B58F7BBFA93F655.quest_subtitle: "Decoration Block"
+	quest.7B5DF264A026BBD0.title: "Adjustable Chain Gearshift"
 	quest.7B6E46D719CFB570.quest_desc: [
 		"An empty spool for handling wires. Right-click two linked connectors to remove their wire and wind it back up."
 	]
@@ -2676,8 +2702,19 @@
 		"The Gyroscope works to keep a contraption level and stable, resisting unwanted roll and pitch. Engineer's goggles show its current stability."
 	]
 	quest.7FEAE5D507495637.quest_subtitle: "Automatic stabiliser block"
+	quest.874477FFDA223E45.quest_desc: "Keep your craft level without constant input — a real stabiliser gyroscope."
+	quest.874477FFDA223E45.title: "Gyroscope Stabilizer"
+	quest.B825DA3D986116D7.quest_desc: "Goggles on, envelopes rigged — your first lift above the world."
+	quest.B825DA3D986116D7.title: "Ready for Takeoff"
+	quest.B9CE85C5A284D6E0.quest_desc: "Levitite blend, crystallised to perfection — it shimmers with an inner light."
+	quest.B9CE85C5A284D6E0.title: "Pearlescent Levitite"
+	quest.C4058F320632113D.quest_desc: "Envelope, thrust, burner and controls — assemble it all, fill the envelope with hot air, and leave the ground behind."
+	quest.C4058F320632113D.title: "First Airship"
 	reward_table.1C864F8974DFE8F8.title: "aero1"
 	reward_table.6FD270978E3E3202.title: "aero2"
+	reward_table.730F0C26F53B2C46.title: "Milestone Cache"
+	reward_table.AACA6C70B1679E58.title: "Skyfarer's Hoard"
+	reward_table.DFC07267BFC3FBD3.title: "First Flight Cache"
 	task.00441F698C2E9A69.title: "Cast Moulds"
 	task.00B5E7E814AA1B4F.title: "Copper Paradise"
 	task.061E968A108A88CE.title: "Create: Steam 'n' Rails"
@@ -2751,33 +2788,4 @@
 	task.7CAA5B0E921FB343.title: "Create Crafts \\& Additions"
 	task.7D878EBBF469DCB7.title: "Create Trading Floor"
 	task.7F43FE813AEAA882.title: "Create: Propulsion"
-	quest.6819665DA7028C9E.title: "Golden Sheet"
-	quest.53ADE53114671F23.title: "Copper Sheet"
-	quest.3324850B36696E23.title: "Iron Sheet"
-	quest.5BDBD5D3B766B55C.title: "Copper Sheet Mastery"
-	quest.54778BD66812A1CF.title: "Fluid Pipe"
-	quest.3DEEF14AE5A86311.title: "Copper Casing"
-	quest.76CCE7B3F1922436.title: "Mechanical Mixer"
-	quest.6A84FC7CC5304E10.title: "Brass Ingot"
-	quest.7B5DF264A026BBD0.title: "Adjustable Chain Gearshift"
-	quest.19754AE8C11A6317.title: "Deployer"
-	quest.75E7216AB5411DF6.title: "Mechanical Saw"
-	quest.7255FEF2BA0A51A9.title: "Cuckoo Clock"
-	quest.5AFD4912CC8FBBB8.title: "Sturdy Sheet"
-	quest.383D6F1A001A0AEC.title: "Chute"
-	quest.62BAE54B507B7A21.title: "Storage & Vaults"
-	quest.22421ABC611185EF.title: "Full Steam Ahead!"
-	quest.B9CE85C5A284D6E0.title: "Pearlescent Levitite"
-	quest.B9CE85C5A284D6E0.quest_desc: "Levitite blend, crystallised to perfection — it shimmers with an inner light."
-	quest.C4058F320632113D.title: "First Airship"
-	quest.C4058F320632113D.quest_desc: "Envelope, thrust, burner and controls — assemble it all, fill the envelope with hot air, and leave the ground behind."
-	quest.874477FFDA223E45.title: "Gyroscope Stabilizer"
-	quest.874477FFDA223E45.quest_desc: "Keep your craft level without constant input — a real stabiliser gyroscope."
-	quest.6E3D443D2716F4B1.title: "Joystick Controls"
-	quest.6E3D443D2716F4B1.quest_desc: "Trade the wheel for precision — joystick control for your contraption."
-	quest.6DCB38C89448B966.title: "Skyfarer"
-	quest.6DCB38C89448B966.quest_desc: "Self-aiming thrust, steam lift and a hull that shimmers with pearlescent levitite. The trial of a true skyfarer — the sky is yours."
-	reward_table.730F0C26F53B2C46.title: "Milestone Cache"
-	reward_table.DFC07267BFC3FBD3.title: "First Flight Cache"
-	reward_table.AACA6C70B1679E58.title: "Skyfarer's Hoard"
 }
