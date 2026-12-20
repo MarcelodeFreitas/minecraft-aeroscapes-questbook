@@ -1,0 +1,1682 @@
+{
+	filename: "food"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "851D2140B483B721"
+	order_index: 3
+	quests: [
+		{
+			id: "5238379F5F9EA720"
+			rewards: [
+				{
+					id: "CF18AE7098F13393"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "742BA596822E73E0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 8
+					id: "C0101570EEA7F6D8"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "43327A562A26493E"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0E1165E573CC4D00"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage_seeds"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "363E14129D4CCAFA"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "E2C0BDD9EEB081B4"
+					item: {
+						count: 4
+						id: "farmersdelight:cabbage_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"5238379F5F9EA720"
+			]
+			id: "020CA82C50CE8A28"
+			rewards: [
+				{
+					id: "0E6D3AFF3F7E5555"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "C92E243D84AA0B76"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 6
+					id: "77039D65B6EC7F75"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "B38B14408ACA8243"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "E0EB3684050C171C"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato_seeds"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1452EBAA243BCFCB"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "794F99DA7795D491"
+					item: {
+						count: 2
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+			]
+			x: -12.0d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"020CA82C50CE8A28"
+			]
+			id: "9B61CAB9AA0EE6B2"
+			rewards: [
+				{
+					id: "1E1FB30180CB99A3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "ED9B609B5F032511"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 6
+					id: "1FDEA831FF198A8D"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "96557A6254030075"
+					item: {
+						count: 1
+						id: "croptopia:strawberry"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "57C92031BFCAEF58"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "FD10118CD0D9E3AB"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "CB564914AA4A698B"
+					item: {
+						count: 8
+						id: "farmersdelight:cabbage"
+					}
+					type: "item"
+				}
+			]
+			x: -17.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"020CA82C50CE8A28"
+			]
+			id: "77CA07D190599F71"
+			rewards: [
+				{
+					id: "61EAB9B7EBA5886E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "81BBB88619582BCC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "CFFD128418D20960"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "B4012B259F75A8D7"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0B32DD9DEA0880D6"
+					item: {
+						count: 1
+						id: "croptopia:rice"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "C45214C8A61EE436"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "48D3C639C5127EA1"
+					item: {
+						count: 8
+						id: "farmersdelight:tomato"
+					}
+					type: "item"
+				}
+			]
+			x: -12.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"020CA82C50CE8A28"
+			]
+			id: "3BCB94CABFE322BA"
+			rewards: [
+				{
+					id: "BA18873085BC4BAE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1F3551D424CF96DF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "4692CDB1595AD963"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "AB889A698B7330EB"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5D0BD5FC5A3AF239"
+					item: {
+						count: 1
+						id: "croptopia:strawberry"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F3D46589C0AF7C6"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "522998ABF422FBAD"
+					item: {
+						count: 8
+						id: "croptopia:rice"
+					}
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"9B61CAB9AA0EE6B2"
+			]
+			id: "5D59BF92887ED8EB"
+			rewards: [
+				{
+					id: "6EA15393480734BF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "CAA3612196DCCEF2"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "8C1F06100CE1AFF1"
+					item: {
+						count: 1
+						id: "cratedelight:apple_crate"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "03E637BE141E2185"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4A0AC3BDC0B51AB3"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "9B547EB6389318B1"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "18CB95BB6410CCB1"
+					item: {
+						count: 2
+						id: "farmersdelight:tomato_crate"
+					}
+					type: "item"
+				}
+			]
+			x: -17.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"3BCB94CABFE322BA"
+			]
+			id: "25D4F7C23E66096C"
+			rewards: [
+				{
+					id: "7092A3EFC28709F3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5630E208E62AFBE6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "53DD4C2CA2CD1921"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "B6D89AF4702F9B99"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "8D1E5E9BBA30E254"
+					item: {
+						count: 1
+						id: "croptopia:rice"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "D3B8A7BD1749F3D3"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5D07C69B1B4A267C"
+					item: {
+						count: 8
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"5D59BF92887ED8EB"
+				"25D4F7C23E66096C"
+			]
+			icon: {
+				id: "farmersdelight:basket"
+			}
+			id: "3E38F5D44EA5F2DF"
+			rewards: [
+				{
+					id: "38CC3C5CE67F1BA6"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "39CCBD517D828DE0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
+					id: "A2014D259E498E74"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 12
+					id: "FE3D5BD34F9F5940"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6830ADAB85AE0B29"
+					item: {
+						count: 1
+						id: "farmersdelight:apple_pie"
+					}
+					type: "item"
+				}
+				{
+					count: 12
+					id: "7D0269AAAA02AAD5"
+					item: {
+						count: 1
+						id: "croptopia:strawberry"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "D0CC21F300338886"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3A38E19087535ADB"
+					type: "checkmark"
+				}
+			]
+			x: -12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"5238379F5F9EA720"
+			]
+			id: "944B7FF1DCA61756"
+			rewards: [
+				{
+					id: "9E8122CC624EE7E1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5ECD51B3C2741DB8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 6
+					id: "499A0D2864397A43"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "D600BB723A47BA66"
+					item: {
+						count: 1
+						id: "farmersdelight:wheat_dough"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "D086BE8CA5CF9089"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E710D9554A8DEBC2"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7F4DC983E893885B"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"944B7FF1DCA61756"
+			]
+			id: "494762ECC0A8AD8B"
+			rewards: [
+				{
+					id: "5242B7A1060DFA64"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3719899F1A2D64E8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "6A31D78A069F601E"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "24421FDE53E73F23"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_patty"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "BB27AD63C0F2CBAC"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0EF911A3831AE9EA"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "163B7C65BAEB3996"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"944B7FF1DCA61756"
+			]
+			id: "6E211CB8398FF06F"
+			rewards: [
+				{
+					id: "8364FF2BBF1B8C89"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "D76A9E03C6FDD271"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "3E6789839AEE5A3B"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "57D550C33075865A"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "D97465202F57944B"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0AD98F62D7710861"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7FA9C29A26478380"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"944B7FF1DCA61756"
+			]
+			id: "08929678CC6FF2E9"
+			rewards: [
+				{
+					id: "FAB41A7EEC72CC58"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "F09D3EBAA4D18B5B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "46BBCCA4BCB31318"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "62FAAF1EB8D05D51"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "29F914B8383E2E61"
+					item: {
+						count: 1
+						id: "farmersdelight:hot_cocoa"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6DBF88F4B53EA602"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "9F8F0845D9B75E13"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"494762ECC0A8AD8B"
+			]
+			id: "4CDC3999D9316A90"
+			rewards: [
+				{
+					id: "BE8182954057CACA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "FB074A95F1456C29"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "13F44F7D003B6155"
+					item: {
+						count: 1
+						id: "farmersdelight:chocolate_pie"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "C42C62A294A93619"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "E496578B54178225"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0F2E94264B39C0F1"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "55D9675608203955"
+					item: {
+						count: 2
+						id: "farmersdelight:apple_pie"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"6E211CB8398FF06F"
+				"08929678CC6FF2E9"
+			]
+			id: "6C806D3DFE3E3CA4"
+			rewards: [
+				{
+					id: "A0260CA948402879"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4B469D1A71EAA688"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 4
+					id: "4409EDE66BCB2E81"
+					item: {
+						count: 1
+						id: "farmersdelight:dumplings"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7912D71E734BC14A"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "BD74C03891EF095B"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "218BFEC14D7B45C6"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "A54CC9A28D522E12"
+					item: {
+						count: 1
+						id: "farmersdelight:ratatouille"
+					}
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"4CDC3999D9316A90"
+				"6C806D3DFE3E3CA4"
+			]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "F60B5394BA33B1E2"
+			rewards: [
+				{
+					id: "62C105D40E30DA59"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "2209E3FB2B7A09FC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
+					id: "BFD81F521AF21AD8"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "D82C57B4E65A32B9"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2BA460AB67C55C7A"
+					item: {
+						count: 1
+						id: "farmersdelight:apple_pie"
+					}
+					type: "item"
+				}
+				{
+					count: 12
+					id: "2D8339359DFBC199"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "B7EABC39D48B7071"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "7B1ADC9CC0620DE2"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"5238379F5F9EA720"
+			]
+			id: "ACFE9222BE697601"
+			rewards: [
+				{
+					id: "209D027416B4A06A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "D4904829D79A44A7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 8
+					id: "EE5ABF6E1EDC2D43"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "8932078C340C6E9F"
+					item: {
+						count: 1
+						id: "croptopia:blueberry"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "215F982D62E8471F"
+					item: {
+						count: 1
+						id: "farmersdelight:mixed_salad"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E25BA2FFB9BE76C1"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "93A1203FCFB3C37C"
+					item: {
+						count: 8
+						id: "farmersdelight:wild_onions"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"ACFE9222BE697601"
+			]
+			id: "C39107D041C556BF"
+			rewards: [
+				{
+					id: "F915DA6E45DE9C04"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "F5CCDA6E3EEF4882"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 6
+					id: "38259573A3B0352E"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "FE3A214911299289"
+					item: {
+						count: 1
+						id: "croptopia:blackberry"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "23E9ABE26443E448"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "CAE7E8CE1ECE237C"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "EF14BB9C4445A258"
+					item: {
+						count: 8
+						id: "croptopia:blueberry"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"ACFE9222BE697601"
+			]
+			id: "4F7B3C3E2146D276"
+			rewards: [
+				{
+					id: "F83369F1ECA33127"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "8166FEA36D44B4AF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "05F47E2AA19431F6"
+					item: {
+						count: 1
+						id: "croptopia:mango"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "A477630BBC2E161E"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "FC196A682BBB5EBB"
+					item: {
+						count: 1
+						id: "croptopia:kiwi"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3EF80F4B91EB77F7"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1336BD5CA0997FDF"
+					item: {
+						count: 2
+						id: "croptopia:dragonfruit"
+					}
+					type: "item"
+				}
+				{
+					id: "0F1C08D449C149BF"
+					item: {
+						count: 2
+						id: "croptopia:starfruit"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"ACFE9222BE697601"
+			]
+			id: "9F53B8B6BA4318AF"
+			rewards: [
+				{
+					id: "47E7119315BDDFE2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1D3D5BE96EDE938B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "1057BDAED501656A"
+					item: {
+						count: 1
+						id: "croptopia:pepper"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "12B4C44B00A27071"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "582983D3ACAE795D"
+					item: {
+						count: 1
+						id: "croptopia:cinnamon"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "EBFE8B0983E8D65A"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "8344D4FED023AAAD"
+					item: {
+						count: 4
+						id: "croptopia:ginger"
+					}
+					type: "item"
+				}
+				{
+					id: "7FF87B4ECD796F17"
+					item: {
+						count: 4
+						id: "croptopia:turmeric"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"C39107D041C556BF"
+			]
+			id: "0C7B96E7E5A58789"
+			rewards: [
+				{
+					id: "5E94CD31CF17CFFB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "C73B1E42F8A6A017"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 6
+					id: "81514464AA418398"
+					item: {
+						count: 1
+						id: "croptopia:cooked_shrimp"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "865559A4581729D0"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "84B6746E726EEB56"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "C2969B48449F7AC8"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "E8F63B8F6D3FA635"
+					item: {
+						count: 4
+						id: "croptopia:clam"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"4F7B3C3E2146D276"
+				"9F53B8B6BA4318AF"
+			]
+			id: "8F28746255EFDDD7"
+			rewards: [
+				{
+					id: "5F9CB252BBD40135"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "D60BD87D35EBD2BD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "EB7F84334C0C6559"
+					item: {
+						count: 1
+						id: "croptopia:chocolate"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "732F83A4925BF72F"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "65044AEA9FB0BA93"
+					item: {
+						count: 1
+						id: "farmersdelight:honey_cookie"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "C75F6937E205EBBE"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1F0D8FFBED68B97D"
+					item: {
+						count: 2
+						id: "croptopia:vanilla"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"0C7B96E7E5A58789"
+				"8F28746255EFDDD7"
+			]
+			icon: {
+				id: "croptopia:trail_mix"
+			}
+			id: "0F6B4EEE7A4C1482"
+			rewards: [
+				{
+					id: "D22D24AD21F63304"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "27AEF37521857FA4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
+					id: "A339ED43B75C00D1"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 12
+					id: "2E52DCD62D6EFE97"
+					item: {
+						count: 1
+						id: "croptopia:strawberry"
+					}
+					type: "item"
+				}
+				{
+					count: 12
+					id: "4A2CCE3745F5F183"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "696EB03ED0057282"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "CC2303A6475ECD95"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "8BED10ED974EA196"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: [
+				"3E38F5D44EA5F2DF"
+				"0F6B4EEE7A4C1482"
+			]
+			icon: {
+				id: "farmersdelight:roast_chicken_block"
+			}
+			id: "69DBDC1E388A3B14"
+			rewards: [
+				{
+					id: "735EDA2818F4787E"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "54DAC381CFFCBE14"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 3
+					id: "B8CE7A0A753F9FED"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "EDF135A50CC1E2FB"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "E7E47D6EAC8CD817"
+					item: {
+						count: 1
+						id: "farmersdelight:roast_chicken"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "A987FD22F37C651C"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "9A14C1AE51BA2DB1"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "91D34441444D5C49"
+					type: "checkmark"
+				}
+				{
+					id: "C7C7DE3539ABA5D7"
+					item: {
+						count: 1
+						id: "farmersdelight:roast_chicken_block"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"F60B5394BA33B1E2"
+				"0F6B4EEE7A4C1482"
+			]
+			icon: {
+				id: "croptopia:beef_wellington"
+			}
+			id: "DE0A562B09E5E898"
+			rewards: [
+				{
+					id: "A4C2F290ED8DB852"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "40E69040BAF414B0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 4
+					id: "9F20348554E5D4A0"
+					item: {
+						count: 1
+						id: "croptopia:cheeseburger"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6ABBE352CE605A2D"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1CCC31C34BC08F6B"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "8C81120BD4C7A4E4"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "F71853515B294456"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "C84C31337E3C96C5"
+					type: "checkmark"
+				}
+				{
+					id: "5921235D30464F94"
+					item: {
+						count: 1
+						id: "croptopia:beef_wellington"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"69DBDC1E388A3B14"
+				"DE0A562B09E5E898"
+			]
+			icon: {
+				id: "farmersdelight:stove"
+			}
+			id: "C5150DE0B9887B66"
+			rewards: [
+				{
+					id: "878A748156284EA7"
+					type: "xp"
+					xp: 750
+				}
+				{
+					id: "36617F982F84FAE0"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 5
+					id: "BCB919467AF79FDC"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "109F5653020A7181"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "D585B64305F2A234"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "A3B5FCB269A24D2C"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0E74CD58D2677969"
+					table_id: 17669214233100642929
+					type: "all_table"
+				}
+			]
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [
+				{
+					id: "4B4BE6EF929A24FC"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -17.0d
+		}
+	]
+}

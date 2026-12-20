@@ -32,6 +32,8 @@
 	chapter.714BED084D92B8FB.title: " &f&lWelcome&r&r"
 	chapter.765D19CDE84B954C.title: " Dyeable Components"
 	chapter.77B2D3017F9DB340.title: " Create Big Cannons"
+	chapter.851D2140B483B721.chapter_subtitle: "Till, forage, cook — the belly of Aeroscapes runs on it."
+	chapter.851D2140B483B721.title: "From Soil to Table"
 	chapter_group.016E7930A18C22D6.title: "&2&l<< Utilities >>&r&r"
 	chapter_group.08CADA7F85FE76B1.title: "Create"
 	chapter_group.367054A999B2DC54.title: "&l<< General >>&r"
@@ -65,6 +67,8 @@
 	quest.01B852D1F40D9E4B.quest_desc: [
 		"A dense, heavy stone used as a basic mortar round. Crude but effective for lobbing at enemies over walls."
 	]
+	quest.020CA82C50CE8A28.quest_desc: "Rich soil doubles your harvest chances. Make some."
+	quest.020CA82C50CE8A28.title: "Tilled Earth"
 	quest.021AF20A6B63F0B0.quest_subtitle: "Decoration Block"
 	quest.0251560FBD2D0D1B.quest_desc: [
 		"Right-click to grab it: mouse movement tilts the stick and each direction transmits on its own Redstone Link frequency, with power scaling with tilt. Press ESC to release. Sneak-right-click opens its configuration, and a redstone signal locks the current tilt in place."
@@ -181,6 +185,7 @@
 	]
 	quest.0840C62E91BAD7FE.quest_subtitle: "Keyboard for Redstone Link frequencies"
 	quest.0862532B03A09F0A.quest_subtitle: "Decoration Block"
+	quest.08929678CC6FF2E9.title: "Stove Heart"
 	quest.0899F1A317DE5D5C.quest_desc: [
 		"It lets a submarine float and can be filled with water using a Ballast Vent. Its capacity can be checked with Create's Engineer's Goggles."
 	]
@@ -254,6 +259,7 @@
 	]
 	quest.0BBE6CADED48A971.quest_subtitle: "A Stock Ticker is used to request items from a Logistics Network."
 	quest.0C23D806E2E32342.quest_subtitle: "Decoration Block"
+	quest.0C7B96E7E5A58789.title: "Fishing Hut"
 	quest.0C84748F861F2036.quest_desc: [
 		"A control stick that takes over your mouse to tilt on two axes and transmits on configurable Redstone Link frequencies - the natural way to hand-fly an aircraft."
 	]
@@ -324,6 +330,8 @@
 	quest.0EE2E9EB6DC01E34.quest_subtitle: "The Precision Mechanism is one of many Crafting Components."
 	quest.0F350D71442844CC.quest_subtitle: "Decoration Block"
 	quest.0F38A68481CF104F.quest_subtitle: "Decoration Block"
+	quest.0F6B4EEE7A4C1482.quest_desc: "Berries, spice, shell and sweet — the wild larder is open."
+	quest.0F6B4EEE7A4C1482.title: "Forager's Satchel"
 	quest.0FEE05D17B88BAA0.quest_subtitle: "Decoration Block"
 	quest.1017233885BB0793.quest_desc: [
 		"Using brass you are able to upgrade your copper backtank to a jetpack, using the pressurized air inside to propel yourself through the air."
@@ -775,6 +783,7 @@
 		"The Optical Sensor fires its own beam and emits a Redstone signal when a block obstructs it, with strength based on how close that block is - handy as an altimeter or proximity sensor."
 	]
 	quest.25B581A958F22442.quest_subtitle: "Detects blocks in its line of sight"
+	quest.25D4F7C23E66096C.title: "Compost Works"
 	quest.25F85A44A7263CE2.quest_subtitle: "Decoration Block"
 	quest.261ABBDC3DABD8B3.quest_desc: [
 		"A clutch that is only coupled if the input spins in the correct direction as configured"
@@ -1233,6 +1242,7 @@
 	quest.3B73F2EBCCD1884C.quest_desc: [
 		"Automatically refills gadgets and armor that use water."
 	]
+	quest.3BCB94CABFE322BA.title: "Rice Paddies"
 	quest.3BEDE46A6B0D3C28.quest_desc: [
 		"It works exactly like the standard Tire - only the color changes. Craft a Tire together with purple dye to make it."
 	]
@@ -1280,6 +1290,8 @@
 	]
 	quest.3E26F6522B3D3E58.quest_subtitle: "A Green-dyed Monstrous Tire."
 	quest.3E2F2B5AC8E36B91.quest_subtitle: "Decoration Block"
+	quest.3E38F5D44EA5F2DF.quest_desc: "Fields full, crates stacked, compost turning — the garden is yours."
+	quest.3E38F5D44EA5F2DF.title: "Green Thumbs"
 	quest.3E68A212BCC5641E.quest_desc: [
 		"It works exactly like the standard Large Tire - only the color changes. Craft a Large Tire together with green dye to make it."
 	]
@@ -1541,6 +1553,7 @@
 	quest.4941F57A0BC50DE6.quest_desc: [
 		"Leave a Train Seat over 5000 blocks away from where you started travelling"
 	]
+	quest.494762ECC0A8AD8B.title: "Cooking Pot"
 	quest.495C3C490E5F0C1F.quest_desc: [
 		"Drives a submarine through the water when spun. Excellent underwater, but useless out in the open air."
 	]
@@ -1632,6 +1645,7 @@
 		"Outputs a Redstone signal based on its speed, emitted away from the direction of motion. Set the speed for maximum signal in its value box."
 	]
 	quest.4CD822763FCBF7EF.quest_subtitle: "Reads how fast you're moving"
+	quest.4CDC3999D9316A90.title: "Taste Test"
 	quest.4D927A321278CF28.quest_desc: [
 		"A machine that extracts infinite underground ores when placed within a chunk that contains a vein. It must be fitted with a mechanical drill and powered with at least 30 RPM of rotational force (higher speeds increase production rate). The extracted raw ores are output using funnels and the machine auto‑stops at 16 internal units."
 	]
@@ -1674,6 +1688,7 @@
 	quest.4F3D30ADFE877038.quest_desc: [
 		"[ { \"text\": \"Create\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"4BB13C80196FD034\" } } ]"
 	]
+	quest.4F7B3C3E2146D276.title: "Exotic Fruits"
 	quest.4F99F8D62C2E9D33.quest_subtitle: "Decoration Block"
 	quest.4FCCEB8B6A6AA643.quest_desc: [
 		"Stores a small charge of energy - a core ingredient in electric motors, alternators and other powered machines."
@@ -1718,6 +1733,8 @@
 	]
 	quest.51CCB7ACFD7B45F1.quest_subtitle: "Brass Casings are used in more advanced machines."
 	quest.51D077F9C830AA69.quest_subtitle: "Decoration Block"
+	quest.5238379F5F9EA720.quest_desc: "Every feast begins with a seed. Start a farm and the table follows."
+	quest.5238379F5F9EA720.title: "First Seeds"
 	quest.525B3ED31D6C1C95.quest_subtitle: "Decoration Block"
 	quest.5287D9F564797135.quest_desc: [
 		"Generates thrust when spun and automatically pitches along one axis to try to face upwards. Right-click with a Wrench to reverse the direction it pushes."
@@ -1957,6 +1974,7 @@
 		"When provided with heat from below a Stirling Engine will start to slowly rotate."
 	]
 	quest.5D0B237AC1C177CA.quest_subtitle: "Turns heat into rotation"
+	quest.5D59BF92887ED8EB.title: "Crate Loading"
 	quest.5D745773CEA7E388.quest_desc: [
 		"The Rock Cutting Wheel chews through stone. A Borehead bearing needs at least one to dig - the foundation of mechanical tunnel-boring machines."
 	]
@@ -2204,6 +2222,8 @@
 	]
 	quest.6986767827914A8E.quest_subtitle: "Decoration Block"
 	quest.698D5738EA593FFC.quest_subtitle: "Decoration Block"
+	quest.69DBDC1E388A3B14.quest_desc: "The whole camp eats tonight. Roast the centerpiece."
+	quest.69DBDC1E388A3B14.title: "Harvest Festival"
 	quest.6A0B52B4AA96B42E.quest_desc: [
 		"The Pneumatic Hammer uses compressed air to deliver heavy, knockback-heavy blows. Its head can be swapped between stone, iron, diamond and netherite."
 	]
@@ -2235,6 +2255,7 @@
 	quest.6C049540C64342A8.quest_desc: [
 		"Create Slice \\& Dice enables a variety of features to create better compatibility between mostly &aFarmer's Delight&r and &6Create&r. While it is designed to work with &aFarmer's Delight&r, it does work without it and also adds some compatibility features for other mods."
 	]
+	quest.6C806D3DFE3E3CA4.title: "Ratatouille!"
 	quest.6CD96328B7567F46.quest_desc: [
 		"The Mechanical Harvester will harvest all mature crops it comes in contact with while moving forward."
 	]
@@ -2294,6 +2315,7 @@
 		"A basic magnet and the start of New Age's magnet line, used to craft stronger magnets and electrical components."
 	]
 	quest.6E2033C9979AEC0B.quest_subtitle: "Entry-level magnet"
+	quest.6E211CB8398FF06F.title: "Skillet and Flame"
 	quest.6E3CE8CCE59764E6.quest_desc: [
 		"A decorative panel with a diagonal 'slashed' cut, for adding colour and detail to trains, carriages and stations. Available in all sixteen dye colours."
 	]
@@ -2539,6 +2561,7 @@
 		""
 	]
 	quest.77C3D285E52CCA0E.quest_subtitle: "Table Cloths can be used to sell items to other players."
+	quest.77CA07D190599F71.title: "Tomato Vines"
 	quest.77DB80B70AA648B9.quest_subtitle: "Decoration Block"
 	quest.77EAEEB36316F1D3.quest_desc: [
 		"It behaves exactly like Levitite. Make it by holding red dye in your offhand while crystallizing Levitite Blend."
@@ -2704,12 +2727,28 @@
 	quest.7FEAE5D507495637.quest_subtitle: "Automatic stabiliser block"
 	quest.874477FFDA223E45.quest_desc: "Keep your craft level without constant input — a real stabiliser gyroscope."
 	quest.874477FFDA223E45.title: "Gyroscope Stabilizer"
+	quest.8F28746255EFDDD7.title: "Sweet Forage"
+	quest.944B7FF1DCA61756.quest_desc: "A farmer's tools become a cook's. Start with the board."
+	quest.944B7FF1DCA61756.title: "The Cutting Board"
+	quest.9B61CAB9AA0EE6B2.title: "Cabbage Patch"
+	quest.9F53B8B6BA4318AF.title: "Spice Route"
+	quest.A830FD2983D8D5D0.quest_desc: "Till, forage, cook — the belly of Aeroscapes runs on it."
+	quest.A830FD2983D8D5D0.title: "From Soil to Table"
+	quest.ACFE9222BE697601.quest_desc: "The world grows food too. Forage what the wilds offer."
+	quest.ACFE9222BE697601.title: "Wild Harvest"
 	quest.B825DA3D986116D7.quest_desc: "Goggles on, envelopes rigged — your first lift above the world."
 	quest.B825DA3D986116D7.title: "Ready for Takeoff"
 	quest.B9CE85C5A284D6E0.quest_desc: "Levitite blend, crystallised to perfection — it shimmers with an inner light."
 	quest.B9CE85C5A284D6E0.title: "Pearlescent Levitite"
+	quest.C39107D041C556BF.title: "Berry Picking"
 	quest.C4058F320632113D.quest_desc: "Envelope, thrust, burner and controls — assemble it all, fill the envelope with hot air, and leave the ground behind."
 	quest.C4058F320632113D.title: "First Airship"
+	quest.C5150DE0B9887B66.quest_desc: "Every field, every pot, every forager's prize — one table under the open sky. Claim the whole feast."
+	quest.C5150DE0B9887B66.title: "Feast of the Aeroscapes"
+	quest.DE0A562B09E5E898.quest_desc: "One table, every cook's pride. Set it and carry it off."
+	quest.DE0A562B09E5E898.title: "The Long Table"
+	quest.F60B5394BA33B1E2.quest_desc: "Pot, skillet, stove — the kitchen breathes under your command."
+	quest.F60B5394BA33B1E2.title: "Sous Chef"
 	reward_table.1C864F8974DFE8F8.title: "aero1"
 	reward_table.2C6C92FA8315106D.title: "Trophy Cache"
 	reward_table.6FD270978E3E3202.title: "aero2"
