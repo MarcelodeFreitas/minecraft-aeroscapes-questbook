@@ -1,0 +1,1249 @@
+{
+	filename: "exploration"
+	icon: {
+		id: "minecraft:spyglass"
+	}
+	id: "1500EE2346B3D147"
+	order_index: 6
+	quests: [
+		{
+			id: "DA8C184A42AD32C8"
+			rewards: [
+				{
+					id: "F96CDF2F2960CA71"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "C410BE3C05A9D922"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 8
+					id: "5AFF5000352B652A"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "AA698C505321ACC2"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "FD9EB1962A8868CB"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4BCC38857BD2CF30"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "F5352AE672999CFB"
+					item: {
+						count: 1
+						id: "minecraft:compass"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"DA8C184A42AD32C8"
+			]
+			id: "AA4FA6B33C4440DF"
+			rewards: [
+				{
+					id: "D32272633931F930"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "70013B59C7C1F055"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 16
+					id: "468D7144A3FE5454"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0D9CE13520CA486E"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "9771044514B7C221"
+					item: {
+						count: 1
+						id: "minecraft:oak_planks"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "9F6A7CDAFAFD89B7"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "373F3D7EC83C8420"
+					item: {
+						count: 1
+						id: "minecraft:cartography_table"
+					}
+					type: "item"
+				}
+			]
+			x: -14.0d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"AA4FA6B33C4440DF"
+			]
+			id: "B662876AF45EB94C"
+			rewards: [
+				{
+					id: "E07AF2736C53A55D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "C133FA79C18140BA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 4
+					id: "FE001F9CF2196588"
+					item: {
+						count: 1
+						id: "minecraft:book"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "63E277EF204E3115"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3BFB2D03BB129A00"
+					item: {
+						count: 1
+						id: "minecraft:feather"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "8CFD25AF522C0BD1"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "E9DDF1F7E5F5E550"
+					item: {
+						count: 16
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+			]
+			x: -19.0d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"AA4FA6B33C4440DF"
+			]
+			id: "CFB5A6CFF97484E1"
+			rewards: [
+				{
+					id: "2A74B01A5F2E7901"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "D2346EC915A0525A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "E35668EAF44B6311"
+					item: {
+						count: 1
+						id: "minecraft:map"
+					}
+					type: "item"
+				}
+				{
+					id: "9728A22E3C1371FC"
+					item: {
+						count: 1
+						id: "minecraft:compass"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "AB3E0BEB8C29317C"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7EB28FDD5E4895DA"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "A3B9519DC7870AD5"
+					item: {
+						count: 1
+						id: "map_atlases:atlas_overworld"
+					}
+					type: "item"
+				}
+			]
+			x: -14.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"AA4FA6B33C4440DF"
+			]
+			id: "94FFE979874F98F2"
+			rewards: [
+				{
+					id: "18A43735E9A60C25"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "C7FBAF772070D978"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 4
+					id: "FB07775C3B7CD4FB"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "E1F5445690E4A644"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "C4252F81E2A7F841"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "F74460BCC72441C9"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "8C6C3642412A331B"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
+				}
+			]
+			x: -9.0d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"B662876AF45EB94C"
+				"CFB5A6CFF97484E1"
+				"94FFE979874F98F2"
+			]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "E3074BB0AA6E9177"
+			rewards: [
+				{
+					id: "5CF43B2E7312FE2E"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "5D274065EEEDFD21"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
+					id: "51EFCB090B7F5689"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 12
+					id: "98278F3FC17A168F"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "7779FB4CB6BBC3F0"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+				{
+					id: "98D89CAFAEED58F5"
+					item: {
+						count: 1
+						id: "map_atlases:atlas_generic"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "03AE72B5AC4F46FC"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "764A0BB7333D488C"
+					type: "checkmark"
+				}
+			]
+			x: -14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"DA8C184A42AD32C8"
+			]
+			id: "423FB57D001A8CBA"
+			rewards: [
+				{
+					id: "298C68AD34DBE2DF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "A6FCA5DBA850C655"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 4
+					id: "35CCA642C665ECBA"
+					item: {
+						count: 1
+						id: "waystones:warp_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "8FEB20267797A323"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "8717FCB14C56B119"
+					item: {
+						count: 1
+						id: "minecraft:stone"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "9D8033A514679B14"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "A340A91EDC5C24D0"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"423FB57D001A8CBA"
+			]
+			id: "EA7F0149737B6810"
+			rewards: [
+				{
+					id: "782FD729468BB6D5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "EA729887725ADCB7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "283898FE37AD410C"
+					item: {
+						count: 1
+						id: "waystones:warp_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1978CF42B8B8931B"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "B216DB4DA266630C"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "05494FF30BEC0D09"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "BC3E6C856EB0F815"
+					item: {
+						count: 8
+						id: "waystones:warp_dust"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"423FB57D001A8CBA"
+			]
+			id: "8D17BED97C8E9B3C"
+			rewards: [
+				{
+					id: "6D0D3D5D62D35C06"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "AEE79CD1C336CEC4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "5621A2A16FCE9EE7"
+					item: {
+						count: 1
+						id: "waystones:return_scroll"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6987B891BD37578A"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "51A74A0C4A448330"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "8E5653140A873E90"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5993A670D01B1F80"
+					item: {
+						count: 2
+						id: "waystones:return_scroll"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"423FB57D001A8CBA"
+			]
+			id: "47FFB899D3A68741"
+			rewards: [
+				{
+					id: "787685A0A7312242"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "54B387EECFE0A8BE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "BF914CE93C049430"
+					item: {
+						count: 1
+						id: "waystones:sharestone"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "67A8066B6FA57633"
+					item: {
+						count: 1
+						id: "waystones:attuned_shard"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "EC7076F62889493F"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4826C446DD3FD478"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "8C39C1F4E4A0E498"
+					item: {
+						count: 1
+						id: "waystones:sharestone"
+					}
+					type: "item"
+				}
+			]
+			x: 19.0d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"EA7F0149737B6810"
+				"8D17BED97C8E9B3C"
+				"47FFB899D3A68741"
+			]
+			icon: {
+				id: "waystones:portstone"
+			}
+			id: "3F2050EFD84859E6"
+			rewards: [
+				{
+					id: "31A5320FA11812C2"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "74A0465F442464B5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
+					id: "9B3F2AFBBDC59584"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 12
+					id: "8F25D1FBFE51E8BD"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "7F72BC11B28205E0"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+				{
+					id: "906C133CC77C9DF0"
+					item: {
+						count: 1
+						id: "waystones:warp_plate"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E4808354984AED04"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1951EDF20F01FC51"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"DA8C184A42AD32C8"
+			]
+			id: "5D79CE94A911F7EC"
+			rewards: [
+				{
+					id: "3FE79917DA858036"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "078096EFE3167EFB"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 8
+					id: "0E655FBF3383397B"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "55457F705E71E54C"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "79C981FF9E1D6833"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4CC8B801F92BBF73"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "AE568BB4B211846F"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5D79CE94A911F7EC"
+			]
+			id: "BB69FFD6761E1AE6"
+			rewards: [
+				{
+					id: "89FDDF295F644131"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "530A5410EDA09DB1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 6
+					id: "926BA89EC856298D"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "EFA81FF29C979CEB"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "24F1971AF33DF5A3"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2DC8B016CE8AA12B"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "68DB8D0505D1A5B9"
+					type: "checkmark"
+				}
+			]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5D79CE94A911F7EC"
+			]
+			id: "448EE23AA2F7D964"
+			rewards: [
+				{
+					id: "617E8950432D3786"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7FB49208B739DDE9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 32
+					id: "260941CB5793FD6C"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "97CCD55579A52931"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "B472C7F0153142EA"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A137C346FB66BA6"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "39A5D7C03E68FDBD"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"5D79CE94A911F7EC"
+			]
+			id: "7C13FD58539E1650"
+			rewards: [
+				{
+					id: "D1ED340D1BCBBA8D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "C0E2B67876F32CE6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 6
+					id: "C930A0C4978DCADB"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "CF5201354E75AB0E"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "992C8401C085F615"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7CE15B19B4D7E2F8"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "FD97E6E88700D548"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"BB69FFD6761E1AE6"
+				"448EE23AA2F7D964"
+				"7C13FD58539E1650"
+			]
+			id: "FEA462924E466430"
+			rewards: [
+				{
+					id: "0514F2B2A7BB9C16"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "EC06573FFB5CE379"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 4
+					id: "8D2AFCC401A96425"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+				{
+					id: "973904D7DE682EDA"
+					item: {
+						count: 1
+						id: "minecraft:flint_and_steel"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "921D4290F8BFE805"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "833EE633FA054EA7"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "72DB65BE86043A16"
+					item: {
+						count: 4
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"7C13FD58539E1650"
+				"FEA462924E466430"
+			]
+			icon: {
+				id: "minecraft:recovery_compass"
+			}
+			id: "C21BA586E1AA4BC7"
+			rewards: [
+				{
+					id: "035D1975AC9D40EE"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "4E1A44A9F7F58335"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
+					id: "6D8840A94C424A5E"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 12
+					id: "B202A0A3DE1B81C6"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "D3C9E8411F2E2363"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "03FBF38936125E0F"
+					item: {
+						count: 1
+						id: "waystones:return_scroll"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "83A4409658F6A258"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "65A7046924E886C8"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"E3074BB0AA6E9177"
+				"3F2050EFD84859E6"
+				"C21BA586E1AA4BC7"
+			]
+			icon: {
+				id: "map_atlases:atlas"
+			}
+			id: "7BE96239DF6AFE00"
+			rewards: [
+				{
+					id: "4D0FCA1BF03D87D3"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "FF0438A4651A1A15"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					count: 3
+					id: "7D2E52AF06843522"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5E69013278D40E48"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "C7A75F53C5142155"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1E1BDFB5B2D0F7DD"
+					item: {
+						count: 1
+						id: "waystones:warp_dust"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E2F1C386427C12CE"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [
+				{
+					id: "CF4FFF6BABB17B92"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -17.0d
+		}
+		{
+			dependencies: [
+				"7BE96239DF6AFE00"
+			]
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "0DE274C107D449AB"
+			rewards: [
+				{
+					id: "D0C6B45413BA8993"
+					type: "xp"
+					xp: 750
+				}
+				{
+					id: "E933757D11127165"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					count: 5
+					id: "EFB2F6596D998E19"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2F10BEDED4D1CEEF"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3E3BA3EE7DA6901A"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "35D56677A0011F4F"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "32FE18507BD312E2"
+					item: {
+						count: 1
+						id: "waystones:attuned_shard"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "15359914B7F1ECE5"
+					table_id: 11653133406458563486
+					type: "all_table"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "5490DEFF493D31E4"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -23.0d
+		}
+	]
+}

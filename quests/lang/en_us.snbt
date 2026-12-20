@@ -4,6 +4,8 @@
 	chapter.0B412E60DD1B129A.title: " Deep Seas"
 	chapter.110A2D82AA29D087.title: "Create Power Loader"
 	chapter.13EC1FC7D05736DB.title: " Create Copycats+"
+	chapter.1500EE2346B3D147.chapter_subtitle: "Map it, warp it, walk it — every horizon is yours."
+	chapter.1500EE2346B3D147.title: "The Wide World"
 	chapter.1AADB57D9BB369A8.title: "Create New Furnitures"
 	chapter.1E0B14B8BEAE3175.title: "Create Stuff 'N Additions"
 	chapter.297BA7905CCDF674.title: "Create Aeronautics"
@@ -313,6 +315,8 @@
 	quest.0D84377B8557480E.quest_subtitle: "Inspect the forces on your craft"
 	quest.0DCDD36966636D1E.quest_subtitle: "Decoration Block"
 	quest.0DDFA97B2CCEC0B5.quest_subtitle: "Decoration Block"
+	quest.0DE274C107D449AB.quest_desc: "The Wide World has no edges — only the next horizon. Claim the whole wonder spread and keep going."
+	quest.0DE274C107D449AB.title: "Every Horizon"
 	quest.0DE6BF03E14CC2B0.quest_desc: [
 		"It uses pressurized water and kinetic energy to generate thrust. The more pressure and speed you give it, the faster you go."
 	]
@@ -1347,6 +1351,8 @@
 	quest.3EE5BE3E543ABBD6.quest_subtitle: "Decoration Block"
 	quest.3EF7DE98852E959C.quest_subtitle: "Decoration Block"
 	quest.3F07EDD7B6338C36.quest_subtitle: "Decoration Block"
+	quest.3F2050EFD84859E6.quest_desc: "Waystones lit, scrolls read, network shared — fast travel is real."
+	quest.3F2050EFD84859E6.title: "Network Builder"
 	quest.3FABA7C4ABBD3813.quest_desc: [
 		"A rapid-fire breech mechanism designed for autocannons. Feeds and fires rounds in quick succession when powered."
 	]
@@ -1393,6 +1399,8 @@
 	quest.421EA2CE61003DA1.quest_desc: [
 		"Allows the player to fly, move and swim faster. Works with fuel."
 	]
+	quest.423FB57D001A8CBA.quest_desc: "Stone that remembers where you've been. Place it and the world gets smaller."
+	quest.423FB57D001A8CBA.title: "First Waystone"
 	quest.4266BF7FCE3B4330.quest_desc: [
 		"The Cogwheel is a basic mechanical component in Create that relays rotation."
 		""
@@ -1487,6 +1495,8 @@
 	]
 	quest.4474950744B2A197.quest_subtitle: "A Create Aeronautics tool expansion that adds a toolgun-style blueprint system and magnetic field guns for saving, printing, deleting, and manipulating physical craft."
 	quest.4474950744B2A197.title: "Create Aeronautics: Toolgun"
+	quest.448EE23AA2F7D964.quest_desc: "Delve into a cave system. Bring light; caves keep their secrets."
+	quest.448EE23AA2F7D964.title: "Beneath the Surface"
 	quest.449AB1FA8A928BF2.quest_desc: [
 		""
 		"[ { \"text\": \"Create Mechanical Companion\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7655E21D5CFB174C\" } } ]"
@@ -1563,6 +1573,7 @@
 		"Right-click it onto a Wheel Mount to roll across the ground. Craft it together with a dye to make one of 16 colored variants."
 	]
 	quest.47B1FE98C581834D.quest_subtitle: "The Tire, a standard all-terrain wheel."
+	quest.47FFB899D3A68741.title: "Sharestone"
 	quest.482B7634F42B4D71.quest_subtitle: "Decoration Block"
 	quest.4843DB985AA2E01D.title: "Sizzle Line"
 	quest.48604F54874176D0.quest_subtitle: "Decoration Block"
@@ -1725,6 +1736,8 @@
 	]
 	quest.4F7B3C3E2146D276.title: "Exotic Fruits"
 	quest.4F99F8D62C2E9D33.quest_subtitle: "Decoration Block"
+	quest.4FC85C6485952F3B.quest_desc: "Map it, warp it, walk it — every horizon is yours."
+	quest.4FC85C6485952F3B.title: "The Wide World"
 	quest.4FCCEB8B6A6AA643.quest_desc: [
 		"Stores a small charge of energy - a core ingredient in electric motors, alternators and other powered machines."
 	]
@@ -2015,6 +2028,8 @@
 		"The Rock Cutting Wheel chews through stone. A Borehead bearing needs at least one to dig - the foundation of mechanical tunnel-boring machines."
 	]
 	quest.5D745773CEA7E388.quest_subtitle: "Drilling wheel for tunnel-boring rigs"
+	quest.5D79CE94A911F7EC.quest_desc: "Leave the safety of your island. Walk until the land changes."
+	quest.5D79CE94A911F7EC.title: "First Footsteps"
 	quest.5D851AA005725F11.quest_desc: [
 		"Smelted from Platinum Ore, it is used to craft Propulsion's machines and casings."
 	]
@@ -2683,6 +2698,8 @@
 		"Place the Radar Bearing, attach a Radar Receiver in front of it, then add Dishes or Plates. Power the bearing with rotational force to spin the assembly and start scanning."
 	]
 	quest.7BD3E1592E06D507.quest_subtitle: "Spins the radar to sweep the area"
+	quest.7BE96239DF6AFE00.quest_desc: "Mapped, networked, and walked — every road, ruin and warp is yours to command."
+	quest.7BE96239DF6AFE00.title: "Master of the Wide World"
 	quest.7BF2DDD8FDAFECE4.quest_subtitle: "Decoration Block"
 	quest.7C074B5E2A0EAA63.quest_desc: [
 		"To assemble a Train, the train must have at least one set of controls that face forward relative to the Train Station the train is created at. If a non-player conductor is desired, a Blaze Burner or Seat must be placed directly behind the controls."
@@ -2691,6 +2708,8 @@
 	]
 	quest.7C074B5E2A0EAA63.quest_subtitle: "Train Controls are required in the creation of Trains."
 	quest.7C0D7726F7350FCB.quest_subtitle: "Decoration Block"
+	quest.7C13FD58539E1650.quest_desc: "Find a village, temple, or ruin. Someone was here before you."
+	quest.7C13FD58539E1650.title: "Structures and Ruins"
 	quest.7C5E7060FAB3A110.quest_desc: [
 		"Create: Copycats+ is a Minecraft addon for the Create that brings together the features of several preceding “copycat” mods into a single, unified package. "
 		""
@@ -2777,9 +2796,11 @@
 	quest.829195648EFAA9D5.title: "Thresher"
 	quest.874477FFDA223E45.quest_desc: "Keep your craft level without constant input — a real stabiliser gyroscope."
 	quest.874477FFDA223E45.title: "Gyroscope Stabilizer"
+	quest.8D17BED97C8E9B3C.title: "Return Scroll"
 	quest.8F28746255EFDDD7.title: "Sweet Forage"
 	quest.944B7FF1DCA61756.quest_desc: "A farmer's tools become a cook's. Start with the board."
 	quest.944B7FF1DCA61756.title: "The Cutting Board"
+	quest.94FFE979874F98F2.title: "See Farther"
 	quest.99AA038B061ACA64.title: "Thatch Roof"
 	quest.9B61CAB9AA0EE6B2.title: "Cabbage Patch"
 	quest.9C8C9544B2DF3883.quest_desc: "Tiles underfoot, girders overhead, nixie tubes glowing — finished."
@@ -2790,16 +2811,23 @@
 	quest.A830FD2983D8D5D0.quest_desc: "Till, forage, cook — the belly of Aeroscapes runs on it."
 	quest.A830FD2983D8D5D0.title: "From Soil to Table"
 	quest.A914664E215B83D5.title: "Brass and Light"
+	quest.AA4FA6B33C4440DF.quest_desc: "Every explorer starts by drawing the world down."
+	quest.AA4FA6B33C4440DF.title: "The Cartographer's Table"
 	quest.ACFE9222BE697601.quest_desc: "The world grows food too. Forage what the wilds offer."
 	quest.ACFE9222BE697601.title: "Wild Harvest"
 	quest.AEAE1A221FBF283F.quest_desc: "Storage is half of logistics. Bag it, crate it, ship it."
 	quest.AEAE1A221FBF283F.title: "Cratedelight"
 	quest.B651CA8C6F45A3DB.title: "Sweet Line"
+	quest.B662876AF45EB94C.title: "Paper Trail"
 	quest.B825DA3D986116D7.quest_desc: "Goggles on, envelopes rigged — your first lift above the world."
 	quest.B825DA3D986116D7.title: "Ready for Takeoff"
 	quest.B9CE85C5A284D6E0.quest_desc: "Levitite blend, crystallised to perfection — it shimmers with an inner light."
 	quest.B9CE85C5A284D6E0.title: "Pearlescent Levitite"
+	quest.BB69FFD6761E1AE6.quest_desc: "Visit three different biomes. See what the world is made of."
+	quest.BB69FFD6761E1AE6.title: "Wonders of the World"
 	quest.C1F55C985D049333.title: "Spice Routes"
+	quest.C21BA586E1AA4BC7.quest_desc: "Biomes seen, caves delved, ruins found, portal framed — you're a traveler now."
+	quest.C21BA586E1AA4BC7.title: "Seasoned Traveler"
 	quest.C263E34CC4573C02.title: "Squeeze Basin"
 	quest.C29B780170B37640.quest_desc: "Tiles, chairs, lamps and girders — the small parts that make a base feel finished."
 	quest.C29B780170B37640.title: "Tile Work"
@@ -2811,19 +2839,27 @@
 	quest.C5F05E3BC6D0349C.quest_desc: "Every builder starts the same way: with tools in hand and a world of blocks to place."
 	quest.C5F05E3BC6D0349C.title: "Tools of the Trade"
 	quest.C7BB57EF617D1BAB.title: "Plate It"
+	quest.CFB5A6CFF97484E1.title: "Map the World"
 	quest.D76ECEE6F5D7965E.quest_desc: "Frames, ropes, lamps, hearths — the yard knows your name."
 	quest.D76ECEE6F5D7965E.title: "Yard Veteran"
+	quest.DA8C184A42AD32C8.quest_desc: "The world is bigger than your island. Grab a compass — and a reason to walk."
+	quest.DA8C184A42AD32C8.title: "Beyond the Horizon"
 	quest.DE0A562B09E5E898.quest_desc: "One table, every cook's pride. Set it and carry it off."
 	quest.DE0A562B09E5E898.title: "The Long Table"
 	quest.DE580904EFF9D4A4.quest_desc: "The base is built, the lights are lit, the table is set. Welcome home — claim the whole wonder spread."
 	quest.DE580904EFF9D4A4.title: "Home in the Sky"
 	quest.E29521023C87C0A9.quest_desc: "Every industrial kitchen starts with heat. Build the oven."
 	quest.E29521023C87C0A9.title: "The Oven"
+	quest.E3074BB0AA6E9177.quest_desc: "Table built, atlas drawn, horizon scoped — the map is yours."
+	quest.E3074BB0AA6E9177.title: "Master Cartographer"
 	quest.E31CD69FF5317D78.quest_desc: "Timber frames turn stone walls into something that feels lived-in."
 	quest.E31CD69FF5317D78.title: "Timber Frame"
 	quest.E38A2F635242ECB5.title: "Golden Crate"
+	quest.EA7F0149737B6810.title: "Warp Dust"
 	quest.F60B5394BA33B1E2.quest_desc: "Pot, skillet, stove — the kitchen breathes under your command."
 	quest.F60B5394BA33B1E2.title: "Sous Chef"
+	quest.FEA462924E466430.quest_desc: "The next world awaits. Mine obsidian and frame a portal."
+	quest.FEA462924E466430.title: "Fuel the Portal"
 	quest.FFED17553CB88C43.quest_desc: "Salt, sugar, spice — every crate where it should be."
 	quest.FFED17553CB88C43.title: "Pantry Lines"
 	reward_table.1C864F8974DFE8F8.title: "aero1"

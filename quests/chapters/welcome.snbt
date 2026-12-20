@@ -9,6 +9,7 @@
 				"A830FD2983D8D5D0"
 				"A10B2DECBD38E319"
 				"6B9848CD1DA5B12E"
+				"4FC85C6485952F3B"
 			]
 			icon: {
 				id: "aeronautics:aviators_goggles"
@@ -353,8 +354,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 8.56d
-			y: 2.781d
+			x: 7.794d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -441,8 +442,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 5.29d
-			y: -7.281d
+			x: 7.794d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -529,8 +530,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -5.29d
-			y: -7.281d
+			x: 0.0d
+			y: -9.0d
 		}
 		{
 			dependencies: [
@@ -615,8 +616,89 @@
 					type: "checkmark"
 				}
 			]
-			x: -8.56d
-			y: 2.781d
+			x: -7.794d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"DA8C184A42AD32C8"
+				"AA4FA6B33C4440DF"
+				"B662876AF45EB94C"
+				"CFB5A6CFF97484E1"
+				"94FFE979874F98F2"
+				"E3074BB0AA6E9177"
+				"423FB57D001A8CBA"
+				"EA7F0149737B6810"
+				"8D17BED97C8E9B3C"
+				"47FFB899D3A68741"
+				"3F2050EFD84859E6"
+				"5D79CE94A911F7EC"
+				"BB69FFD6761E1AE6"
+				"448EE23AA2F7D964"
+				"7C13FD58539E1650"
+				"FEA462924E466430"
+				"C21BA586E1AA4BC7"
+				"7BE96239DF6AFE00"
+				"0DE274C107D449AB"
+			]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "4FC85C6485952F3B"
+			rewards: [
+				{
+					id: "984FC689F34F4E16"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "4D26F7A1EF24FB16"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "A80D0DF475DFEF21"
+					item: {
+						count: 1
+						id: "minecraft:compass"
+					}
+					type: "item"
+				}
+				{
+					count: 12
+					id: "AC9A657D5A455C50"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "4BCB23D5595F23CF"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "BCE41239914AEFCE"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "5061DCBBFAE3ED89"
+					type: "checkmark"
+				}
+			]
+			x: -7.794d
+			y: 4.5d
 		}
 	]
 }
