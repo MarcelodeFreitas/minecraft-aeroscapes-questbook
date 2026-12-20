@@ -51,7 +51,7 @@
 			id: "2E0598DB8690D33F"
 			item: {
 				count: 1
-				id: "createpropulsion:copycat_wing"
+				id: "aeronautics:gyroscopic_propeller_bearing"
 			}
 		}
 		{
@@ -70,8 +70,26 @@
 				id: "simulated:redstone_magnet"
 			}
 		}
-		{ id: "3D8F1064A1902D24", item: { count: 1, id: "simulated:red_portable_engine" } }
-		{ id: "5511B53545973137", item: { count: 1, id: "simulated:laser_pointer" } }
-		{ id: "5253750F26DA42DB", item: { count: 1, id: "simulated:laser_sensor" } }
+		{
+			id: "3D8F1064A1902D24"
+			item: {
+				count: 1
+				id: "simulated:red_portable_engine"
+			}
+		}
+		{
+			id: "5511B53545973137"
+			item: {
+				count: 1
+				id: "simulated:laser_pointer"
+			}
+		}
+		{
+			id: "5253750F26DA42DB"
+			item: {
+				count: 1
+				id: "simulated:laser_sensor"
+			}
+		}
 	]
 }

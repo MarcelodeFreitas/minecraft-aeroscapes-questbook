@@ -44,6 +44,43 @@
 					type: "xp_levels"
 					xp_levels: 3
 				}
+				{
+					id: "06A915F36BB8AE40"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "A2449836134CE22E"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "CD118BBAF1FBD552"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:auger_shaft"
+					}
+				}
+				{
+					id: "53A839D08A6D4852"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 6
+				}
+				{
+					id: "51E1035ECCC2E71C"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
+				}
 			]
 			shape: "gear"
 			size: 2.5d
@@ -75,6 +112,47 @@
 					}
 					type: "item"
 				}
+				{
+					id: "031B231C91894EB6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "100B1050D8268BDD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "CA5B4E750DF076AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:rope_winch"
+					}
+				}
+				{
+					id: "D2D45D4665F865E8"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:altitude_sensor"
+					}
+				}
+				{
+					id: "25FFBE16D9E930D0"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "DF99FFD3A60C929E"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -103,6 +181,48 @@
 						id: "aeronautics:white_envelope"
 					}
 					type: "item"
+				}
+				{
+					id: "7F3E06B975B8D109"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "09ED5D603E5E4828"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1FB665911F5F845D"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "BBFDD21B162D9135"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:redstone_magnet"
+					}
+				}
+				{
+					id: "552227A6C4B5EF34"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "1D0637F0EA5A4555"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
 				}
 			]
 			shape: "pentagon"
@@ -135,6 +255,47 @@
 					}
 					type: "item"
 				}
+				{
+					id: "B3E8A46F040F93FE"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "CD97E186DFE1B341"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2659F884EF509DB4"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:levitite"
+					}
+				}
+				{
+					id: "801D0FDE703C4D93"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					count: 2
+				}
+				{
+					id: "4044BC49EC3DED14"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "6169AA7D8B4F6019"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -164,6 +325,48 @@
 					}
 					type: "item"
 				}
+				{
+					id: "6904C62333A78296"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4E205D07E9E7FEB8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "48B9F4AABD60D6B3"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					count: 2
+				}
+				{
+					id: "B12203BF154BF2D6"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:rope_winch"
+					}
+				}
+				{
+					id: "F42DC3F992B05AEA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "4DBCE57F62EFCBF6"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -189,6 +392,41 @@
 					id: "5C7AB6700030CBA2"
 					table_id: 2055417731731155192
 					type: "random"
+				}
+				{
+					id: "E805D7105ACAFEF1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "75E3E6872F93CE0E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "E19C63FDA1606AEE"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					count: 2
+				}
+				{
+					id: "9EED7B42BE5658EF"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+				}
+				{
+					id: "5B63C2A4CAB7D818"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
 				}
 			]
 			tasks: [
@@ -218,6 +456,48 @@
 						id: "aeronautics:andesite_propeller"
 					}
 					type: "item"
+				}
+				{
+					id: "9E0165A21F148B92"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "72F88F341AF41487"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6D750FC2A2B48465"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:rope_winch"
+					}
+				}
+				{
+					id: "AB874BDC52544AB1"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					count: 2
+				}
+				{
+					id: "E752F41C8AAF448B"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "5EDCDEDEE69ABFEB"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
 				}
 			]
 			tasks: [
@@ -253,6 +533,41 @@
 					table_id: 2055417731731155192
 					type: "random"
 				}
+				{
+					id: "98FB7DEEB11C0C88"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6B70F3103E5F0CFE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "67D15532FFFDE3C9"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					count: 8
+				}
+				{
+					id: "211EDBF217FBFFAB"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:throttle_lever"
+					}
+				}
+				{
+					id: "1C2C05B0E05D6F0A"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
 			]
 			tasks: [
 				{
@@ -281,6 +596,48 @@
 						id: "aeronautics:white_envelope"
 					}
 					type: "item"
+				}
+				{
+					id: "C812BDD05F205306"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1A75B9F50DA54CEB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "F88674F255F123A0"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:super_glue"
+					}
+					count: 2
+				}
+				{
+					id: "11418986A978A21B"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:velocity_sensor"
+					}
+				}
+				{
+					id: "C385B78F343CC216"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "E3171BEC9119156C"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
 				}
 			]
 			tasks: [
@@ -315,6 +672,49 @@
 					type: "xp"
 					xp: 5
 				}
+				{
+					id: "7FB72899621718C0"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "F0D83E1606691A14"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6B60E9DF0F38B471"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					count: 4
+				}
+				{
+					id: "C63D3870315D1BA0"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "95576FFFA026F953"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "61417CB468BACC27"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -343,6 +743,49 @@
 						id: "offroad:wheel_mount"
 					}
 					type: "item"
+				}
+				{
+					id: "F0ECA9D4544308FF"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "9C6F27FB78D4E3C5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "412E13A2805CB092"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "12E0601CDEAF3F6C"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:rope_coupling"
+					}
+					count: 2
+				}
+				{
+					id: "90414324DEB58B3E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "F7D6588681C8E3A9"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
 				}
 			]
 			shape: "pentagon"
@@ -373,6 +816,48 @@
 						id: "minecraft:dried_kelp"
 					}
 					type: "item"
+				}
+				{
+					id: "BC8F8D0A2767D772"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "A8CCFC6B67F13F9C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "F835AA54052AD628"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					count: 2
+				}
+				{
+					id: "A02CB259A8B9FE89"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:altitude_sensor"
+					}
+				}
+				{
+					id: "C28137B67EEE474E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "088C85C88790F063"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
 				}
 			]
 			tasks: [
@@ -431,6 +916,43 @@
 					type: "xp_levels"
 					xp_levels: 2
 				}
+				{
+					id: "A3EC07762542DBA7"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "B0A19675F9E85B4E"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+				}
+				{
+					id: "255E0718F9D0BAC9"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					count: 4
+				}
+				{
+					id: "93B44E064F68DD71"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "C1A7ACE9956C8617"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
+				}
 			]
 			shape: "pentagon"
 			size: 1.25d
@@ -466,6 +988,47 @@
 					type: "xp"
 					xp: 5
 				}
+				{
+					id: "1FA11089B7DDF411"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "0AF2BC1323E2783C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "591BC9BBACD5D8C5"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:redstone_magnet"
+					}
+				}
+				{
+					id: "4623BC6BB9755EB4"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+				}
+				{
+					id: "85CC43D35313C7C4"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "AEC0D34D05745D59"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -496,6 +1059,41 @@
 					id: "55A47C947A209CA8"
 					type: "xp"
 					xp: 5
+				}
+				{
+					id: "96348A611B5B07F6"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "AD087CC6B165E393"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "FB49034B62B502AB"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:rope_winch"
+					}
+				}
+				{
+					id: "370BFE94C37BADD5"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:velocity_sensor"
+					}
+				}
+				{
+					id: "415D856C160F73F3"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
 				}
 			]
 			tasks: [
@@ -528,6 +1126,42 @@
 					type: "xp"
 					xp: 5
 				}
+				{
+					id: "6F6441948AB6FA13"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "2C25A287AA44EBAB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "97247E5D8C9AD61E"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:super_glue"
+					}
+					count: 2
+				}
+				{
+					id: "6AA34EFB12626DFC"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:altitude_sensor"
+					}
+				}
+				{
+					id: "590B9ABEE8CE8F6A"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
 			]
 			tasks: [
 				{
@@ -552,6 +1186,49 @@
 					id: "47799A404B2149B1"
 					type: "xp"
 					xp: 5
+				}
+				{
+					id: "D57FC906B663F61B"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "799D2275CCAF910F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "F223623F8BA38274"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:rope_coupling"
+					}
+					count: 2
+				}
+				{
+					id: "83785EC7F3497AC1"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					count: 4
+				}
+				{
+					id: "B5266B0BF922D33B"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "2BD7796813C8CDEC"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
 				}
 			]
 			shape: "pentagon"
@@ -591,6 +1268,48 @@
 					}
 					type: "item"
 				}
+				{
+					id: "7D6EC948C6845DD6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "E93CE8C5C4A18A1D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "724985CA2C1D86B7"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:rope_winch"
+					}
+				}
+				{
+					id: "23BA5FFBF249A77F"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:super_glue"
+					}
+					count: 2
+				}
+				{
+					id: "40AE456A1E1481FC"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "C87275F4456D7039"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -626,6 +1345,41 @@
 					}
 					type: "item"
 				}
+				{
+					id: "DBE8ED7D628C309F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "D379EFCCB6997CDF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "48C23060E903177E"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:throttle_lever"
+					}
+				}
+				{
+					id: "68FCC3164A7B242F"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					count: 2
+				}
+				{
+					id: "1E58096E6E7B56FA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
 			]
 			tasks: [
 				{
@@ -657,6 +1411,48 @@
 					id: "22869026B2C9EBB8"
 					type: "xp"
 					xp: 5
+				}
+				{
+					id: "8DD50CF62AE4A378"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "FA8113C3EA2DC960"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "EB35CAFA30F8045A"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:gearbox"
+					}
+				}
+				{
+					id: "74F63DE1559E6D4A"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					count: 2
+				}
+				{
+					id: "3673F34F3D7C259E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 6
+				}
+				{
+					id: "DF77D1D7753A24AA"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
 				}
 			]
 			tasks: [
@@ -695,6 +1491,48 @@
 					}
 					type: "item"
 				}
+				{
+					id: "A1A6B0E51FEFDD79"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3AC5188FF97F3DB7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "89554D8473172378"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:altitude_sensor"
+					}
+				}
+				{
+					id: "469E56D753C482E0"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:super_glue"
+					}
+					count: 2
+				}
+				{
+					id: "CC5CA3665DCA0242"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "2366487D3714B6D1"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -724,6 +1562,51 @@
 			]
 			x: 10.0d
 			y: 0.0d
+			rewards: [
+				{
+					id: "31C5FC708B706F66"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "036AEACA5069B267"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "F0D4D09A2D19EF6D"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:rope_coupling"
+					}
+					count: 2
+				}
+				{
+					id: "B2A36B0A7DB2E915"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "02492A5E0C8C69E7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "A9CD9FC63F3C5633"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
+				}
+			]
 		}
 		{
 			dependencies: [
@@ -736,6 +1619,42 @@
 					id: "4A86EE4386B80B1A"
 					table_id: 8057626479548051970
 					type: "random"
+				}
+				{
+					id: "7A8A779A976F050A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "09BAFD58FE5C8DEC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "AF512600510AD6D9"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:altitude_sensor"
+					}
+				}
+				{
+					id: "1C4A0AF3D74E9426"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:super_glue"
+					}
+					count: 2
+				}
+				{
+					id: "829F42ED23A8D8C8"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
 				}
 			]
 			tasks: [
@@ -768,6 +1687,36 @@
 					type: "xp_levels"
 					xp_levels: 5
 				}
+				{
+					id: "638FC9212E2B59E5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0607E981F95CB13E"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+				}
+				{
+					id: "6C88ADE99CE96216"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					count: 2
+				}
+				{
+					id: "E799FE42B97EAA61"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
 			]
 			shape: "pentagon"
 			size: 1.5d
@@ -796,6 +1745,42 @@
 					table_id: 8057626479548051970
 					type: "random"
 				}
+				{
+					id: "38030179D62C40D6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "D9E02582E40079AA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4527491FFF917CCE"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:velocity_sensor"
+					}
+				}
+				{
+					id: "70BEB47DBDFB9FB9"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					count: 2
+				}
+				{
+					id: "E0FF7BBD5AA28F73"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
 			]
 			tasks: [
 				{
@@ -821,6 +1806,42 @@
 					id: "3884A6BB0138D13B"
 					table_id: 8057626479548051970
 					type: "random"
+				}
+				{
+					id: "F5A9738F52468DC0"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "9CC7A74E2E3B9991"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "832C48A9D7E1931A"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					count: 2
+				}
+				{
+					id: "7681C61A65B6C0AF"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:rope_winch"
+					}
+				}
+				{
+					id: "818E1581397BAA9A"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
 				}
 			]
 			tasks: [
@@ -848,6 +1869,42 @@
 					table_id: 8057626479548051970
 					type: "random"
 				}
+				{
+					id: "5EB89770B150A66A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "B05DA2D81654D2DA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "139A0BF1BEFDA292"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:velocity_sensor"
+					}
+				}
+				{
+					id: "24312B36C24B0214"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					count: 2
+				}
+				{
+					id: "1047C6A799BD4297"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
 			]
 			tasks: [
 				{
@@ -873,6 +1930,42 @@
 					id: "564AAA9BEA543981"
 					table_id: 8057626479548051970
 					type: "random"
+				}
+				{
+					id: "4E3DCF18B8E1156A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "948411475822EB54"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "64D1A82E9EFCB4AB"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					count: 2
+				}
+				{
+					id: "FB0B1E648BCFE0A2"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:rope_winch"
+					}
+				}
+				{
+					id: "219ACDDADBB2F892"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
 				}
 			]
 			tasks: [
@@ -907,6 +2000,51 @@
 			]
 			x: 15.25d
 			y: 0.0d
+			rewards: [
+				{
+					id: "1023C613EEBCFEE0"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "709DD6D089AA8E20"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "73DDF7DB69844CAE"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					count: 2
+				}
+				{
+					id: "E87FF4764EC405F4"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:super_glue"
+					}
+					count: 2
+				}
+				{
+					id: "AE9AEB5574E04563"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "F5E559A1FC7E079A"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
+				}
+			]
 		}
 		{
 			dependencies: [
@@ -919,6 +2057,41 @@
 					id: "2433C1EFD69A5AE9"
 					table_id: 8057626479548051970
 					type: "random"
+				}
+				{
+					id: "FEC8824CEA304B0B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7442B035DC528FF7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "96D104F0FA7B1BEE"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:velocity_sensor"
+					}
+				}
+				{
+					id: "C38DC460976D01D8"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:altitude_sensor"
+					}
+				}
+				{
+					id: "745144D2778F09A0"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
 				}
 			]
 			tasks: [
@@ -948,6 +2121,48 @@
 						id: "simulated:redstone_magnet"
 					}
 					type: "item"
+				}
+				{
+					id: "ADFDB841D8A1C980"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "83A4DDC1B269E0B3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0745532D0D2A7058"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+				}
+				{
+					id: "9A0E5BFFE10379B6"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					count: 4
+				}
+				{
+					id: "AAAF61E043461C64"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "46ECA91FE6DA422F"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
 				}
 			]
 			shape: "pentagon"
@@ -982,6 +2197,51 @@
 			]
 			x: -0.5d
 			y: 0.0d
+			rewards: [
+				{
+					id: "D7F83D8115060B5B"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "ACCDA0262016C74C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "1B7BC71FEADFB25F"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:honey_glue"
+					}
+					count: 2
+				}
+				{
+					id: "27EDD34F22AE24AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_casing"
+					}
+					count: 2
+				}
+				{
+					id: "72CD2E643BDBA3CC"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 6
+				}
+				{
+					id: "4C3C7A8C85440C11"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
+				}
+			]
 		}
 		{
 			dependencies: [
@@ -1002,6 +2262,48 @@
 					id: "30FBB9F194BD54A2"
 					type: "xp"
 					xp: 5
+				}
+				{
+					id: "FE315789442102CC"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "022D3E0F7BF60028"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "350B381F070EE243"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:gearbox"
+					}
+				}
+				{
+					id: "3584BD77EB01BC3F"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					count: 2
+				}
+				{
+					id: "4673659D1DEA9D7A"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 6
+				}
+				{
+					id: "51FA2E0F7B80A0FE"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
 				}
 			]
 			tasks: [
@@ -1030,6 +2332,47 @@
 						id: "simulated:rope_winch"
 					}
 					type: "item"
+				}
+				{
+					id: "8C4AB1AB941C1E78"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4431A26F63A96F57"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "8FCE0FD30A27ABE5"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					count: 8
+				}
+				{
+					id: "D1AF1BED1A2CC9EE"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:levitite"
+					}
+				}
+				{
+					id: "15A895CEB0C9D694"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
+				{
+					id: "94140CFD84A1AA57"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
 				}
 			]
 			tasks: [
@@ -1065,6 +2408,41 @@
 					}
 					type: "item"
 				}
+				{
+					id: "34655AB37FED405A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "9C9E2538F74D1A74"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "C795E2631FC4C10D"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					count: 2
+				}
+				{
+					id: "EA530131BFD3F2E3"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+				}
+				{
+					id: "3415D3D2CAC7806E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
 			]
 			tasks: [
 				{
@@ -1091,6 +2469,41 @@
 					table_id: 8057626479548051970
 					type: "random"
 				}
+				{
+					id: "67459AFB57A1231B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "80F53AB23456A4E8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "CE62D2E3513C5890"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:throttle_lever"
+					}
+				}
+				{
+					id: "9ECDED7C5417A23D"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					count: 2
+				}
+				{
+					id: "A03FF48E2A3DB05A"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+				}
 			]
 			tasks: [
 				{
@@ -1116,6 +2529,41 @@
 					id: "7BD81DB2E41C754D"
 					table_id: 8057626479548051970
 					type: "random"
+				}
+				{
+					id: "5870BD8AF88A5696"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "BCD7FEED48DDA1E3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "CE0684B9E6CEEC44"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+				}
+				{
+					id: "6C5FAB144C52EC45"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					count: 8
+				}
+				{
+					id: "5B5CB9A626636660"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
 				}
 			]
 			tasks: [
@@ -1151,6 +2599,49 @@
 					type: "xp"
 					xp: 5
 				}
+				{
+					id: "1D75C996C527CD3C"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "E2A5E421139E6725"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "E45EE71CB7042CDC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "4D30EE85CC7D9E35"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					count: 2
+				}
+				{
+					id: "6125BB3CF2D893AF"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 6
+				}
+				{
+					id: "820FF2880B712D74"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -1184,6 +2675,49 @@
 					id: "6BB3DA9FE58337A1"
 					type: "xp"
 					xp: 5
+				}
+				{
+					id: "4786243F65138D5F"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5FDDAEFCFBBD9489"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "871B4A3BF0D2BCAC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					count: 2
+				}
+				{
+					id: "07E101E861C425C7"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:belt_connector"
+					}
+					count: 4
+				}
+				{
+					id: "8BC732825BD4C31E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 6
+				}
+				{
+					id: "1AD6E90C92E20DDC"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
 				}
 			]
 			tasks: [
@@ -1219,6 +2753,49 @@
 					type: "xp"
 					xp: 5
 				}
+				{
+					id: "4D237BBE9CC62C96"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "D9697F5D61AEEEB9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0F65B720E744DFCB"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					count: 2
+				}
+				{
+					id: "06570939A95D17EB"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:belt_connector"
+					}
+					count: 4
+				}
+				{
+					id: "AE8629D69961D763"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 6
+				}
+				{
+					id: "B7F9DD7D75B67C15"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -1252,6 +2829,49 @@
 					type: "xp"
 					xp: 5
 				}
+				{
+					id: "E6598A4007879CB6"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "9B37915061B06303"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "924DF7753F668931"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:rose_quartz"
+					}
+					count: 4
+				}
+				{
+					id: "3B05EF0CBA1EE29B"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					count: 4
+				}
+				{
+					id: "3DFA83A50BDA2353"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "AC5C0A851711E5B4"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -1284,6 +2904,48 @@
 					id: "322D1EDDD4DD97B8"
 					type: "xp"
 					xp: 5
+				}
+				{
+					id: "9EE65B98B4B7D2F0"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "9F8CF3D69F4E5863"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "C2AEC77EB11BAD7F"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:rose_quartz"
+					}
+					count: 4
+				}
+				{
+					id: "6FF303230741E6A7"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+				}
+				{
+					id: "76DEB9F8436E81B2"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "88A0EAE58F3216AA"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
 				}
 			]
 			tasks: [
@@ -1319,6 +2981,49 @@
 					type: "xp"
 					xp: 5
 				}
+				{
+					id: "300C8DF1A38BA371"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "06320E1ADCC15495"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "A07A765B5AE44E9C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					count: 2
+				}
+				{
+					id: "60B071C45B67A197"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:belt_connector"
+					}
+					count: 4
+				}
+				{
+					id: "88008A71F5AAB505"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 6
+				}
+				{
+					id: "48532950091FF0E6"
+					exclude_from_claim_all: true
+					table_id: 2055417731731155192
+					type: "random"
+				}
 			]
 			tasks: [
 				{
@@ -1332,6 +3037,351 @@
 			]
 			x: 1.5d
 			y: -1.25d
+		}
+		{
+			dependencies: [
+				"58E158C8F2C04BEB"
+			]
+			id: "B9CE85C5A284D6E0"
+			rewards: [
+				{
+					id: "DD0C166105CCDA07"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "198A1A15357BB533"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "43E874ADC2D20877"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:pearlescent_levitite"
+					}
+				}
+				{
+					id: "577029DE5A3D6920"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:rose_quartz"
+					}
+					count: 4
+				}
+				{
+					id: "2AB7BB02828BD81C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "E6519FD3A4AE550A"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "D03E815AEB493B47"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:pearlescent_levitite"
+					}
+				}
+			]
+			x: 10.75d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"6887C6B7ED8727B3"
+				"053FDD5AD459D89A"
+				"65715BCC3BF025C1"
+				"705C8ABB2339A5D5"
+			]
+			id: "C4058F320632113D"
+			rewards: [
+				{
+					id: "6E331329E55F6C16"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "886304D89D9EB7E4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "4EBB79572D0B5001"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					count: 16
+				}
+				{
+					id: "E7FAC290DEAA013F"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					count: 8
+				}
+				{
+					id: "BCFCB72D736240DA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+				{
+					id: "7DEEA3AA7622D7AE"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+				}
+				{
+					id: "4B8DBDE7814E1B82"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "167E1DCE1DC7E559"
+					type: "advancement"
+					advancement: "aeronautics:head_in_the_clouds"
+					criterion: ""
+				}
+			]
+			x: 19.25d
+			y: 2.125d
+		}
+		{
+			dependencies: [
+				"18594A0013B696D4"
+			]
+			id: "874477FFDA223E45"
+			rewards: [
+				{
+					id: "F2CBCF84FC9E74AB"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0292723619DA2957"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "A52509BC1D52639F"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					count: 2
+				}
+				{
+					id: "B1735C6298F4D1A8"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:altitude_sensor"
+					}
+				}
+				{
+					id: "545931F07615624F"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "83266A5E274601A0"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1160B49B5CEC22A5"
+					type: "item"
+					item: {
+						count: 1
+						id: "gyro:gyroscope"
+					}
+				}
+			]
+			x: 15.75d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"705C8ABB2339A5D5"
+				"874477FFDA223E45"
+			]
+			id: "6E3D443D2716F4B1"
+			rewards: [
+				{
+					id: "62C39F50CC4F3B81"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "00C5923D2643302A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6FF768E62599C6FF"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					count: 2
+				}
+				{
+					id: "18B7F2C8EE02D2EB"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:velocity_sensor"
+					}
+				}
+				{
+					id: "52E4563CDF3B16C8"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 4
+				}
+				{
+					id: "889E66FAF322E505"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "80231C686CA03D4F"
+					type: "item"
+					item: {
+						count: 1
+						id: "gyro:joystick"
+					}
+				}
+			]
+			x: 19.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"C4058F320632113D"
+				"5287D9F564797135"
+				"7E7202497F167C39"
+				"58E158C8F2C04BEB"
+				"B9CE85C5A284D6E0"
+			]
+			id: "6DCB38C89448B966"
+			rewards: [
+				{
+					id: "363896DC99C5FB2C"
+					type: "xp"
+					xp: 750
+				}
+				{
+					id: "11185C154982A25D"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "B93650A1736BBD8C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					count: 32
+				}
+				{
+					id: "01389EDB584A89F7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					count: 3
+				}
+				{
+					id: "6EC7FAC3D37DBD9E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_pigstep"
+					}
+				}
+				{
+					id: "FF494E6260379432"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:pearlescent_levitite"
+					}
+					count: 2
+				}
+				{
+					id: "A55849BA336B922D"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					count: 2
+				}
+				{
+					id: "C5B9BE3944E18FE9"
+					exclude_from_claim_all: true
+					table_id: 8057626479548051970
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [
+				{
+					id: "272D8342C19AA9B5"
+					type: "checkmark"
+				}
+			]
+			x: 23.25d
+			y: 9.0d
 		}
 	]
 }
