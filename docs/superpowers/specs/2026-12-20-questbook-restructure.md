@@ -68,6 +68,27 @@ spine is unaffected.
 
 The owner's existing 4 chapters are absorbed/expanded into Create + Aeronautics.
 
+## Reward design (generous + fun — owner directive 2026-12-20)
+
+Rewards must feel **generous and fun**, accelerating progression rather than punishing it:
+
+- **Every quest pays a bundle**, not a single item: XP points (`xp`) + XP levels
+  (`xp_levels`) + **2–4 progression-useful items** + **1 random pull** from the
+  current tier's reward table.
+- **Tiered reward tables** (`quests/reward_tables/`): each tier holds ~10–20 weighted
+  entries; counts are **stacks, not singles**; common useful items are high-weight,
+  rare/fun items are low-weight **jackpots**.
+- **`loot_size` scales with importance:** 1 for normal quests, **2–3 for milestone
+  quests** (chapter gates, first airship, skyfarer/dragon).
+- **Milestones use the generous reward types:** `all_table` (give everything) or
+  `choice` (player picks) instead of a single `random` pull — never `loot` (which can
+  give nothing). Milestone bundles also include a **special/fun** item (cosmetic,
+  music disc, rare drop, player head).
+- **Progression acceleration:** rewards deliberately include materials for the *next*
+  step (so players aren't grinding), and each chapter opens with a **starter bundle**.
+- Reward item IDs are validated like any other item, and every `random`/`all_table`/
+  `loot`/`choice` table reference must resolve to an existing reward table.
+
 ## Constraints
 
 - Every item/reward ID must exist in the installed mods (offline validate + in-game verify).
