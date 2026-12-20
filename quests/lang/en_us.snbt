@@ -40,6 +40,8 @@
 	chapter.7A41D571D51A6E4D.title: "The Create Kitchen"
 	chapter.851D2140B483B721.chapter_subtitle: "Till, forage, cook — the belly of Aeroscapes runs on it."
 	chapter.851D2140B483B721.title: "From Soil to Table"
+	chapter.E2915BBAC7CBE806.chapter_subtitle: "Track, hunt, and fell what the world throws at you."
+	chapter.E2915BBAC7CBE806.title: "Hunter & Beast"
 	chapter_group.016E7930A18C22D6.title: "&2&l<< Utilities >>&r&r"
 	chapter_group.08CADA7F85FE76B1.title: "Create"
 	chapter_group.367054A999B2DC54.title: "&l<< General >>&r"
@@ -88,6 +90,8 @@
 		"Thorium is mined from Thorium Ore and refined into the radioactive fuel that powers nuclear reactors."
 	]
 	quest.02E1214A73069308.quest_subtitle: "Raw fuel for nuclear power"
+	quest.02EB9436EB454FC7.quest_desc: "Dropbears and bears stalk their biomes. Track one; take claws and fur."
+	quest.02EB9436EB454FC7.title: "Claws and Fur"
 	quest.0354DB37FD2030EE.quest_desc: [
 		"Biofuel refined from biomass and seed oil - a more efficient liquid fuel than seed oil for your burners."
 	]
@@ -123,6 +127,8 @@
 		"The Propeller Bearing attaches to the block in front of it and turns any valid set of sails into a thrust-producing propeller. More sails mean more efficient thrust; reverse the spin to reverse the push."
 	]
 	quest.053FDD5AD459D89A.quest_subtitle: "Spins propellers to make thrust"
+	quest.055E85DA91F70F58.quest_desc: "Track, hunt, and fell what the world throws at you."
+	quest.055E85DA91F70F58.title: "Hunter & Beast"
 	quest.05674EC2F9DCA5B9.quest_desc: [
 		"It works exactly like the standard Large Tire - only the color changes. Craft a Large Tire together with pink dye to make it."
 	]
@@ -535,6 +541,8 @@
 	quest.187FE6A1129EFDC9.quest_desc: [
 		"High-arcing projectiles meant for indirect fire. Mortar rounds trade velocity for loft, allowing them to strike targets behind cover or atop walls."
 	]
+	quest.18C6800CC8897E15.quest_desc: "Undead, creepers, spiders, nether spawn — the overworld is quieter."
+	quest.18C6800CC8897E15.title: "Monster Hunter"
 	quest.18DE1971E66D39E8.quest_subtitle: "Decoration Block"
 	quest.18DEEA2136F90546.quest_desc: [
 		"You can found blueprints in dungeons"
@@ -672,6 +680,8 @@
 	]
 	quest.1FEFD4A091122E0C.quest_subtitle: "Generators turn rotation into Forge Energy."
 	quest.200C7DCA8C9775E8.quest_subtitle: "Decoration Block"
+	quest.201DC4B3810D9325.quest_desc: "Three skulls, some soul sand, and a very bad day for whatever stands under it. Fell the Wither."
+	quest.201DC4B3810D9325.title: "The Wither"
 	quest.204DC04BB63BE796.quest_subtitle: "Decoration Block"
 	quest.2098CA328801A7A3.quest_desc: [
 		"Holds a captured physical craft so you can carry it and print it back into the world later."
@@ -781,6 +791,8 @@
 	]
 	quest.23C4D2DA6DEB2D9A.quest_subtitle: "A Lime-dyed variant of Levitite."
 	quest.2479F1DB0C7B4227.quest_subtitle: "Decoration Block"
+	quest.24C036FC59BF46C7.quest_desc: "Blazes and wither skeletons in the fortresses. The skulls you need for a certain summon are on this list."
+	quest.24C036FC59BF46C7.title: "Nether Pest Control"
 	quest.24CFA0022432887E.quest_desc: [
 		"When placed by the player, the Threshold Switch will attempt to orient itself toward an adjacent inventory. If multiple or no inventories are present, the Threshold Switch may orient itself toward the player and can be adjusted as normal using the Wrench. At present, it cannot be oriented vertically."
 		""
@@ -825,6 +837,8 @@
 	quest.2714522D47F8DF76.quest_subtitle: "Decoration Block"
 	quest.273574676595AB5A.title: "Iron and Steel"
 	quest.27501BB6D880313F.quest_subtitle: "Decoration Block"
+	quest.275D454E2F177796.quest_desc: "Knives, diamond, netherite, palladium — the armoury is complete."
+	quest.275D454E2F177796.title: "Weapon Master"
 	quest.27C77E7A13ADCD22.quest_desc: [
 		"An upgraded Electric Motor with more rotational force and stress capacity than the Basic Motor."
 	]
@@ -1135,6 +1149,8 @@
 		"When the Clutch is not activated, it will transfer rotation like a Shaft. When it is activated, it will stop transferring rotation."
 	]
 	quest.35639D4A6DDF6FF9.quest_subtitle: "Stops outgoing rotation when a redstone signal is applied."
+	quest.35743500137B588C.quest_desc: "Ten creepers, no hissing. Gunpowder is a renewable resource — harvest it responsibly."
+	quest.35743500137B588C.title: "Creeper Weather"
 	quest.35895F3FBB5729CC.quest_subtitle: "Decoration Block"
 	quest.35BC6997EC5EFC02.quest_desc: [
 		"With a Generator Coil and Carbon Brushes ready, you can start building motors and energisers to put your electricity to work."
@@ -1311,6 +1327,8 @@
 	quest.3D410A0C549DF290.quest_desc: [
 		"A special moldable sand used for casting cannon parts. When packed around a pattern in a casting table, it forms the hollow shape needed to pour molten metal into."
 	]
+	quest.3D916DD7DCE98D75.quest_desc: "The End awaits. Crystals first, dragon last — and the egg is yours for the trouble."
+	quest.3D916DD7DCE98D75.title: "Dragon Slayer"
 	quest.3DABBC295F8A8491.quest_desc: [
 		"A decorative panel with a diagonal 'slashed' cut, for adding colour and detail to trains, carriages and stations. Available in all sixteen dye colours."
 	]
@@ -1927,6 +1945,8 @@
 		"The Trading Depot Block can be used to automatically trade with villagers over the day."
 	]
 	quest.588415583F6D634E.quest_subtitle: "Decoration Block"
+	quest.58A20FB8DC5A90C7.quest_desc: "Galosphere's palladium — lighter than diamond, meaner than most modded steel."
+	quest.58A20FB8DC5A90C7.title: "Palladium Gear"
 	quest.58B8821DCF4DDC81.quest_desc: [
 		""
 		"[ { \"text\": \"Create Copycats+\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7C5E7060FAB3A110\" } } ]"
@@ -2056,6 +2076,8 @@
 		"When powered with a redstone signal, the requester makes the request set in its UI. If the desired items are not found on the network, the request is not made."
 	]
 	quest.5E56F602B8815496.quest_subtitle: "The Redstone Requester is used to request Cardboard Packages from linked Packagers."
+	quest.5E5993C522C1D955.quest_desc: "Fifteen spiders. Eyes for soup, string for bows — take both."
+	quest.5E5993C522C1D955.title: "Arachnophobia"
 	quest.5E6F48677A198FEE.quest_subtitle: "Decoration Block"
 	quest.5EE479F3CFBBB5DF.quest_desc: [
 		"A cylindrical, boiler-shaped block for building the body of steam locomotives. Comes in all sixteen dye colours to match your livery."
@@ -2478,6 +2500,8 @@
 		"It works exactly like the standard Monstrous Tire - only the color changes. Craft a Monstrous Tire together with gray dye to make it."
 	]
 	quest.7283D2C2EED00F55.quest_subtitle: "A Gray-dyed Monstrous Tire."
+	quest.7297C821B40AAD7B.quest_desc: "Claws, horns, scutes, tails — the menagerie pays its debts."
+	quest.7297C821B40AAD7B.title: "Beastmaster"
 	quest.72A6685CACCD207B.quest_desc: [
 		"Gatling Rounds feed the spinning barrels. The Piercing variant trades some impact for the ability to bore through armour."
 	]
@@ -2504,6 +2528,8 @@
 		"Heat Pipes can be used to spread heat around."
 	]
 	quest.734E4CFD2426E4F4.quest_subtitle: "Carries heat between blocks"
+	quest.73C4B54FDFF6EE59.quest_desc: "Crocodiles in the rivers, lobsters on the beaches. The coast is not safe — for them."
+	quest.73C4B54FDFF6EE59.title: "Scales and Shells"
 	quest.73D645ADC3165165.quest_desc: [
 		""
 		"[ { \"text\": \"Create Power Loader\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"727968EAA2864242\" } } ]"
@@ -2794,8 +2820,12 @@
 	]
 	quest.7FEAE5D507495637.quest_subtitle: "Automatic stabiliser block"
 	quest.829195648EFAA9D5.title: "Thresher"
+	quest.85A8C4140B42A29A.quest_desc: "Two ingots from the ancient debris. Forge them and never look at wood or stone swords again."
+	quest.85A8C4140B42A29A.title: "The Netherite Age"
 	quest.874477FFDA223E45.quest_desc: "Keep your craft level without constant input — a real stabiliser gyroscope."
 	quest.874477FFDA223E45.title: "Gyroscope Stabilizer"
+	quest.8A71DE848D8CF909.quest_desc: "Raccoons run the streets; roadruns outrun nothing but try. Collect what they shed."
+	quest.8A71DE848D8CF909.title: "Tail and Feather"
 	quest.8D17BED97C8E9B3C.title: "Return Scroll"
 	quest.8F28746255EFDDD7.title: "Sweet Forage"
 	quest.944B7FF1DCA61756.quest_desc: "A farmer's tools become a cook's. Start with the board."
@@ -2803,6 +2833,8 @@
 	quest.94FFE979874F98F2.title: "See Farther"
 	quest.99AA038B061ACA64.title: "Thatch Roof"
 	quest.9B61CAB9AA0EE6B2.title: "Cabbage Patch"
+	quest.9BD64ED868F5EB12.quest_desc: "The world is full of things that would end you. Start with a sword and a change of plans."
+	quest.9BD64ED868F5EB12.title: "Arm Yourself"
 	quest.9C8C9544B2DF3883.quest_desc: "Tiles underfoot, girders overhead, nixie tubes glowing — finished."
 	quest.9C8C9544B2DF3883.title: "Yard Engineer"
 	quest.9F53B8B6BA4318AF.title: "Spice Route"
@@ -2842,20 +2874,29 @@
 	quest.CFB5A6CFF97484E1.title: "Map the World"
 	quest.D76ECEE6F5D7965E.quest_desc: "Frames, ropes, lamps, hearths — the yard knows your name."
 	quest.D76ECEE6F5D7965E.title: "Yard Veteran"
+	quest.D7D72B894596FEEC.quest_desc: "Gazelles and moose wear their armour on their heads. Ask nicely — or not."
+	quest.D7D72B894596FEEC.title: "Horns of the Beasts"
 	quest.DA8C184A42AD32C8.quest_desc: "The world is bigger than your island. Grab a compass — and a reason to walk."
 	quest.DA8C184A42AD32C8.title: "Beyond the Horizon"
 	quest.DE0A562B09E5E898.quest_desc: "One table, every cook's pride. Set it and carry it off."
 	quest.DE0A562B09E5E898.title: "The Long Table"
 	quest.DE580904EFF9D4A4.quest_desc: "The base is built, the lights are lit, the table is set. Welcome home — claim the whole wonder spread."
 	quest.DE580904EFF9D4A4.title: "Home in the Sky"
+	quest.E1F0D2EA5FFE1B1B.quest_desc: "Zombies and skeletons walk everywhere. Clear the local graveyard shift — 15 of each."
+	quest.E1F0D2EA5FFE1B1B.title: "Undead Patrol"
 	quest.E29521023C87C0A9.quest_desc: "Every industrial kitchen starts with heat. Build the oven."
 	quest.E29521023C87C0A9.title: "The Oven"
 	quest.E3074BB0AA6E9177.quest_desc: "Table built, atlas drawn, horizon scoped — the map is yours."
 	quest.E3074BB0AA6E9177.title: "Master Cartographer"
 	quest.E31CD69FF5317D78.quest_desc: "Timber frames turn stone walls into something that feels lived-in."
 	quest.E31CD69FF5317D78.title: "Timber Frame"
+	quest.E37109216A2EB7D1.quest_desc: "Bosses felled, beasts tracked, armoury full. There is nothing left in the world that scares you — claim the trophy spread."
+	quest.E37109216A2EB7D1.title: "Apex Predator"
 	quest.E38A2F635242ECB5.title: "Golden Crate"
+	quest.E5D5EA8DD66D2344.title: "Diamond Edge"
 	quest.EA7F0149737B6810.title: "Warp Dust"
+	quest.F421342967127CEA.quest_desc: "Why walk up to a thing when you can throw a knife at it from across the yard?"
+	quest.F421342967127CEA.title: "Throwing Knives"
 	quest.F60B5394BA33B1E2.quest_desc: "Pot, skillet, stove — the kitchen breathes under your command."
 	quest.F60B5394BA33B1E2.title: "Sous Chef"
 	quest.FEA462924E466430.quest_desc: "The next world awaits. Mine obsidian and frame a portal."
