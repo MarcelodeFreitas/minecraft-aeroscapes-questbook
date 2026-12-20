@@ -79,8 +79,8 @@
 				{
 					id: "E3490ACC937DE5BB"
 					exclude_from_claim_all: true
-					table_id: 2756780125622931603
-					type: "random"
+					table_id: 8290858800474958918
+					type: "choice"
 				}
 			]
 			shape: "pentagon"

@@ -122,6 +122,37 @@ def test_lang_coverage(tmp_path):
     assert "missing_chapter_title" in CRITICAL_KINDS
 
 
+def test_table_entries_validated(tmp_path):
+    """Items INSIDE reward tables must be valid too (the copycat_wing bug class)."""
+    quests = tmp_path / "quests"
+    valid = tmp_path / "valid-items.txt"
+    valid.write_text("create:brass_ingot\n", encoding="utf-8")
+
+    _write(quests / "reward_tables" / "bad_table.snbt", """{
+\tid: "AAAAAAAAAAAAAAAA"
+\tloot_size: 1
+\trewards: [
+\t\t{ count: 4, id: "BBBBBBBBBBBBBBBB", item: { count: 1, id: "create:brass_ingot" } }
+\t\t{ count: 1, id: "CCCCCCCCCCCCCCCC", item: { count: 1, id: "absentmod:ghost_item" } }
+\t]
+}""")
+
+    _write(quests / "chapters" / "demo.snbt", """{
+\tid: "DEMOCHAPTER000001"
+\tquests: [
+\t\t{ id: "QUEST0000000001",
+\t\t  rewards: [{ exclude_from_claim_all: true, id: "REWARD000000001",
+\t\t              table_id: 12297829382473034410L, type: "random" }] }
+\t]
+}""")
+
+    problems = validate(quests, valid)
+    bad = [p for p in problems if p.kind == "unknown_item" and "absentmod:ghost_item" in p.detail]
+    assert bad, problems
+    # the valid table entry must not be flagged
+    assert not any(p.kind == "unknown_item" and "create:brass_ingot" in p.detail for p in problems)
+
+
 def test_real_repo_validates_clean(tmp_path):
     """Smoke test against the actual repo quests dir (skipped until Task 2 lands)."""
     repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

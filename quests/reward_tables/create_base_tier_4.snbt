@@ -18,7 +18,7 @@
 				count: 1
 				id: "create:brass_ingot"
 			}
-			weight: 0.825f
+			weight: 0.825d
 		}
 		{
 			count: 64
@@ -27,7 +27,7 @@
 				count: 1
 				id: "create:brass_ingot"
 			}
-			weight: 0.125f
+			weight: 0.125d
 		}
 		{
 			count: 4
@@ -44,7 +44,7 @@
 				count: 1
 				id: "create:brass_casing"
 			}
-			weight: 0.825f
+			weight: 0.825d
 		}
 		{
 			count: 16
@@ -126,8 +126,20 @@
 				id: "create:item_vault"
 			}
 		}
-		{ id: "5241E7A40CF07CA8", item: { count: 1, id: "create:stock_link" } }
-		{ id: "39761C896A37D429", item: { count: 1, id: "create:packager" } }
+		{
+			id: "5241E7A40CF07CA8"
+			item: {
+				count: 1
+				id: "create:stock_link"
+			}
+		}
+		{
+			id: "39761C896A37D429"
+			item: {
+				count: 1
+				id: "create:packager"
+			}
+		}
 		{
 			count: 2
 			id: "1ABDB7BC7A6D39B3"
@@ -135,6 +147,57 @@
 				count: 1
 				id: "create:blaze_cake"
 			}
+		}
+		{
+			id: "73741ADB0F9934FA"
+			item: {
+				count: 1
+				id: "minecraft:glowstone"
+			}
+			count: 8
+			weight: 0.8d
+		}
+		{
+			id: "892C609327A25076"
+			item: {
+				count: 1
+				id: "minecraft:chain"
+			}
+			count: 4
+			weight: 0.7d
+		}
+		{
+			id: "0C8173B3F17BBE2C"
+			item: {
+				count: 1
+				id: "create:adjustable_chain_gearshift"
+			}
+			weight: 0.6d
+		}
+		{
+			id: "80579E096B93DDB9"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 0.06d
+		}
+		{
+			id: "A0EC839575DEB352"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 2
+			weight: 0.07d
+		}
+		{
+			id: "31E72CB8BC4421A9"
+			item: {
+				count: 1
+				id: "minecraft:music_disc_ward"
+			}
+			weight: 0.04d
 		}
 	]
 }

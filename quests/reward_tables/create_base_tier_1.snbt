@@ -42,7 +42,7 @@
 				count: 1
 				id: "create:andesite_alloy"
 			}
-			weight: 0.75f
+			weight: 0.75d
 		}
 		{
 			count: 4
@@ -92,7 +92,13 @@
 				id: "create:large_cogwheel"
 			}
 		}
-		{ id: "17CAC19E38E91075", item: { count: 1, id: "create:andesite_casing" } }
+		{
+			id: "17CAC19E38E91075"
+			item: {
+				count: 1
+				id: "create:andesite_casing"
+			}
+		}
 		{
 			count: 4
 			id: "663727B87DDCEFCC"
@@ -100,6 +106,66 @@
 				count: 1
 				id: "create:andesite_casing"
 			}
+		}
+		{
+			id: "72D5E648FA60B8D8"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 6
+		}
+		{
+			id: "062CB7BA365E2598"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			count: 16
+			weight: 0.9d
+		}
+		{
+			id: "06402449E9D6CD55"
+			item: {
+				count: 1
+				id: "create:cardboard"
+			}
+			count: 8
+			weight: 0.8d
+		}
+		{
+			id: "92B889C3AD3E9A8F"
+			item: {
+				count: 1
+				id: "minecraft:oak_log"
+			}
+			count: 8
+			weight: 0.7d
+		}
+		{
+			id: "7B3121DD74529BD7"
+			item: {
+				count: 1
+				id: "create:hand_crank"
+			}
+			weight: 0.1d
+		}
+		{
+			id: "56BDB11BD748B38F"
+			item: {
+				count: 1
+				id: "minecraft:amethyst_shard"
+			}
+			count: 4
+			weight: 0.08d
+		}
+		{
+			id: "E9ECD492D154D9C2"
+			item: {
+				count: 1
+				id: "minecraft:cake"
+			}
+			weight: 0.06d
 		}
 	]
 }

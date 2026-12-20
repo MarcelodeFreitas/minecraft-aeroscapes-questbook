@@ -42,10 +42,22 @@
 				count: 1
 				id: "create:andesite_alloy"
 			}
-			weight: 0.825f
+			weight: 0.825d
 		}
-		{ id: "6FDD40EC3371E2CA", item: { count: 1, id: "create:vertical_gearbox" } }
-		{ id: "0568DFE8BB71F252", item: { count: 1, id: "create:gearbox" } }
+		{
+			id: "6FDD40EC3371E2CA"
+			item: {
+				count: 1
+				id: "create:vertical_gearbox"
+			}
+		}
+		{
+			id: "0568DFE8BB71F252"
+			item: {
+				count: 1
+				id: "create:gearbox"
+			}
+		}
 		{
 			count: 2
 			id: "066B1A72FAED5D6D"
@@ -78,14 +90,81 @@
 				id: "create:andesite_funnel"
 			}
 		}
-		{ id: "31F78613C485C25E", item: { count: 1, id: "create:chute" } }
+		{
+			id: "31F78613C485C25E"
+			item: {
+				count: 1
+				id: "create:chute"
+			}
+		}
 		{
 			id: "36C9CB14F526D5ED"
 			item: {
 				count: 1
 				id: "create:large_water_wheel"
 			}
-			weight: 0.75f
+			weight: 0.75d
+		}
+		{
+			id: "1FFBD813B2C929CF"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			count: 4
+			weight: 0.9d
+		}
+		{
+			id: "4F4E8189C4A1A0BB"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			count: 16
+			weight: 0.9d
+		}
+		{
+			id: "E01425614342ACEF"
+			item: {
+				count: 1
+				id: "create:rose_quartz"
+			}
+			count: 4
+			weight: 0.8d
+		}
+		{
+			id: "CF2E900B7458ADD6"
+			item: {
+				count: 1
+				id: "create:hand_crank"
+			}
+			count: 2
+			weight: 0.6d
+		}
+		{
+			id: "225D57C9C1F217CF"
+			item: {
+				count: 1
+				id: "create:propeller"
+			}
+			weight: 0.1d
+		}
+		{
+			id: "5E59198B032E95AD"
+			item: {
+				count: 1
+				id: "minecraft:item_frame"
+			}
+			count: 2
+			weight: 0.08d
+		}
+		{
+			id: "5975B24D6BF4DC8B"
+			item: {
+				count: 1
+				id: "minecraft:cake"
+			}
+			weight: 0.05d
 		}
 	]
 }

@@ -91,5 +91,89 @@
 				id: "simulated:laser_sensor"
 			}
 		}
+		{
+			id: "C77DC3B8BE3691AA"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 6
+		}
+		{
+			id: "D2C6C3C3685A7BAD"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			count: 8
+			weight: 0.9d
+		}
+		{
+			id: "AE464FF6BE3190B7"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			count: 4
+			weight: 0.9d
+		}
+		{
+			id: "7A2907C251D0915D"
+			item: {
+				count: 1
+				id: "create:electron_tube"
+			}
+			count: 2
+			weight: 0.7d
+		}
+		{
+			id: "9F23E1352534DB01"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			weight: 0.7d
+		}
+		{
+			id: "E498C7F2DCA69F95"
+			item: {
+				count: 1
+				id: "simulated:throttle_lever"
+			}
+			weight: 0.08d
+		}
+		{
+			id: "CB98CDE4172ACE89"
+			item: {
+				count: 1
+				id: "minecraft:firework_rocket"
+			}
+			count: 16
+			weight: 0.06d
+		}
+		{
+			id: "D1963F71384145D7"
+			item: {
+				count: 1
+				id: "aeronautics:pearlescent_levitite"
+			}
+			weight: 0.05d
+		}
+		{
+			id: "6AE8E1EBD5614218"
+			item: {
+				count: 1
+				id: "gyro:gyroscope"
+			}
+			weight: 0.04d
+		}
+		{
+			id: "46061C881F45C15C"
+			item: {
+				count: 1
+				id: "minecraft:music_disc_otherside"
+			}
+			weight: 0.03d
+		}
 	]
 }

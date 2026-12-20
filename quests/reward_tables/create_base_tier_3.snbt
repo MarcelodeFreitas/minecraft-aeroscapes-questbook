@@ -51,7 +51,13 @@
 				id: "create:copper_sheet"
 			}
 		}
-		{ id: "71BEFA447C813B0D", item: { count: 1, id: "create:clutch" } }
+		{
+			id: "71BEFA447C813B0D"
+			item: {
+				count: 1
+				id: "create:clutch"
+			}
+		}
 		{
 			count: 2
 			id: "47E59EF579E53737"
@@ -60,7 +66,13 @@
 				id: "create:clutch"
 			}
 		}
-		{ id: "185FF075A71129AE", item: { count: 1, id: "create:gearshift" } }
+		{
+			id: "185FF075A71129AE"
+			item: {
+				count: 1
+				id: "create:gearshift"
+			}
+		}
 		{
 			count: 2
 			id: "75B8458E4EE17B90"
@@ -100,7 +112,7 @@
 				count: 1
 				id: "minecraft:copper_block"
 			}
-			weight: 0.75f
+			weight: 0.75d
 		}
 		{
 			count: 16
@@ -109,7 +121,7 @@
 				count: 1
 				id: "minecraft:copper_block"
 			}
-			weight: 0.05f
+			weight: 0.05d
 		}
 		{
 			count: 4
@@ -118,7 +130,7 @@
 				count: 1
 				id: "create:fluid_pipe"
 			}
-			weight: 0.825f
+			weight: 0.825d
 		}
 		{
 			count: 8
@@ -135,9 +147,15 @@
 				count: 1
 				id: "create:fluid_pipe"
 			}
-			weight: 0.825f
+			weight: 0.825d
 		}
-		{ id: "5DBA401417E5A407", item: { count: 1, id: "create:fluid_tank" } }
+		{
+			id: "5DBA401417E5A407"
+			item: {
+				count: 1
+				id: "create:fluid_tank"
+			}
+		}
 		{
 			count: 2
 			id: "2050728152AAB4A1"
@@ -146,9 +164,27 @@
 				id: "create:redstone_link"
 			}
 		}
-		{ id: "39D3C9D5695FD4AF", item: { count: 1, id: "create:speedometer" } }
-		{ id: "69CCE5DAAFF45536", item: { count: 1, id: "create:stressometer" } }
-		{ id: "139CB250AA438AC9", item: { count: 1, id: "create:chain_conveyor" } }
+		{
+			id: "39D3C9D5695FD4AF"
+			item: {
+				count: 1
+				id: "create:speedometer"
+			}
+		}
+		{
+			id: "69CCE5DAAFF45536"
+			item: {
+				count: 1
+				id: "create:stressometer"
+			}
+		}
+		{
+			id: "139CB250AA438AC9"
+			item: {
+				count: 1
+				id: "create:chain_conveyor"
+			}
+		}
 		{
 			count: 16
 			id: "396AA740E8563281"
@@ -156,6 +192,31 @@
 				count: 1
 				id: "create:cardboard"
 			}
+		}
+		{
+			id: "3A68CA1B25139F16"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			count: 4
+			weight: 0.08d
+		}
+		{
+			id: "289854A2EE27EC7C"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 0.05d
+		}
+		{
+			id: "AFEB6AC2D46624EA"
+			item: {
+				count: 1
+				id: "minecraft:music_disc_stal"
+			}
+			weight: 0.04d
 		}
 	]
 }

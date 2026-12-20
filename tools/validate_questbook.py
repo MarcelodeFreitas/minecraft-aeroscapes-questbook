@@ -107,6 +107,24 @@ def _walk_table_refs(node, out: list[int]) -> None:
             _walk_table_refs(v, out)
 
 
+def _check_table_items(quests_dir: Path, valid: set[str], problems: list[Problem]) -> None:
+    """Items INSIDE reward tables must be valid too (a dead table entry is a
+    silent reward failure when the table is pulled)."""
+    rt_dir = quests_dir / "reward_tables"
+    if not rt_dir.is_dir():
+        return
+    for f in sorted(rt_dir.glob("*.snbt")):
+        try:
+            t = snbt.loads(f.read_text(encoding="utf-8-sig"))
+        except snbt.SNBTError:
+            continue
+        refs: list[str] = []
+        _walk_items(t, refs)
+        for ref in refs:
+            if ref not in valid:
+                problems.append(Problem("unknown_item", ref + " (table entry)", f.name))
+
+
 def validate(quests_dir: Path | str, valid_items: Path | str) -> list[Problem]:
     quests_dir = Path(quests_dir)
     valid = _load_valid_items(Path(valid_items))
@@ -183,6 +201,8 @@ def validate(quests_dir: Path | str, valid_items: Path | str) -> list[Problem]:
     for dep, rel in all_deps:
         if dep not in known_ids:
             problems.append(Problem("broken_dependency", f"dependency {dep} not found", rel))
+
+    _check_table_items(quests_dir, valid, problems)
 
     referenced_tables = set()
     for cf in chapter_files:

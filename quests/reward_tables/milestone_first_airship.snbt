@@ -1,0 +1,63 @@
+{
+	id: "DFC07267BFC3FBD3"
+	loot_size: 2
+	order_index: 31
+	rewards: [
+		{
+			id: "19D94B042C2DAF4A"
+			item: {
+				count: 1
+				id: "minecraft:firework_rocket"
+			}
+			count: 32
+		}
+		{
+			id: "7649C77B8BF414D6"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 3
+		}
+		{
+			id: "391CBEF56CB7C0CF"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 2
+		}
+		{
+			id: "F70C7DE6552AF1ED"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			count: 2
+		}
+		{
+			id: "84C8C0C9C8006AD1"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			count: 16
+		}
+		{
+			id: "F63626FCB80E12DA"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 12
+		}
+		{
+			id: "48023E93D1C74ECE"
+			item: {
+				count: 1
+				id: "minecraft:cake"
+			}
+			count: 2
+		}
+	]
+}

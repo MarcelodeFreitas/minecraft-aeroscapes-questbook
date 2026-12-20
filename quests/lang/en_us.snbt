@@ -2777,4 +2777,7 @@
 	quest.6E3D443D2716F4B1.quest_desc: "Trade the wheel for precision — joystick control for your contraption."
 	quest.6DCB38C89448B966.title: "Skyfarer"
 	quest.6DCB38C89448B966.quest_desc: "Self-aiming thrust, steam lift and a hull that shimmers with pearlescent levitite. The trial of a true skyfarer — the sky is yours."
+	reward_table.730F0C26F53B2C46.title: "Milestone Cache"
+	reward_table.DFC07267BFC3FBD3.title: "First Flight Cache"
+	reward_table.AACA6C70B1679E58.title: "Skyfarer's Hoard"
 }

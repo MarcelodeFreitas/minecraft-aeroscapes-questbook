@@ -35,7 +35,13 @@
 				id: "create:crushing_wheel"
 			}
 		}
-		{ id: "19C276F0E1789F1A", item: { count: 1, id: "create:precision_mechanism" } }
+		{
+			id: "19C276F0E1789F1A"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+		}
 		{
 			count: 2
 			id: "030CB41AA69F2494"
@@ -51,7 +57,7 @@
 				count: 1
 				id: "create:precision_mechanism"
 			}
-			weight: 0.325f
+			weight: 0.325d
 		}
 		{
 			id: "5A4A0DAC731A7007"
@@ -59,7 +65,7 @@
 				count: 1
 				id: "create:creative_blaze_cake"
 			}
-			weight: 0.125f
+			weight: 0.125d
 		}
 		{
 			count: 256
@@ -68,6 +74,75 @@
 				count: 1
 				id: "create:track"
 			}
+		}
+		{
+			id: "3CEF869CCBE61BF3"
+			item: {
+				count: 1
+				id: "create:railway_casing"
+			}
+			count: 8
+			weight: 0.8d
+		}
+		{
+			id: "2E1B4A5B5EC82E3E"
+			item: {
+				count: 1
+				id: "create:brass_casing"
+			}
+			count: 8
+			weight: 0.8d
+		}
+		{
+			id: "1F9BB77D7AB945BE"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+			count: 4
+			weight: 0.5d
+		}
+		{
+			id: "F65C0CFEB275B2E1"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 2
+			weight: 0.6d
+		}
+		{
+			id: "7F07A8D4AF8EA703"
+			item: {
+				count: 1
+				id: "minecraft:cake"
+			}
+			count: 2
+			weight: 0.06d
+		}
+		{
+			id: "2361E3A0B15F3DF2"
+			item: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			weight: 0.05d
+		}
+		{
+			id: "91D4001F1BE3F56F"
+			item: {
+				count: 1
+				id: "minecraft:music_disc_pigstep"
+			}
+			weight: 0.03d
+		}
+		{
+			id: "EB4508ED499FEF3C"
+			item: {
+				count: 1
+				id: "minecraft:elytra"
+			}
+			weight: 0.02d
 		}
 	]
 }

@@ -2238,8 +2238,8 @@
 				{
 					id: "4C3C7A8C85440C11"
 					exclude_from_claim_all: true
-					table_id: 2055417731731155192
-					type: "random"
+					table_id: 8290858800474958918
+					type: "choice"
 				}
 			]
 		}
@@ -3159,8 +3159,8 @@
 				{
 					id: "4B8DBDE7814E1B82"
 					exclude_from_claim_all: true
-					table_id: 8057626479548051970
-					type: "random"
+					table_id: 16123012455910865875
+					type: "choice"
 				}
 			]
 			shape: "hexagon"
@@ -3368,8 +3368,8 @@
 				{
 					id: "C5B9BE3944E18FE9"
 					exclude_from_claim_all: true
-					table_id: 8057626479548051970
-					type: "random"
+					table_id: 12306768163011796568
+					type: "all_table"
 				}
 			]
 			shape: "hexagon"

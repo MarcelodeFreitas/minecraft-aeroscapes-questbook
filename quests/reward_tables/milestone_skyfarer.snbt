@@ -1,0 +1,67 @@
+{
+	id: "AACA6C70B1679E58"
+	loot_size: 3
+	order_index: 32
+	rewards: [
+		{
+			id: "E5F49F63B1C0FF0C"
+			item: {
+				count: 1
+				id: "minecraft:elytra"
+			}
+		}
+		{
+			id: "816FA494C5A9DFC4"
+			item: {
+				count: 1
+				id: "minecraft:firework_rocket"
+			}
+			count: 32
+		}
+		{
+			id: "90DD4FF4BB7CF588"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 3
+		}
+		{
+			id: "5D8E86C9CC739719"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 2
+		}
+		{
+			id: "F742A3E41D7BB9BA"
+			item: {
+				count: 1
+				id: "aeronautics:pearlescent_levitite"
+			}
+		}
+		{
+			id: "6F441CBBB39CBFE4"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+		}
+		{
+			id: "75F107FF77B5BC8B"
+			item: {
+				count: 1
+				id: "minecraft:music_disc_pigstep"
+			}
+		}
+		{
+			id: "BDD8159FB42003E2"
+			item: {
+				count: 1
+				id: "minecraft:cake"
+			}
+			count: 2
+		}
+	]
+}

@@ -3,9 +3,27 @@
 	loot_size: 1
 	order_index: 0
 	rewards: [
-		{ id: "2A49CC5C4E4FF4F8", item: { count: 1, id: "simulated:physics_assembler" } }
-		{ id: "7416E74A3A453858", item: { count: 1, id: "simulated:contraption_diagram" } }
-		{ id: "56EA25FE03775095", item: { count: 1, id: "simulated:honey_glue" } }
+		{
+			id: "2A49CC5C4E4FF4F8"
+			item: {
+				count: 1
+				id: "simulated:physics_assembler"
+			}
+		}
+		{
+			id: "7416E74A3A453858"
+			item: {
+				count: 1
+				id: "simulated:contraption_diagram"
+			}
+		}
+		{
+			id: "56EA25FE03775095"
+			item: {
+				count: 1
+				id: "simulated:honey_glue"
+			}
+		}
 		{
 			count: 2
 			id: "0BE8C4D1B6362544"
@@ -23,7 +41,7 @@
 				id: "aeronautics:white_envelope"
 			}
 			random_bonus: 4
-			weight: 0.65f
+			weight: 0.65d
 		}
 		{
 			id: "0C132F621C1E86B6"
@@ -31,7 +49,7 @@
 				count: 1
 				id: "aeronautics:adjustable_burner"
 			}
-			weight: 0.75f
+			weight: 0.75d
 		}
 		{
 			count: 4
@@ -49,7 +67,7 @@
 				id: "aeronautics:levitite_blend_bucket"
 			}
 			random_bonus: 1
-			weight: 0.6f
+			weight: 0.6d
 		}
 		{
 			id: "12B1891128514BC0"
@@ -57,7 +75,75 @@
 				count: 1
 				id: "simulated:red_portable_engine"
 			}
-			weight: 0.5f
+			weight: 0.5d
+		}
+		{
+			id: "E545B0DB00C4D37D"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 6
+		}
+		{
+			id: "0C057BD79B9FD97C"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			count: 8
+			weight: 0.9d
+		}
+		{
+			id: "B816D9D40D7290D1"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			count: 4
+			weight: 0.9d
+		}
+		{
+			id: "9B4C2705AA249F75"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			count: 16
+			weight: 0.8d
+		}
+		{
+			id: "42F8D1E5D24FFAFE"
+			item: {
+				count: 1
+				id: "simulated:auger_shaft"
+			}
+			weight: 0.6d
+		}
+		{
+			id: "7027C5865CFC57A9"
+			item: {
+				count: 1
+				id: "simulated:laser_pointer"
+			}
+			weight: 0.1d
+		}
+		{
+			id: "F9790D9E147C3E29"
+			item: {
+				count: 1
+				id: "minecraft:firework_rocket"
+			}
+			count: 8
+			weight: 0.06d
+		}
+		{
+			id: "DD825FE81243A23E"
+			item: {
+				count: 1
+				id: "aeronautics:aviators_goggles"
+			}
+			weight: 0.08d
 		}
 	]
 }
