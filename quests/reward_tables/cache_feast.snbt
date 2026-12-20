@@ -1,0 +1,180 @@
+{
+	id: "F535A8BAC03D6A71"
+	loot_size: 1
+	order_index: 40
+	rewards: [
+		{
+			id: "701D685A65ACC113"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 8
+		}
+		{
+			id: "A0AB8EEEACE7C924"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			count: 6
+		}
+		{
+			id: "9936DAD337BA1880"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			count: 6
+			weight: 0.9d
+		}
+		{
+			id: "EA9B1A3D23502864"
+			item: {
+				count: 1
+				id: "minecraft:cake"
+			}
+			weight: 0.5d
+		}
+		{
+			id: "55175E755C4FAAE0"
+			item: {
+				count: 1
+				id: "farmersdelight:apple_pie"
+			}
+			count: 2
+			weight: 0.8d
+		}
+		{
+			id: "EC84FC1F7315996F"
+			item: {
+				count: 1
+				id: "farmersdelight:organic_compost"
+			}
+			count: 8
+			weight: 0.8d
+		}
+		{
+			id: "C49EA0B8C6ECEBE2"
+			item: {
+				count: 1
+				id: "farmersdelight:brown_mushroom_colony"
+			}
+			count: 2
+			weight: 0.7d
+		}
+		{
+			id: "D5771DB071ACC303"
+			item: {
+				count: 1
+				id: "croptopia:strawberry"
+			}
+			count: 8
+			weight: 0.9d
+		}
+		{
+			id: "8F8695762FFFBB7B"
+			item: {
+				count: 1
+				id: "croptopia:artichoke"
+			}
+			count: 8
+			weight: 0.9d
+		}
+		{
+			id: "0AE048A7CC5DD358"
+			item: {
+				count: 1
+				id: "croptopia:rice"
+			}
+			count: 8
+			weight: 0.8d
+		}
+		{
+			id: "6866EF1BF8504B8B"
+			item: {
+				count: 1
+				id: "croptopia:tomato"
+			}
+			count: 8
+			weight: 0.8d
+		}
+		{
+			id: "69E7141BF6F3A54D"
+			item: {
+				count: 1
+				id: "brewinandchewin:jerky"
+			}
+			count: 4
+			weight: 0.8d
+		}
+		{
+			id: "C3D7E24BAEC971C1"
+			item: {
+				count: 1
+				id: "brewinandchewin:kombucha"
+			}
+			count: 2
+			weight: 0.7d
+		}
+		{
+			id: "6AF7D13B196D204D"
+			item: {
+				count: 1
+				id: "natures_delight:coconut_pancakes"
+			}
+			count: 2
+			weight: 0.7d
+		}
+		{
+			id: "71A2A1C473C7C1BE"
+			item: {
+				count: 1
+				id: "fungidelight:creamy_morel_soup"
+			}
+			count: 2
+			weight: 0.7d
+		}
+		{
+			id: "ED69299D1A94D2D1"
+			item: {
+				count: 1
+				id: "delightfulcreators:hot_cocoa_bucket"
+			}
+			weight: 0.6d
+		}
+		{
+			id: "3E72156F30777141"
+			item: {
+				count: 1
+				id: "minecraft:music_disc_5"
+			}
+			weight: 0.04d
+		}
+		{
+			id: "AC58F968EFA975A2"
+			item: {
+				count: 1
+				id: "minecraft:cake"
+			}
+			count: 2
+			weight: 0.06d
+		}
+		{
+			id: "5E2FBDE0B8EAB26F"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 0.06d
+		}
+		{
+			id: "C91A5C4C8B0FAEA3"
+			item: {
+				count: 1
+				id: "brewinandchewin:dread_nog"
+			}
+			weight: 0.05d
+		}
+	]
+}

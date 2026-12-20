@@ -1,0 +1,198 @@
+{
+	id: "A1B83F179C334B9E"
+	loot_size: 1
+	order_index: 40
+	rewards: [
+		{
+			id: "625B046832B82721"
+			item: {
+				count: 1
+				id: "minecraft:lantern"
+			}
+			count: 4
+		}
+		{
+			id: "1C3349C1481F9927"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			count: 16
+		}
+		{
+			id: "C8BAAC094F391050"
+			item: {
+				count: 1
+				id: "map_atlases:atlas_generic"
+			}
+			weight: 0.5d
+		}
+		{
+			id: "C5D340734C44C69E"
+			item: {
+				count: 1
+				id: "waystones:waystone"
+			}
+			weight: 0.4d
+		}
+		{
+			id: "20187637A6D4947F"
+			item: {
+				count: 1
+				id: "aeroscapes:quickslate"
+			}
+			count: 8
+			weight: 0.8d
+		}
+		{
+			id: "33EA7A85ECF43664"
+			item: {
+				count: 1
+				id: "aeroscapes:polished_quickslate"
+			}
+			count: 4
+			weight: 0.7d
+		}
+		{
+			id: "5326EF4272E28534"
+			item: {
+				count: 1
+				id: "galosphere:allurite_shard"
+			}
+			count: 4
+			weight: 0.7d
+		}
+		{
+			id: "89AD18E0EACC53DD"
+			item: {
+				count: 1
+				id: "galosphere:chandelier"
+			}
+			weight: 0.5d
+		}
+		{
+			id: "1B5526E4DE31031A"
+			item: {
+				count: 1
+				id: "natures_spirit:aspen_log"
+			}
+			count: 8
+			weight: 0.8d
+		}
+		{
+			id: "C6392B551F8441BF"
+			item: {
+				count: 1
+				id: "supplementaries:hourglass"
+			}
+			weight: 0.5d
+		}
+		{
+			id: "672D39E96EA840E8"
+			item: {
+				count: 1
+				id: "supplementaries:sack"
+			}
+			weight: 0.4d
+		}
+		{
+			id: "709E79956CC9E834"
+			item: {
+				count: 1
+				id: "quark:myalite_crystal"
+			}
+			count: 2
+			weight: 0.6d
+		}
+		{
+			id: "7778A48A494D41B1"
+			item: {
+				count: 1
+				id: "quark:red_crystal_lamp"
+			}
+			weight: 0.5d
+		}
+		{
+			id: "11262A77B28805BE"
+			item: {
+				count: 1
+				id: "quark:backpack"
+			}
+			weight: 0.3d
+		}
+		{
+			id: "D9AD73E784D671FB"
+			item: {
+				count: 1
+				id: "reliable_gliders:glider"
+			}
+			weight: 0.3d
+		}
+		{
+			id: "2449DDD1675E99DE"
+			item: {
+				count: 1
+				id: "windchimes:copper_chime"
+			}
+			weight: 0.4d
+		}
+		{
+			id: "B8E43445C05EC98E"
+			item: {
+				count: 1
+				id: "windchimes:dreamcatcher"
+			}
+			weight: 0.3d
+		}
+		{
+			id: "CF1A3237D2CEF824"
+			item: {
+				count: 1
+				id: "minecraft:item_frame"
+			}
+			count: 2
+			weight: 0.08d
+		}
+		{
+			id: "96492C15FBD8F0E0"
+			item: {
+				count: 1
+				id: "minecraft:spyglass"
+			}
+			weight: 0.1d
+		}
+		{
+			id: "E7A2111C8CA7EFCA"
+			item: {
+				count: 1
+				id: "aeroscapes:music_disc_view"
+			}
+			weight: 0.03d
+		}
+		{
+			id: "621E9555004C3668"
+			item: {
+				count: 1
+				id: "aeroscapes:music_disc_yaw"
+			}
+			weight: 0.03d
+		}
+		{
+			id: "D70B4EB1413152C1"
+			item: {
+				count: 1
+				id: "minecraft:elytra"
+			}
+			weight: 0.02d
+		}
+		{
+			id: "C103C1C30FF12CF5"
+			item: {
+				count: 1
+				id: "minecraft:firework_rocket"
+			}
+			count: 16
+			weight: 0.06d
+		}
+	]
+}

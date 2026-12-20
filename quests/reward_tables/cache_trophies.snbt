@@ -1,0 +1,160 @@
+{
+	id: "2C6C92FA8315106D"
+	loot_size: 1
+	order_index: 40
+	rewards: [
+		{
+			id: "B68B158C9FB6EAF9"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			count: 8
+		}
+		{
+			id: "920B468EF38982AE"
+			item: {
+				count: 1
+				id: "minecraft:bow"
+			}
+			weight: 0.8d
+		}
+		{
+			id: "C0EBECAC37E7158A"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			count: 16
+		}
+		{
+			id: "BAC9398B72D0221A"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			count: 6
+			weight: 0.9d
+		}
+		{
+			id: "C94FC11C413A0BB0"
+			item: {
+				count: 1
+				id: "kitchenprojectiles:iron_knife_throwing"
+			}
+			count: 4
+			weight: 0.7d
+		}
+		{
+			id: "F6042260E5528A67"
+			item: {
+				count: 1
+				id: "kitchenprojectiles:diamond_knife_throwing"
+			}
+			count: 2
+			weight: 0.5d
+		}
+		{
+			id: "7137B54089D231BA"
+			item: {
+				count: 1
+				id: "alexsmobs:bear_fur"
+			}
+			count: 4
+			weight: 0.7d
+		}
+		{
+			id: "01DE2F3FFE5A4329"
+			item: {
+				count: 1
+				id: "alexsmobs:raccoon_tail"
+			}
+			count: 2
+			weight: 0.6d
+		}
+		{
+			id: "36EDA95AABD36B04"
+			item: {
+				count: 1
+				id: "alexsmobs:dropbear_claw"
+			}
+			count: 2
+			weight: 0.5d
+		}
+		{
+			id: "C88E3619FC3DD66A"
+			item: {
+				count: 1
+				id: "alexsmobs:lobster_tail"
+			}
+			count: 4
+			weight: 0.6d
+		}
+		{
+			id: "D950C8728636B321"
+			item: {
+				count: 1
+				id: "alexsmobs:froststalker_horn"
+			}
+			weight: 0.4d
+		}
+		{
+			id: "19C17505279B5697"
+			item: {
+				count: 1
+				id: "alexsmobs:gazelle_horn"
+			}
+			weight: 0.4d
+		}
+		{
+			id: "DF2DCD84C10E735B"
+			item: {
+				count: 1
+				id: "minecraft:music_disc_otherside"
+			}
+			weight: 0.03d
+		}
+		{
+			id: "9FF9E1D5040E96BF"
+			item: {
+				count: 1
+				id: "minecraft:creeper_head"
+			}
+			weight: 0.04d
+		}
+		{
+			id: "3335053A4C060CCA"
+			item: {
+				count: 1
+				id: "minecraft:skeleton_skull"
+			}
+			weight: 0.04d
+		}
+		{
+			id: "8D783230E2F93CB4"
+			item: {
+				count: 1
+				id: "minecraft:wither_skeleton_skull"
+			}
+			weight: 0.02d
+		}
+		{
+			id: "0C13C1D75197A934"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 2
+			weight: 0.07d
+		}
+		{
+			id: "B46A5DF770A1330C"
+			item: {
+				count: 1
+				id: "minecraft:firework_rocket"
+			}
+			count: 16
+			weight: 0.06d
+		}
+	]
+}
