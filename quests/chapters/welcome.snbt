@@ -7,6 +7,7 @@
 				"55CCB153EED9552E"
 				"B825DA3D986116D7"
 				"A830FD2983D8D5D0"
+				"A10B2DECBD38E319"
 			]
 			icon: {
 				id: "aeronautics:aviators_goggles"
@@ -351,8 +352,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 7.794d
-			y: -4.5d
+			x: 9.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -439,8 +440,96 @@
 					type: "checkmark"
 				}
 			]
-			x: -7.794d
-			y: -4.5d
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"023B2EE2F6BCD9A4"
+				"E29521023C87C0A9"
+				"829195648EFAA9D5"
+				"C263E34CC4573C02"
+				"0ACB89918D444106"
+				"6962A8131C49D935"
+				"6A1B4CF874F163ED"
+				"10427229455AD224"
+				"193C730350FE37AB"
+				"217470D04076CD47"
+				"4843DB985AA2E01D"
+				"B651CA8C6F45A3DB"
+				"548EF4B91F125ED0"
+				"C7BB57EF617D1BAB"
+				"2675BBCB9F86A85F"
+				"AEAE1A221FBF283F"
+				"E38A2F635242ECB5"
+				"098ADF477D3CF446"
+				"C1F55C985D049333"
+				"107FD6754ED43AA1"
+				"77C05C91E34ABF15"
+				"FFED17553CB88C43"
+				"32F7EBD6B978558B"
+				"4BF2E555C5044617"
+				"7483F6CF05CD583B"
+			]
+			icon: {
+				id: "create:blaze_cake"
+			}
+			id: "A10B2DECBD38E319"
+			rewards: [
+				{
+					id: "6FD339BEDE8ED9D5"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "704BE5E889C2795E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 2
+					id: "E2D73F968C3BB2CA"
+					item: {
+						count: 1
+						id: "createfood:ration_box"
+					}
+					type: "item"
+				}
+				{
+					count: 12
+					id: "3140EB699A227299"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "EEEDDFDA80A3580D"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7FE154CCBAEBE133"
+					table_id: 17669214233100642929
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "A07EA7594EE63240"
+					type: "checkmark"
+				}
+			]
+			x: -9.0d
+			y: -0.0d
 		}
 	]
 }

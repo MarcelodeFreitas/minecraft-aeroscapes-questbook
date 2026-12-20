@@ -32,6 +32,8 @@
 	chapter.714BED084D92B8FB.title: " &f&lWelcome&r&r"
 	chapter.765D19CDE84B954C.title: " Dyeable Components"
 	chapter.77B2D3017F9DB340.title: " Create Big Cannons"
+	chapter.7A41D571D51A6E4D.chapter_subtitle: "Automation feeds the sky — mass-produced meals."
+	chapter.7A41D571D51A6E4D.title: "The Create Kitchen"
 	chapter.851D2140B483B721.chapter_subtitle: "Till, forage, cook — the belly of Aeroscapes runs on it."
 	chapter.851D2140B483B721.title: "From Soil to Table"
 	chapter_group.016E7930A18C22D6.title: "&2&l<< Utilities >>&r&r"
@@ -70,6 +72,8 @@
 	quest.020CA82C50CE8A28.quest_desc: "Rich soil doubles your harvest chances. Make some."
 	quest.020CA82C50CE8A28.title: "Tilled Earth"
 	quest.021AF20A6B63F0B0.quest_subtitle: "Decoration Block"
+	quest.023B2EE2F6BCD9A4.quest_desc: "Create turns fire into industry — and industry into dinner. A blaze cake is the first step to an automated kitchen."
+	quest.023B2EE2F6BCD9A4.title: "Industrial Appetite"
 	quest.0251560FBD2D0D1B.quest_desc: [
 		"Right-click to grab it: mouse movement tilts the stick and each direction transmits on its own Redstone Link frequency, with power scaling with tilt. Press ESC to release. Sneak-right-click opens its configuration, and a redstone signal locks the current tilt in place."
 	]
@@ -213,6 +217,7 @@
 		"A decorative panel with a diagonal 'slashed' cut, for adding colour and detail to trains, carriages and stations. Available in all sixteen dye colours."
 	]
 	quest.0935AFDD2EC55212.quest_subtitle: "Decorative train panelling"
+	quest.098ADF477D3CF446.title: "Cold Storage"
 	quest.09BE3D92053AE1F8.quest_desc: [
 		"When attempting to place the Roller on the top face of a block, it will be placed one block above it, similarly to a Mechanical Mixer or Mechanical Press. Though it appears to take up a few blocks of space, it only takes up one. There is also Placement Assist functionality, allowing for easy placement of Rollers to either of two sides of a roller. The Roller can be picked up by sneak using a Wrench on it."
 	]
@@ -241,6 +246,7 @@
 		"A decorative panel with a diagonal 'slashed' cut, for adding colour and detail to trains, carriages and stations. Available in all sixteen dye colours."
 	]
 	quest.0AC15613BD86D48F.quest_subtitle: "Decorative train panelling"
+	quest.0ACB89918D444106.title: "Mechanical Demolder"
 	quest.0B3E3CDFD6607DE0.quest_subtitle: "Decoration Block"
 	quest.0B7FC480B3025463.quest_subtitle: "Decoration Block"
 	quest.0B8148DAF5CC9DF1.quest_desc: [
@@ -337,6 +343,8 @@
 		"Using brass you are able to upgrade your copper backtank to a jetpack, using the pressurized air inside to propel yourself through the air."
 	]
 	quest.103D729D5E2D57CA.quest_subtitle: "Decoration Block"
+	quest.10427229455AD224.quest_desc: "Oven, thresher, basin, demolder, tower — the kitchen runs itself."
+	quest.10427229455AD224.title: "Automated Kitchen"
 	quest.104F5EA4EB94E7BC.quest_desc: [
 		"A larger Bayonet for heavy weapons, adding a powerful melee strike to launchers and the like."
 	]
@@ -350,6 +358,7 @@
 		"Mount the Scope on a firearm to aim down sights and zoom in, making long-range shots far easier to land."
 	]
 	quest.106C8ECB590FA10C.quest_subtitle: "Weapon attachment for zooming in"
+	quest.107FD6754ED43AA1.title: "Salt of the Earth"
 	quest.10D73ECEC48C238F.quest_desc: [
 		"A decorative panel with a diagonal 'slashed' cut, for adding colour and detail to trains, carriages and stations. Available in all sixteen dye colours."
 	]
@@ -523,6 +532,8 @@
 	quest.191A2F855396BDCD.quest_desc: [
 		"Automatically refills gadgets and armor that use fuel."
 	]
+	quest.193C730350FE37AB.quest_desc: "Butter dough, on a belt, forever. Start the line."
+	quest.193C730350FE37AB.title: "The Dough Line"
 	quest.19754AE8C11A6317.title: "Deployer"
 	quest.1978F486110CBC58.quest_desc: [
 		"It works exactly like the standard Large Tire - only the color changes. Craft a Large Tire together with cyan dye to make it."
@@ -669,6 +680,7 @@
 	quest.2162DB844DCC7459.quest_desc: [
 		"You can found blueprints in dungeons"
 	]
+	quest.217470D04076CD47.title: "Pie Assembly"
 	quest.218D2983736284D7.quest_desc: [
 		"Schematics can be used in the Schematicannon or Deployers. Before use, a Schematic's coordinates must be selected by right clicking and adjusting the position with the controls on screen. Shift right click to open an interface for entering exact Coordinates."
 		""
@@ -789,6 +801,8 @@
 		"A clutch that is only coupled if the input spins in the correct direction as configured"
 	]
 	quest.266333887C50549A.quest_subtitle: "Decoration Block"
+	quest.2675BBCB9F86A85F.quest_desc: "Dough to plate without hands — meals by the crate."
+	quest.2675BBCB9F86A85F.title: "Mass-Produced Meals"
 	quest.267D46D6C7A4135D.quest_desc: [
 		"Use the Data Link to connect components: radars to monitors, controllers to mounts, or whole networks together. Blue links mark a Radar Network, red links a Weapon Network."
 	]
@@ -1050,6 +1064,8 @@
 		"A stronger signal rotates it further, with the size of each step configurable via right-click. Signals from either side turn it in opposite directions; powering both sides holds it in place."
 	]
 	quest.32D333DA3E31A217.quest_subtitle: "The Stepper Servo turns by fixed steps set by redstone."
+	quest.32F7EBD6B978558B.quest_desc: "Machines made it, hands plated it. One cheesecake for the crew."
+	quest.32F7EBD6B978558B.title: "The Industrial Feast"
 	quest.3308C9FB157052BF.quest_desc: [
 		"It works exactly like the standard Monstrous Tire - only the color changes. Craft a Monstrous Tire together with white dye to make it."
 	]
@@ -1533,6 +1549,7 @@
 	]
 	quest.47B1FE98C581834D.quest_subtitle: "The Tire, a standard all-terrain wheel."
 	quest.482B7634F42B4D71.quest_subtitle: "Decoration Block"
+	quest.4843DB985AA2E01D.title: "Sizzle Line"
 	quest.48604F54874176D0.quest_subtitle: "Decoration Block"
 	quest.4861419A7B1821DE.quest_subtitle: "Decoration Block"
 	quest.488574695C845D32.quest_desc: [
@@ -1623,6 +1640,8 @@
 	]
 	quest.4BC778CA91E06E6C.quest_subtitle: "Magnetic ore block"
 	quest.4BE8715B5216E26F.quest_subtitle: "Crafting component."
+	quest.4BF2E555C5044617.quest_desc: "The mold comes out golden. Bake the royale and wear the title."
+	quest.4BF2E555C5044617.title: "Ratatouille Royale"
 	quest.4C7CD3858A2BE870.quest_desc: [
 		"The Mechanical Press is a mechanical component that applies Pressing, Packing, and Compacting recipes to items below it. It is used to press Ingots into Sheets, which are important ingredients for higher-level components."
 		""
@@ -1790,6 +1809,7 @@
 		"Enables advanced mobility: Quantum Drive allows short-range teleportation."
 	]
 	quest.54778BD66812A1CF.title: "Fluid Pipe"
+	quest.548EF4B91F125ED0.title: "The Feast Box"
 	quest.54E2B7BC6C3019C4.quest_desc: [
 		"Provides directional thrust when powered by Redstone and supplied with FE energy - clean, fuel-free propulsion if you have the electricity to spare."
 	]
@@ -2212,6 +2232,7 @@
 		""
 		"[ { \"text\": \"Create Central Kitchen\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"42195C45933ACA1E\" } } ]"
 	]
+	quest.6962A8131C49D935.title: "Chef's Uniform"
 	quest.69639FE3F7621EB8.quest_subtitle: "Decoration Block"
 	quest.696631A7286A38E8.quest_desc: [
 		""
@@ -2228,6 +2249,7 @@
 		"The Pneumatic Hammer uses compressed air to deliver heavy, knockback-heavy blows. Its head can be swapped between stone, iron, diamond and netherite."
 	]
 	quest.6A0B52B4AA96B42E.quest_subtitle: "Air-powered melee smasher"
+	quest.6A1B4CF874F163ED.title: "Compost Tower"
 	quest.6A25B4076E0CC9CD.quest_desc: [
 		"Link it to a Monitor, then set a start and end point to define a safe zone. Targets inside that region are left alone, keeping friendly bases out of the line of fire."
 	]
@@ -2472,6 +2494,8 @@
 	]
 	quest.745A055A8E60444F.quest_subtitle: "&l&n&4BUGGED, DON'T BUILD IT&r&r&r"
 	quest.745A055A8E60444F.title: "Fractional Distillation Tower"
+	quest.7483F6CF05CD583B.quest_desc: "Every line running, every crate stocked, every plate golden. The kitchen of Aeroscapes is yours — claim the whole spread."
+	quest.7483F6CF05CD583B.title: "The Gilded Kitchen"
 	quest.74A7B0B9D9EB1B23.quest_desc: [
 		"The lamp can be activated with a redstone pulse. They will continue to emit a redstone signal afterwards. If multiple Rose Quartz Lamps are adjacent, activating one lamp will turn off other lamps up to 16 blocks away. They will emit a Redstone Comparator signal depending on how far away the comparator is to the active lamp."
 		""
@@ -2557,6 +2581,7 @@
 	quest.77C016A83AD73399.quest_desc: [
 		"Allows the player to controll a Brass Drone"
 	]
+	quest.77C05C91E34ABF15.title: "Sugar Rush"
 	quest.77C3D285E52CCA0E.quest_desc: [
 		""
 	]
@@ -2725,6 +2750,7 @@
 		"The Gyroscope works to keep a contraption level and stable, resisting unwanted roll and pitch. Engineer's goggles show its current stability."
 	]
 	quest.7FEAE5D507495637.quest_subtitle: "Automatic stabiliser block"
+	quest.829195648EFAA9D5.title: "Thresher"
 	quest.874477FFDA223E45.quest_desc: "Keep your craft level without constant input — a real stabiliser gyroscope."
 	quest.874477FFDA223E45.title: "Gyroscope Stabilizer"
 	quest.8F28746255EFDDD7.title: "Sweet Forage"
@@ -2732,23 +2758,36 @@
 	quest.944B7FF1DCA61756.title: "The Cutting Board"
 	quest.9B61CAB9AA0EE6B2.title: "Cabbage Patch"
 	quest.9F53B8B6BA4318AF.title: "Spice Route"
+	quest.A10B2DECBD38E319.quest_desc: "Automation feeds the sky — mass-produced meals."
+	quest.A10B2DECBD38E319.title: "The Create Kitchen"
 	quest.A830FD2983D8D5D0.quest_desc: "Till, forage, cook — the belly of Aeroscapes runs on it."
 	quest.A830FD2983D8D5D0.title: "From Soil to Table"
 	quest.ACFE9222BE697601.quest_desc: "The world grows food too. Forage what the wilds offer."
 	quest.ACFE9222BE697601.title: "Wild Harvest"
+	quest.AEAE1A221FBF283F.quest_desc: "Storage is half of logistics. Bag it, crate it, ship it."
+	quest.AEAE1A221FBF283F.title: "Cratedelight"
+	quest.B651CA8C6F45A3DB.title: "Sweet Line"
 	quest.B825DA3D986116D7.quest_desc: "Goggles on, envelopes rigged — your first lift above the world."
 	quest.B825DA3D986116D7.title: "Ready for Takeoff"
 	quest.B9CE85C5A284D6E0.quest_desc: "Levitite blend, crystallised to perfection — it shimmers with an inner light."
 	quest.B9CE85C5A284D6E0.title: "Pearlescent Levitite"
+	quest.C1F55C985D049333.title: "Spice Routes"
+	quest.C263E34CC4573C02.title: "Squeeze Basin"
 	quest.C39107D041C556BF.title: "Berry Picking"
 	quest.C4058F320632113D.quest_desc: "Envelope, thrust, burner and controls — assemble it all, fill the envelope with hot air, and leave the ground behind."
 	quest.C4058F320632113D.title: "First Airship"
 	quest.C5150DE0B9887B66.quest_desc: "Every field, every pot, every forager's prize — one table under the open sky. Claim the whole feast."
 	quest.C5150DE0B9887B66.title: "Feast of the Aeroscapes"
+	quest.C7BB57EF617D1BAB.title: "Plate It"
 	quest.DE0A562B09E5E898.quest_desc: "One table, every cook's pride. Set it and carry it off."
 	quest.DE0A562B09E5E898.title: "The Long Table"
+	quest.E29521023C87C0A9.quest_desc: "Every industrial kitchen starts with heat. Build the oven."
+	quest.E29521023C87C0A9.title: "The Oven"
+	quest.E38A2F635242ECB5.title: "Golden Crate"
 	quest.F60B5394BA33B1E2.quest_desc: "Pot, skillet, stove — the kitchen breathes under your command."
 	quest.F60B5394BA33B1E2.title: "Sous Chef"
+	quest.FFED17553CB88C43.quest_desc: "Salt, sugar, spice — every crate where it should be."
+	quest.FFED17553CB88C43.title: "Pantry Lines"
 	reward_table.1C864F8974DFE8F8.title: "aero1"
 	reward_table.2C6C92FA8315106D.title: "Trophy Cache"
 	reward_table.6FD270978E3E3202.title: "aero2"
