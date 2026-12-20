@@ -5,3 +5,10 @@ desktop.ini
 
 # Machine / launcher-specific local config (game folder path, etc.) — never committed
 .local/
+
+# Superpowers execution workspace (ledger, briefs) — git-ignored scratch
+.superpowers/
+# Python test artifacts
+.pytest_cache/
+
+__pycache__/
