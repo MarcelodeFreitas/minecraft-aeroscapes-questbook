@@ -11,6 +11,7 @@
 				"6B9848CD1DA5B12E"
 				"4FC85C6485952F3B"
 				"055E85DA91F70F58"
+				"8B633474E6EE21F5"
 			]
 			icon: {
 				id: "aeronautics:aviators_goggles"
@@ -355,8 +356,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 7.036d
-			y: 5.611d
+			x: 6.364d
+			y: 6.364d
 		}
 		{
 			dependencies: [
@@ -443,8 +444,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 8.774d
-			y: -2.003d
+			x: 9.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -531,8 +532,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 3.905d
-			y: -8.109d
+			x: 6.364d
+			y: -6.364d
 		}
 		{
 			dependencies: [
@@ -617,8 +618,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -3.905d
-			y: -8.109d
+			x: 0.0d
+			y: -9.0d
 		}
 		{
 			dependencies: [
@@ -698,8 +699,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -8.774d
-			y: -2.003d
+			x: -6.364d
+			y: -6.364d
 		}
 		{
 			dependencies: [
@@ -780,8 +781,91 @@
 					type: "checkmark"
 				}
 			]
-			x: -7.036d
-			y: 5.611d
+			x: -9.0d
+			y: -0.0d
+		}
+		{
+			dependencies: [
+				"A29291C0EC539873"
+				"C49A547C074FF021"
+				"7EAE05D409035D7F"
+				"2AA757B41E3964CD"
+				"86CAD3209142183C"
+				"E5DB5F3A940BE38B"
+				"9ECB5371A15B2291"
+				"2AF0F219DFAF0BB6"
+				"F7738366A80736A8"
+				"7F319C8BD2C51112"
+				"2D771A18F306D580"
+				"C206927B79448FFB"
+				"8828C7BA9591C63B"
+				"20BB1F28C5CE4501"
+				"A7AA88DA72C0715C"
+				"304678FCF016C5EB"
+				"8821DFEE2609ADED"
+				"19729E0DFA6DD727"
+				"8F03EDAF7EBEBEE7"
+				"95CFF09EFEFAF97C"
+			]
+			icon: {
+				id: "grapplemod:grappling_hook"
+			}
+			id: "8B633474E6EE21F5"
+			rewards: [
+				{
+					id: "E22DC5A986434D31"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "116030E605DBF198"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 32
+					id: "8FDAD7C498A0B4D7"
+					item: {
+						count: 1
+						id: "minecraft:feather"
+					}
+					type: "item"
+				}
+				{
+					count: 12
+					id: "804FE661485C7797"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1BFB5361DCE7C5CF"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "CBB6BE5ED8825284"
+					table_id: 11653133406458563486L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "25287BDFB1397C28"
+					type: "checkmark"
+				}
+			]
+			x: -6.364d
+			y: 6.364d
 		}
 	]
 }

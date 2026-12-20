@@ -8,6 +8,8 @@
 	chapter.1500EE2346B3D147.title: "The Wide World"
 	chapter.1AADB57D9BB369A8.title: "Create New Furnitures"
 	chapter.1E0B14B8BEAE3175.title: "Create Stuff 'N Additions"
+	chapter.21C123EDEDCC739B.chapter_subtitle: "Hooks, wings and two feet — the world is closer than it looks."
+	chapter.21C123EDEDCC739B.title: "Feet First"
 	chapter.297BA7905CCDF674.title: "Create Aeronautics"
 	chapter.33021E57B30F260E.title: "Create Jetpacks"
 	chapter.3622E1AD389D82D2.title: "Create Trading Floor"
@@ -552,6 +554,8 @@
 	]
 	quest.193C730350FE37AB.quest_desc: "Butter dough, on a belt, forever. Start the line."
 	quest.193C730350FE37AB.title: "The Dough Line"
+	quest.19729E0DFA6DD727.quest_desc: "Wall-jumped, air-hopped, sprint-chained, pearl-caught — the ground is optional."
+	quest.19729E0DFA6DD727.title: "Parkour Adept"
 	quest.19754AE8C11A6317.title: "Deployer"
 	quest.1978F486110CBC58.quest_desc: [
 		"It works exactly like the standard Large Tire - only the color changes. Craft a Large Tire together with cyan dye to make it."
@@ -688,6 +692,8 @@
 	]
 	quest.2098CA328801A7A3.quest_subtitle: "The Portable Structure Container stores a craft as a portable blueprint."
 	quest.2098E696235F3F72.quest_subtitle: "Decoration Block"
+	quest.20BB1F28C5CE4501.quest_desc: "AirHop: chain mid-air jumps and cross a gap that no single leap could cover."
+	quest.20BB1F28C5CE4501.title: "Air Hop"
 	quest.20E81D9330FA1564.quest_desc: [
 		"With a contraption that can fly, the next step is control. The blocks beyond cover steering, sensors and Redstone-link controls for piloting your machine."
 	]
@@ -905,6 +911,7 @@
 	quest.2A6ECCE28B9C64FB.quest_desc: [
 		"An aerial brass companion that follows the player if they hava a controller."
 	]
+	quest.2AA757B41E3964CD.title: "Wallrun Boots"
 	quest.2AD699385AFD7EC6.quest_desc: [
 		"The Flintlock is the starting firearm, loaded with Paper Cartridges. Slow to reload but cheap to make, it is the base for many barrel and chamber upgrades."
 	]
@@ -912,6 +919,8 @@
 	quest.2ADDA74C73C08DB2.quest_desc: [
 		"A gearbox where the rotation direction of all 4 sides are independently configurable"
 	]
+	quest.2AF0F219DFAF0BB6.quest_desc: "A reliable glider: no elytra required, no fireworks burned. Just physics, mostly."
+	quest.2AF0F219DFAF0BB6.title: "Glider Up"
 	quest.2AF85A5EE9A8CCBA.quest_desc: [
 		"A clutch that is only coupled if the input RPM is faster than a configurable threshold"
 	]
@@ -987,6 +996,8 @@
 		"Pre-built propellers you can mount straight onto a Propeller Bearing. Both spin up into thrust - the more sail area, the better they pull."
 	]
 	quest.2D70F503EA6F2994.quest_subtitle: "Ready-made propeller blades"
+	quest.2D771A18F306D580.quest_desc: "Fall from the top of the world and pull out at the last second. The ground is not your friend today."
+	quest.2D771A18F306D580.title: "Skydive"
 	quest.2DDEE427631057EE.quest_subtitle: "Decoration Block"
 	quest.2E04E637DF99BB5A.quest_subtitle: "Decoration Block"
 	quest.2E2AE972B1AABC41.quest_subtitle: "Decoration Block"
@@ -1033,6 +1044,7 @@
 		"When powered with a redstone signal, the packager attempts to fill the package as much as possible. A Cardboard Package has 9 slots of inventory. Placing a written sign on the Packager labels the created Cardboard Package with an address to be sent to."
 	]
 	quest.302D29E43E9C9A94.quest_subtitle: "The Packager is used to create Cardboard Packages."
+	quest.304678FCF016C5EB.title: "Water Bucket Clutch"
 	quest.3087A48BAF370918.quest_subtitle: "Decoration Block"
 	quest.30A84C6A54BD336E.quest_desc: [
 		"A stationary Mechanical Drill will break blocks in the block in front of it with a time in seconds of (45 x Hardness)/RPM and will hurt entities in an area around it."
@@ -2783,6 +2795,7 @@
 		""
 		"- &n&6Miner&r&r -- Buys \\& sells Create mining equipment, as well as minerals/metals"
 	]
+	quest.7EAE05D409035D7F.title: "Double Jump Boots"
 	quest.7EAE26D617139AA2.quest_desc: [
 		"It yaws and pitches like a normal Vector Thruster, but burns pumped liquid fuel instead of using FE. Pump fuel in from below and throttle with redstone."
 	]
@@ -2803,6 +2816,8 @@
 	]
 	quest.7EF33147EAB0130A.quest_subtitle: "Rotating mount for simulated builds"
 	quest.7F121F8D77B8FBA0.quest_subtitle: "Decoration Block"
+	quest.7F319C8BD2C51112.quest_desc: "Immersive Winds: find a current and ride it. No wings needed — just altitude and patience."
+	quest.7F319C8BD2C51112.title: "Ride the Wind"
 	quest.7F5D32DA7E8D094F.quest_desc: [
 		"[ { \"text\": \"Clutch\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"35639D4A6DDF6FF9\" } } ]"
 	]
@@ -2822,24 +2837,41 @@
 	quest.829195648EFAA9D5.title: "Thresher"
 	quest.85A8C4140B42A29A.quest_desc: "Two ingots from the ancient debris. Forge them and never look at wood or stone swords again."
 	quest.85A8C4140B42A29A.title: "The Netherite Age"
+	quest.86CAD3209142183C.title: "Long Fall Boots"
 	quest.874477FFDA223E45.quest_desc: "Keep your craft level without constant input — a real stabiliser gyroscope."
 	quest.874477FFDA223E45.title: "Gyroscope Stabilizer"
+	quest.8821DFEE2609ADED.quest_desc: "Catch a thrown ender pearl mid-air — or just own two. Either way, teleporting is cheaper than walking."
+	quest.8821DFEE2609ADED.title: "Pearl Catch"
+	quest.8828C7BA9591C63B.quest_desc: "Walljump: kick between two walls and climb like the spiders you fight. Find a shaft and own it."
+	quest.8828C7BA9591C63B.title: "Wall Jump"
 	quest.8A71DE848D8CF909.quest_desc: "Raccoons run the streets; roadruns outrun nothing but try. Collect what they shed."
 	quest.8A71DE848D8CF909.title: "Tail and Feather"
+	quest.8B633474E6EE21F5.quest_desc: "Hooks, wings and two feet — the world is closer than it looks."
+	quest.8B633474E6EE21F5.title: "Feet First"
 	quest.8D17BED97C8E9B3C.title: "Return Scroll"
+	quest.8F03EDAF7EBEBEE7.quest_desc: "Grapple, glide, parkour — chain them all in one continuous journey and light up the sky for it."
+	quest.8F03EDAF7EBEBEE7.title: "Chain the Challenges"
 	quest.8F28746255EFDDD7.title: "Sweet Forage"
 	quest.944B7FF1DCA61756.quest_desc: "A farmer's tools become a cook's. Start with the board."
 	quest.944B7FF1DCA61756.title: "The Cutting Board"
 	quest.94FFE979874F98F2.title: "See Farther"
+	quest.95CFF09EFEFAF97C.quest_desc: "Hooks, wings, wind and two good feet — nothing stops you now. Claim the whole wonder spread and keep moving."
+	quest.95CFF09EFEFAF97C.title: "Featherfoot"
 	quest.99AA038B061ACA64.title: "Thatch Roof"
 	quest.9B61CAB9AA0EE6B2.title: "Cabbage Patch"
 	quest.9BD64ED868F5EB12.quest_desc: "The world is full of things that would end you. Start with a sword and a change of plans."
 	quest.9BD64ED868F5EB12.title: "Arm Yourself"
 	quest.9C8C9544B2DF3883.quest_desc: "Tiles underfoot, girders overhead, nixie tubes glowing — finished."
 	quest.9C8C9544B2DF3883.title: "Yard Engineer"
+	quest.9ECB5371A15B2291.quest_desc: "Hook fired, boots laced, rope coiled — gravity is now a suggestion."
+	quest.9ECB5371A15B2291.title: "Grappler"
 	quest.9F53B8B6BA4318AF.title: "Spice Route"
 	quest.A10B2DECBD38E319.quest_desc: "Automation feeds the sky — mass-produced meals."
 	quest.A10B2DECBD38E319.title: "The Create Kitchen"
+	quest.A29291C0EC539873.quest_desc: "Before the machines, there were feet. Wear them out — the world is closer than it looks."
+	quest.A29291C0EC539873.title: "Your Two Feet"
+	quest.A7AA88DA72C0715C.quest_desc: "Five sprint-jumps in a row without touching the ground. Style points not included (yet)."
+	quest.A7AA88DA72C0715C.title: "Sprint Chain"
 	quest.A830FD2983D8D5D0.quest_desc: "Till, forage, cook — the belly of Aeroscapes runs on it."
 	quest.A830FD2983D8D5D0.title: "From Soil to Table"
 	quest.A914664E215B83D5.title: "Brass and Light"
@@ -2858,6 +2890,8 @@
 	quest.BB69FFD6761E1AE6.quest_desc: "Visit three different biomes. See what the world is made of."
 	quest.BB69FFD6761E1AE6.title: "Wonders of the World"
 	quest.C1F55C985D049333.title: "Spice Routes"
+	quest.C206927B79448FFB.quest_desc: "Gliding, boosting, riding the wind — the sky has lanes now."
+	quest.C206927B79448FFB.title: "Skydancer"
 	quest.C21BA586E1AA4BC7.quest_desc: "Biomes seen, caves delved, ruins found, portal framed — you're a traveler now."
 	quest.C21BA586E1AA4BC7.title: "Seasoned Traveler"
 	quest.C263E34CC4573C02.title: "Squeeze Basin"
@@ -2866,6 +2900,8 @@
 	quest.C39107D041C556BF.title: "Berry Picking"
 	quest.C4058F320632113D.quest_desc: "Envelope, thrust, burner and controls — assemble it all, fill the envelope with hot air, and leave the ground behind."
 	quest.C4058F320632113D.title: "First Airship"
+	quest.C49A547C074FF021.quest_desc: "Fire it, swing, repeat. The grappling hook turns every wall into a doorway."
+	quest.C49A547C074FF021.title: "The Hook"
 	quest.C5150DE0B9887B66.quest_desc: "Every field, every pot, every forager's prize — one table under the open sky. Claim the whole feast."
 	quest.C5150DE0B9887B66.title: "Feast of the Aeroscapes"
 	quest.C5F05E3BC6D0349C.quest_desc: "Every builder starts the same way: with tools in hand and a world of blocks to place."
@@ -2894,11 +2930,13 @@
 	quest.E37109216A2EB7D1.title: "Apex Predator"
 	quest.E38A2F635242ECB5.title: "Golden Crate"
 	quest.E5D5EA8DD66D2344.title: "Diamond Edge"
+	quest.E5DB5F3A940BE38B.title: "Spare Rope"
 	quest.EA7F0149737B6810.title: "Warp Dust"
 	quest.F421342967127CEA.quest_desc: "Why walk up to a thing when you can throw a knife at it from across the yard?"
 	quest.F421342967127CEA.title: "Throwing Knives"
 	quest.F60B5394BA33B1E2.quest_desc: "Pot, skillet, stove — the kitchen breathes under your command."
 	quest.F60B5394BA33B1E2.title: "Sous Chef"
+	quest.F7738366A80736A8.title: "Rocket Boost"
 	quest.FEA462924E466430.quest_desc: "The next world awaits. Mine obsidian and frame a portal."
 	quest.FEA462924E466430.title: "Fuel the Portal"
 	quest.FFED17553CB88C43.quest_desc: "Salt, sugar, spice — every crate where it should be."
