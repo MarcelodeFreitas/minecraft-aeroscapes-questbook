@@ -1,0 +1,26 @@
+{
+    "title":  "Chapter 17 - Smart Prop",
+    "description":  "Craft a smart propeller.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:craft_item",
+                           "item":  "aeronautics:smart_propeller",
+                           "count":  1
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "aeronautics:mounted_potato_cannon",
+                        "count":  1
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "Smart, and armed."
+                    }
+                ],
+    "requires":  [
+                     "justquests:q16_pearl"
+                 ]
+}

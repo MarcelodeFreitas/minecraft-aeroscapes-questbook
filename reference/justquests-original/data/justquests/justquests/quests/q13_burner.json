@@ -1,0 +1,26 @@
+{
+    "title":  "Chapter 13 - Burner",
+    "description":  "Obtain an adjustable burner.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:have_item",
+                           "item":  "aeronautics:adjustable_burner",
+                           "count":  1
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "aeronautics:steam_vent",
+                        "count":  1
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "You control the sky now."
+                    }
+                ],
+    "requires":  [
+                     "justquests:q12_gyro"
+                 ]
+}

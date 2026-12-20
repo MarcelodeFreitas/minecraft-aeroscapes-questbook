@@ -1,0 +1,14 @@
+{
+  "parent": "aeronautics_program:s3_brass",
+  "display": {
+    "title": "Chapter 4 - Make Power",
+    "description": "Craft a water wheel. Kinetic energy is the whole game - give it a source.",
+    "icon": { "item": "create:water_wheel" }
+  },
+  "criteria": {
+    "has_wheel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "items": [ "create:water_wheel" ], "count": { "min": 1 } } ] }
+    }
+  }
+}

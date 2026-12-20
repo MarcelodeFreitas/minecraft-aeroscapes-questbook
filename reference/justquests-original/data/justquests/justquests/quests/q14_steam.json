@@ -1,0 +1,26 @@
+{
+    "title":  "Chapter 14 - Steam",
+    "description":  "Hold 2 steam vents.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:have_item",
+                           "item":  "aeronautics:steam_vent",
+                           "count":  2
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "aeronautics:end_stone_powder",
+                        "count":  4
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "Steam and stone."
+                    }
+                ],
+    "requires":  [
+                     "justquests:q13_burner"
+                 ]
+}

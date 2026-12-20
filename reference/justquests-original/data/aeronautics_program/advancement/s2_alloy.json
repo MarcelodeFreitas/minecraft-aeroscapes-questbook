@@ -1,0 +1,14 @@
+﻿{
+  "parent": "aeronautics_program:s1_wood",
+  "display": {
+    "title": "Chapter 2 - Alloy",
+    "description": "Produce 4 andesite alloy - Create's basic machine material.",
+    "icon": { "item": "create:andesite_alloy" }
+  },
+  "criteria": {
+    "has_alloy": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "items": [ "create:andesite_alloy" ], "count": { "min": 4 } } ] }
+    }
+  }
+}

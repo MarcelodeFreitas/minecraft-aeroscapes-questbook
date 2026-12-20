@@ -1,0 +1,26 @@
+{
+    "title":  "Chapter 15 - Levitite",
+    "description":  "Hold 4 levitite.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:have_item",
+                           "item":  "aeronautics:levitite",
+                           "count":  4
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "aeronautics:levitite_blend_bucket",
+                        "count":  1
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "Rare earth, rare lift."
+                    }
+                ],
+    "requires":  [
+                     "justquests:q14_steam"
+                 ]
+}

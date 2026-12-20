@@ -1,0 +1,16 @@
+{
+  "parent": "aeronautics_program:s6_eyes",
+  "display": {
+    "title": "Chapter 7 - Dragonfall",
+    "description": "Kill the Ender Dragon. The final exam of the program.",
+    "icon": { "item": "minecraft:dragon_head" }
+  },
+  "criteria": {
+    "slain_dragon": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [ { "condition": "minecraft:entity_properties", "entity": "this", "predicate": { "type": "minecraft:ender_dragon" } } ]
+      }
+    }
+  }
+}

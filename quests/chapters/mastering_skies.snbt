@@ -1,0 +1,106 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mastering_skies"
+	group: ""
+	icon: {
+		id: "aeronautics:pearlescent_levitite"
+	}
+	id: "00000000000F0004"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["00000000000A000E"]
+			icon: {
+				id: "aeronautics:levitite"
+			}
+			id: "00000000000A000F"
+			rewards: [{
+				id: "5B0BA072D99DF254"
+				item: {
+					count: 1
+					id: "aeronautics:levitite_blend_bucket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "1143DFD732797BC8"
+				item: { count: 1, id: "aeronautics:levitite" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00000000000A000F"]
+			icon: {
+				id: "aeronautics:pearlescent_levitite"
+			}
+			id: "00000000000A0010"
+			rewards: [{
+				count: 8
+				id: "14746B64525BEE41"
+				item: {
+					count: 1
+					id: "aeronautics:levitite"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "27E688F1614F60F5"
+				item: { count: 1, id: "aeronautics:pearlescent_levitite" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00000000000A0010"]
+			icon: {
+				id: "aeronautics:smart_propeller"
+			}
+			id: "00000000000A0011"
+			rewards: [{
+				id: "69993106F36DCA65"
+				item: {
+					count: 1
+					id: "aeronautics:mounted_potato_cannon"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5D4ACE80052546CB"
+				item: { count: 1, id: "aeronautics:smart_propeller" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00000000000A0011"]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "00000000000A0012"
+			rewards: [{
+				id: "658C637DF16C0C30"
+				item: {
+					count: 1
+					id: "aeronautics:music_disc_cloud_skipper"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "26B3CEBF06170CFB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

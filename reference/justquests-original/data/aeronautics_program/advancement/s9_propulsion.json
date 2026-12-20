@@ -1,0 +1,14 @@
+{
+  "parent": "aeronautics_program:s8_firstlift",
+  "display": {
+    "title": "Chapter 9 - Propulsion",
+    "description": "Obtain a propeller and its bearing. Thrust turns hover into travel.",
+    "icon": { "item": "aeronautics:andesite_propeller" }
+  },
+  "criteria": {
+    "has_propulsion": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "items": [ "aeronautics:wooden_propeller", "aeronautics:andesite_propeller", "aeronautics:smart_propeller", "aeronautics:propeller_bearing", "aeronautics:gyroscopic_propeller_bearing" ], "count": { "min": 1 } } ] }
+    }
+  }
+}

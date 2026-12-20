@@ -1,0 +1,25 @@
+{
+    "title":  "Chapter 18 - Skyfarer",
+    "description":  "Slay the Ender Dragon.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:kill_mob",
+                           "entity":  "minecraft:ender_dragon"
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "aeronautics:music_disc_cloud_skipper",
+                        "count":  1
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "SKYFARER. No elytra. Ever. Fly together."
+                    }
+                ],
+    "requires":  [
+                     "justquests:q17_smart"
+                 ]
+}

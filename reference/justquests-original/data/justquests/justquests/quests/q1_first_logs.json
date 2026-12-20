@@ -1,0 +1,28 @@
+{
+    "title":  "Chapter 1 - First Logs",
+    "description":  "Hold 8 oak logs.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:have_item",
+                           "item":  "minecraft:oak_log",
+                           "count":  8
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "minecraft:bread",
+                        "count":  4
+                    },
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "create:hand_crank",
+                        "count":  1
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "The sky is earned, one log at a time."
+                    }
+                ]
+}

@@ -1,0 +1,26 @@
+{
+    "title":  "Chapter 11 - Bearings",
+    "description":  "Hold 2 propeller bearings.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:have_item",
+                           "item":  "aeronautics:propeller_bearing",
+                           "count":  2
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "aeronautics:gyroscopic_propeller_bearing",
+                        "count":  1
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "Now it can hold attitude."
+                    }
+                ],
+    "requires":  [
+                     "justquests:q10_thrust"
+                 ]
+}

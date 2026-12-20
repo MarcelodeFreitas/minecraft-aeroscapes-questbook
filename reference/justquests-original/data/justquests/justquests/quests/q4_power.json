@@ -1,0 +1,31 @@
+{
+    "title":  "Chapter 4 - Make Power",
+    "description":  "Craft a water wheel.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:craft_item",
+                           "item":  "create:water_wheel",
+                           "count":  1
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "create:shaft",
+                        "count":  4
+                    },
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "create:cogwheel",
+                        "count":  2
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "One wheel feeds a whole workshop."
+                    }
+                ],
+    "requires":  [
+                     "justquests:q3_brass"
+                 ]
+}

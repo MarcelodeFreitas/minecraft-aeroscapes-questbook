@@ -1,0 +1,10 @@
+﻿{
+  "display": {
+    "title": "The Aeronautics Program",
+    "description": "Your progression ladder: from first logs to first airship.",
+    "icon": { "item": "create:andesite_alloy" },
+    "announce_to_chat": true,
+    "show_toast": false
+  },
+  "criteria": { "tick": { "trigger": "minecraft:tick" } }
+}

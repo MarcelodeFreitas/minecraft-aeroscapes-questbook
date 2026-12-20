@@ -1,0 +1,26 @@
+{
+    "title":  "Chapter 9 - Spine",
+    "description":  "Hold 2 encased-shaft envelopes.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:have_item",
+                           "item":  "aeronautics:white_envelope_encased_shaft",
+                           "count":  2
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "aeronautics:propeller_bearing",
+                        "count":  1
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "A spine and a spin."
+                    }
+                ],
+    "requires":  [
+                     "justquests:q8_lift"
+                 ]
+}

@@ -1,0 +1,7 @@
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Machine / launcher-specific local config (game folder path, etc.) — never committed
+.local/

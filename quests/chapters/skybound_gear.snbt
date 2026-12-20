@@ -1,0 +1,96 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "skybound_gear"
+	group: ""
+	icon: {
+		id: "aeronautics:white_envelope"
+	}
+	id: "00000000000F0002"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["00000000000A0006"]
+			icon: {
+				id: "aeronautics:aviators_goggles"
+			}
+			id: "00000000000A0007"
+			rewards: [{
+				count: 2
+				id: "6F810A322B2595FF"
+				item: {
+					count: 1
+					id: "aeronautics:white_envelope"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4096E708FFF6D344"
+				item: { count: 1, id: "aeronautics:aviators_goggles" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00000000000A0007"]
+			icon: {
+				id: "aeronautics:white_envelope"
+			}
+			id: "00000000000A0008"
+			rewards: [
+				{
+					count: 4
+					id: "6955CFECEE47FF57"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6D82114BD23D0E4A"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope_encased_shaft"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "7777AD86D46269D0"
+				item: { count: 1, id: "aeronautics:white_envelope" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00000000000A0008"]
+			icon: {
+				id: "aeronautics:white_envelope_encased_shaft"
+			}
+			id: "00000000000A0009"
+			rewards: [{
+				id: "0BCC705B6CEBD324"
+				item: {
+					count: 1
+					id: "aeronautics:propeller_bearing"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "75291AC9184E9F08"
+				item: { count: 1, id: "aeronautics:white_envelope_encased_shaft" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+}

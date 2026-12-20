@@ -1,0 +1,100 @@
+{
+	chapter.00000000000F0001.chapter_subtitle: ["Master Create's machinery - the foundation of every airship."]
+	chapter.00000000000F0001.title: "The Industrial Rise"
+	chapter.00000000000F0002.chapter_subtitle: ["Goggles on, envelopes rigged - your first lift above the world."]
+	chapter.00000000000F0002.title: "Ready for Takeoff"
+	chapter.00000000000F0003.chapter_subtitle: ["Thrust, attitude, and altitude - turn envelopes into a real airship."]
+	chapter.00000000000F0003.title: "Powered Flight"
+	chapter.00000000000F0004.chapter_subtitle: ["Rare levitite, smart propulsion, and the trial of a true skyfarer."]
+	chapter.00000000000F0004.title: "Mastering the Skies"
+	quest.00000000000A0001.quest_desc: [
+		"Wood is fuel, scaffolding, and your first machine parts."
+		"Gather 8 oak logs. The sky is earned, one log at a time."
+	]
+	quest.00000000000A0001.title: "First Logs"
+	quest.00000000000A0002.quest_desc: [
+		"Andesite alloy is the humble machine metal every casing starts from."
+		"Hold 4 andesite alloy. Machines wake up now."
+	]
+	quest.00000000000A0002.title: "Alloy"
+	quest.00000000000A0003.quest_desc: [
+		"Brass (zinc + copper) is the advanced metal: casings, gears, airship fittings."
+		"Hold 8 brass ingots. The metal chain is complete."
+	]
+	quest.00000000000A0003.title: "Brass"
+	quest.00000000000A0004.quest_desc: [
+		"Craft a water wheel and set it in flowing water. It spins forever."
+		"One wheel feeds a whole workshop."
+	]
+	quest.00000000000A0004.title: "Make Power"
+	quest.00000000000A0005.quest_desc: [
+		"Funnels let the machines carry your luggage for you."
+		"Hold 2 andesite funnels. Free labor, unlocked."
+	]
+	quest.00000000000A0005.title: "Automation"
+	quest.00000000000A0006.quest_desc: [
+		"The precision mechanism is the crown component of every Create machine."
+		"Craft one. Nothing you build needs you twice."
+	]
+	quest.00000000000A0006.title: "Precision"
+	quest.00000000000A0007.quest_desc: [
+		"Every skyfarer looks the part before they fly."
+		"Obtain aviator goggles. Now look the part. Now learn to fly."
+	]
+	quest.00000000000A0007.title: "Suit Up"
+	quest.00000000000A0008.quest_desc: [
+		"Balloon volume is lift - more envelope beats more weight."
+		"Hold 4 envelopes. Lift secured. Strap them to the hull."
+	]
+	quest.00000000000A0008.title: "First Lift"
+	quest.00000000000A0009.quest_desc: [
+		"Encased-shaft envelopes stiffen the hull and carry your drive."
+		"Hold 2. A spine and a spin."
+	]
+	quest.00000000000A0009.title: "Spine"
+	quest.00000000000A000A.quest_desc: [
+		"Craft a wooden propeller. Push the air and move."
+		"Thrust, at last."
+	]
+	quest.00000000000A000A.title: "Thrust"
+	quest.00000000000A000B.quest_desc: [
+		"Propeller bearings transfer spin from your drive to the props."
+		"Hold 2. Now it can hold attitude."
+	]
+	quest.00000000000A000B.title: "Bearings"
+	quest.00000000000A000C.quest_desc: [
+		"Obtain a gyroscopic propeller bearing. Keep the ship level in the wind."
+		"Stable. Now climb."
+	]
+	quest.00000000000A000C.title: "Gyro"
+	quest.00000000000A000D.quest_desc: [
+		"Obtain an adjustable burner. Trim altitude up and down on the fly."
+		"You control the sky now."
+	]
+	quest.00000000000A000D.title: "Burner"
+	quest.00000000000A000E.quest_desc: [
+		"Steam drives the heavy lifters when envelopes alone won't cut it."
+		"Hold 2 steam vents. Steam and stone."
+	]
+	quest.00000000000A000E.title: "Steam"
+	quest.00000000000A000F.quest_desc: [
+		"Levitite is the rare ore that lifts without balloons at all."
+		"Hold 4. Rare earth, rare lift."
+	]
+	quest.00000000000A000F.title: "Levitite"
+	quest.00000000000A0010.quest_desc: [
+		"Obtain pearlescent levitite. The hardest lift there is."
+		"Shine and altitude."
+	]
+	quest.00000000000A0010.title: "Pearlescent"
+	quest.00000000000A0011.quest_desc: [
+		"Craft a smart propeller. It does the thinking so you can fly."
+		"Smart, and armed."
+	]
+	quest.00000000000A0011.title: "Smart Prop"
+	quest.00000000000A0012.quest_desc: [
+		"Slay the Ender Dragon. Shoot the crystals first; beds explode in the End."
+		"SKYFARER. No elytra. Ever. Fly together."
+	]
+	quest.00000000000A0012.title: "Skyfarer"
+}

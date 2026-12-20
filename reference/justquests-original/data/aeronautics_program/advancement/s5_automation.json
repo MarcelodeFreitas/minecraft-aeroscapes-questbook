@@ -1,0 +1,14 @@
+{
+  "parent": "aeronautics_program:s4_power",
+  "display": {
+    "title": "Chapter 5 - Automation",
+    "description": "Craft two funnels. Let the machines carry your luggage.",
+    "icon": { "item": "create:andesite_funnel" }
+  },
+  "criteria": {
+    "has_funnels": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "items": [ "create:andesite_funnel", "create:brass_funnel" ], "count": { "min": 2 } } ] }
+    }
+  }
+}

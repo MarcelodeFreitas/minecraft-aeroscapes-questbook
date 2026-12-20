@@ -1,0 +1,31 @@
+{
+    "title":  "Chapter 2 - Alloy",
+    "description":  "Hold 4 andesite alloy.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:have_item",
+                           "item":  "create:andesite_alloy",
+                           "count":  4
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "create:andesite_alloy",
+                        "count":  2
+                    },
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "create:shaft",
+                        "count":  2
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "Machines wake up now."
+                    }
+                ],
+    "requires":  [
+                     "justquests:q1_first_logs"
+                 ]
+}

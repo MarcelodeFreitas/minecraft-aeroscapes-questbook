@@ -1,0 +1,26 @@
+{
+    "title":  "Chapter 12 - Gyro",
+    "description":  "Obtain a gyroscopic propeller bearing.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:have_item",
+                           "item":  "aeronautics:gyroscopic_propeller_bearing",
+                           "count":  1
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "aeronautics:adjustable_burner",
+                        "count":  1
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "Stable. Now climb."
+                    }
+                ],
+    "requires":  [
+                     "justquests:q11_bearing"
+                 ]
+}

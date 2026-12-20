@@ -1,0 +1,31 @@
+{
+    "title":  "Chapter 5 - Automation",
+    "description":  "Hold 2 funnels.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:have_item",
+                           "item":  "create:andesite_funnel",
+                           "count":  2
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "create:andesite_funnel",
+                        "count":  2
+                    },
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "create:brass_funnel",
+                        "count":  2
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "Free labor, unlocked."
+                    }
+                ],
+    "requires":  [
+                     "justquests:q4_power"
+                 ]
+}

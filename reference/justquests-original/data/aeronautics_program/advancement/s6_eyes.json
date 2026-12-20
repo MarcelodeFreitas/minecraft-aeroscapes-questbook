@@ -1,0 +1,14 @@
+{
+  "parent": "aeronautics_program:s5_automation",
+  "display": {
+    "title": "Chapter 6 - Eyes of the End",
+    "description": "Hold an eye of ender. The key that opens the last doorway.",
+    "icon": { "item": "minecraft:ender_eye" }
+  },
+  "criteria": {
+    "has_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "items": [ "minecraft:ender_eye" ], "count": { "min": 1 } } ] }
+    }
+  }
+}

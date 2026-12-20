@@ -1,0 +1,14 @@
+﻿{
+  "parent": "aeronautics_program:s2_alloy",
+  "display": {
+    "title": "Chapter 3 - Brass",
+    "description": "Produce 8 brass ingots (zinc + copper). Brass machines and airship fittings await.",
+    "icon": { "item": "create:brass_ingot" }
+  },
+  "criteria": {
+    "has_brass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "items": [ "create:brass_ingot" ], "count": { "min": 8 } } ] }
+    }
+  }
+}

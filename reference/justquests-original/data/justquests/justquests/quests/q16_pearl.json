@@ -1,0 +1,26 @@
+{
+    "title":  "Chapter 16 - Pearlescent",
+    "description":  "Obtain pearlescent levitite.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:have_item",
+                           "item":  "aeronautics:pearlescent_levitite",
+                           "count":  1
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "aeronautics:levitite",
+                        "count":  8
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "Shine and altitude."
+                    }
+                ],
+    "requires":  [
+                     "justquests:q15_levitite"
+                 ]
+}

@@ -1,0 +1,26 @@
+{
+    "title":  "Chapter 6 - Precision",
+    "description":  "Craft a precision mechanism.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:craft_item",
+                           "item":  "create:precision_mechanism",
+                           "count":  1
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "create:precision_mechanism",
+                        "count":  2
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "Nothing you build needs you twice."
+                    }
+                ],
+    "requires":  [
+                     "justquests:q5_automation"
+                 ]
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "aeronautics_program:s7_dragon",
+  "display": {
+    "title": "Chapter 8 - First Lift",
+    "description": "Obtain any aeronautics envelope. The balloon is the lungs of your ship.",
+    "icon": { "item": "aeronautics:white_envelope" }
+  },
+  "criteria": {
+    "has_envelope": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "items": [ "aeronautics:white_envelope", "aeronautics:black_envelope", "aeronautics:blue_envelope", "aeronautics:brown_envelope", "aeronautics:cyan_envelope", "aeronautics:gray_envelope", "aeronautics:green_envelope", "aeronautics:light_blue_envelope", "aeronautics:light_gray_envelope", "aeronautics:lime_envelope", "aeronautics:magenta_envelope", "aeronautics:orange_envelope", "aeronautics:pink_envelope", "aeronautics:purple_envelope", "aeronautics:red_envelope", "aeronautics:yellow_envelope" ], "count": { "min": 1 } } ] }
+    }
+  }
+}

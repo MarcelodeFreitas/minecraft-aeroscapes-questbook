@@ -1,0 +1,14 @@
+﻿{
+  "parent": "aeronautics_program:root",
+  "display": {
+    "title": "Chapter 1 - First Logs",
+    "description": "Gather 8 oak logs. The islands are dirt and stone - wood is your first import.",
+    "icon": { "item": "minecraft:oak_log" }
+  },
+  "criteria": {
+    "has_log": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "items": [ "minecraft:oak_log" ], "count": { "min": 8 } } ] }
+    }
+  }
+}

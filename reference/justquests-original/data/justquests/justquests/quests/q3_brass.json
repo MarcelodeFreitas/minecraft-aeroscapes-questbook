@@ -1,0 +1,31 @@
+{
+    "title":  "Chapter 3 - Brass",
+    "description":  "Hold 8 brass ingots.",
+    "category":  "aeronautics",
+    "objectives":  [
+                       {
+                           "type":  "justquests:have_item",
+                           "item":  "create:brass_ingot",
+                           "count":  8
+                       }
+                   ],
+    "rewards":  [
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "create:brass_ingot",
+                        "count":  4
+                    },
+                    {
+                        "type":  "justquests:give_item",
+                        "item":  "create:brass_hand",
+                        "count":  2
+                    },
+                    {
+                        "type":  "justquests:message",
+                        "message":  "The metal chain is complete."
+                    }
+                ],
+    "requires":  [
+                     "justquests:q2_alloy"
+                 ]
+}
