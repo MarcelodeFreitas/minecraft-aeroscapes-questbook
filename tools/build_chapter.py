@@ -111,13 +111,18 @@ def _parse_item(spec) -> tuple[str, int]:
 
 
 def _parse_table_id(spec) -> int:
-    """16-hex string containing a letter -> hex value; int/digit string -> decimal long."""
+    """16-hex string containing a letter -> hex value; int/digit string -> decimal long.
+
+    Returns snbt.Long so the emitted SNBT carries the ``L`` suffix: FTB Quests
+    reads ``table_id`` with ``CompoundTag.getLong`` (RandomReward bytecode) and
+    its own writer emits longs with ``L`` — a plain IntTag is the wrong type.
+    """
     if isinstance(spec, int):
-        return spec
+        return snbt.Long(spec)
     s = str(spec).strip()
     if HEX16.match(s) and re.search(r"[A-Fa-f]", s):
-        return int(s, 16)
-    return int(s)
+        return snbt.Long(int(s, 16))
+    return snbt.Long(int(s))
 
 
 def _build_tasks(tasks, filename: str, qkey: str) -> list[dict]:

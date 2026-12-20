@@ -106,6 +106,17 @@ def test_build_structure():
     assert len(all_ids) == len(set(all_ids)), "duplicate ids emitted"
 
 
+def test_table_id_emitted_as_nbt_long():
+    # FTB Quests reads reward table_id with CompoundTag.getLong (verified in
+    # RandomReward bytecode) and its own writer emits <n>L. A plain int would
+    # serialize as an IntTag — wrong NBT type for a getLong read.
+    _, _, text = _build()
+    ids = re.findall(r"table_id: (\S+)", text)
+    assert ids, "expected table_id rewards in the test chapter"
+    for tid in ids:
+        assert tid.endswith("L"), f"table_id must be an NBT long, got {tid}"
+
+
 def test_deterministic():
     a, la = build(DEFINITION)
     b, lb = build(DEFINITION)

@@ -12,8 +12,11 @@ Parsed values map to Python: compound->dict, list->list, string->str,
 int/long/byte/short->int, float/double->float, bool->bool.
 
 ``dumps`` emits newline-separated, tab-indented SNBT (the Skybound/FTB style).
-Numbers are re-emitted as plain ints and ``<repr>d`` doubles, which FTB accepts
-(functionally equivalent to the source's ``L``/``F``/``D`` tags).
+Plain ints emit without a suffix (FTB reads those fields with ``getInt``);
+wrap a value in :class:`Long` to emit the ``L`` suffix — FTB Quests writes
+``table_id`` (reward) and KillTask ``value`` as NBT longs and reads them with
+``getLong`` (verified against ftb-quests 2101.1.42 bytecode + Skybound files).
+Doubles emit as ``<repr>d``.
 """
 
 from __future__ import annotations
@@ -21,7 +24,23 @@ from __future__ import annotations
 import re
 from typing import Any
 
-__all__ = ["loads", "dumps"]
+__all__ = ["loads", "dumps", "Long"]
+
+
+class Long(int):
+    """int that dumps with the NBT long suffix (``L``).
+
+    FTB Quests reads some fields with ``CompoundTag.getLong`` (reward
+    ``table_id``, KillTask ``value``) and its own writer emits them as
+    ``<n>L`` — a plain int there would be an IntTag (wrong tag type).
+    ``loads`` round-trips ``<n>L`` back to a plain int, so Long-ness only
+    matters at emit time.
+    """
+
+    __slots__ = ()
+
+    def __repr__(self) -> str:  # pragma: no cover - debugging aid
+        return f"Long({int(self)})"
 
 # Characters that terminate an unquoted token (a number / bool value).
 _VALUE_TERMINATORS = set(",}]\r\n \t")
@@ -224,6 +243,9 @@ def _emit_scalar(v: Any) -> str:
     # bool must be checked before int (bool is a subclass of int in Python).
     if isinstance(v, bool):
         return "true" if v else "false"
+    # Long before int (Long is a subclass of int in Python).
+    if isinstance(v, Long):
+        return f"{int(v)}L"
     if isinstance(v, int):
         return str(v)
     if isinstance(v, float):

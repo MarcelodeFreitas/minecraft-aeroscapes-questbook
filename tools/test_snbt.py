@@ -60,3 +60,14 @@ def test_parses_skybound_style_no_commas():
     assert obj["icon"]["components"]["ftbquests:icon"] == "cas:textures/quest/sky_logo.png"
     assert obj["dependencies"] == ["AAA", "BBB"]
     assert obj["weight"] == 0.75
+
+
+def test_long_suffix():
+    # FTB Quests reads some fields with CompoundTag.getLong (reward table_id,
+    # KillTask value) and its own writer emits those as <n>L — an IntTag there
+    # is the wrong NBT type. snbt.Long pins the long tag through dumps().
+    out = snbt.dumps({"table_id": snbt.Long(12297829382473034410), "count": 8})
+    assert "table_id: 12297829382473034410L" in out
+    assert "count: 8" in out
+    assert "count: 8L" not in out  # plain ints stay plain (getInt fields)
+    assert snbt.loads(out) == {"table_id": 12297829382473034410, "count": 8}

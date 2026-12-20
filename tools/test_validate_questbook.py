@@ -1,4 +1,5 @@
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -151,6 +152,27 @@ def test_table_entries_validated(tmp_path):
     assert bad, problems
     # the valid table entry must not be flagged
     assert not any(p.kind == "unknown_item" and "create:brass_ingot" in p.detail for p in problems)
+
+
+def test_real_repo_table_ids_are_nbt_longs():
+    """Every table_id in the live book must be an NBT long (FTB reads it with
+    CompoundTag.getLong — verified in RandomReward bytecode; Skybound's own
+    files carry the L suffix). Plain ints are IntTags and must not ship."""
+    repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    chapters = os.path.join(repo, "quests", "chapters")
+    if not os.path.isdir(chapters):
+        import pytest
+        pytest.skip("no quest files yet")
+    bad = []
+    for name in sorted(os.listdir(chapters)):
+        if not name.endswith(".snbt"):
+            continue
+        with open(os.path.join(chapters, name), encoding="utf-8-sig") as fh:
+            text = fh.read()
+        for m in re.finditer(r"table_id: (\S+)", text):
+            if not m.group(1).endswith("L"):
+                bad.append(f"{name}: {m.group(1)}")
+    assert not bad, "table_id without L suffix:\n" + "\n".join(bad)
 
 
 def test_real_repo_validates_clean(tmp_path):
