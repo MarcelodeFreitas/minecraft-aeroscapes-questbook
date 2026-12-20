@@ -8,6 +8,7 @@
 				"B825DA3D986116D7"
 				"A830FD2983D8D5D0"
 				"A10B2DECBD38E319"
+				"6B9848CD1DA5B12E"
 			]
 			icon: {
 				id: "aeronautics:aviators_goggles"
@@ -352,8 +353,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 9.0d
-			y: 0.0d
+			x: 8.56d
+			y: 2.781d
 		}
 		{
 			dependencies: [
@@ -440,8 +441,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: -9.0d
+			x: 5.29d
+			y: -7.281d
 		}
 		{
 			dependencies: [
@@ -528,8 +529,94 @@
 					type: "checkmark"
 				}
 			]
-			x: -9.0d
-			y: -0.0d
+			x: -5.29d
+			y: -7.281d
+		}
+		{
+			dependencies: [
+				"C5F05E3BC6D0349C"
+				"E31CD69FF5317D78"
+				"2155D57CD145E293"
+				"16FDE5453C637615"
+				"419048DD31C127C6"
+				"D76ECEE6F5D7965E"
+				"75298BA25513433E"
+				"99AA038B061ACA64"
+				"7D9E6BD07F3C4DCF"
+				"26E519BE94369450"
+				"2B609F9625DFC809"
+				"1D40350E5B07A542"
+				"273574676595AB5A"
+				"72FAFC3C2C6C4C5F"
+				"08CE7811332D6A8E"
+				"01100E47119F9CD1"
+				"C29B780170B37640"
+				"4D2E97D378338CE7"
+				"A914664E215B83D5"
+				"384F49267DECC8D7"
+				"9C8C9544B2DF3883"
+				"6C29F9D94DA12821"
+				"DE580904EFF9D4A4"
+			]
+			icon: {
+				id: "supplementaries:wrench"
+			}
+			id: "6B9848CD1DA5B12E"
+			rewards: [
+				{
+					id: "2007305A4331D27D"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "B9C30CB01EC6DC5A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 16
+					id: "96E8C78B5D524843"
+					item: {
+						count: 1
+						id: "minecraft:stone_bricks"
+					}
+					type: "item"
+				}
+				{
+					count: 12
+					id: "AA6DC25124923109"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "032EB96C4F6A5DEE"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "C6D83275F4BFFB23"
+					table_id: 11653133406458563486
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "CCBC70DEB563E39B"
+					type: "checkmark"
+				}
+			]
+			x: -8.56d
+			y: 2.781d
 		}
 	]
 }

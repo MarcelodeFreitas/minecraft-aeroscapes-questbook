@@ -28,6 +28,8 @@
 	chapter.66F98B6CCBBBF2A2.title: " Create Crafts \\& Additions"
 	chapter.68AA10D59C4E7CEB.title: " Create Interiors"
 	chapter.68B7F182FD9B1699.title: "Create New Age"
+	chapter.696C37F39C9700F3.chapter_subtitle: "One cluster per mod — then build your sky-base."
+	chapter.696C37F39C9700F3.title: "Builder's Yard"
 	chapter.69CD8381B7BA00CF.title: "Create Teleporters"
 	chapter.714BED084D92B8FB.title: " &f&lWelcome&r&r"
 	chapter.765D19CDE84B954C.title: " Dyeable Components"
@@ -54,6 +56,8 @@
 		"When given rotational force, the Rope Winch winds attached rope in or out, raising and lowering whatever hangs from it. Pair it with a Rope Connector to link contraptions."
 	]
 	quest.00F44F4FA88A59F9.quest_subtitle: "Reels rope in and out"
+	quest.01100E47119F9CD1.quest_desc: "From oak to netherite — every door answers to you."
+	quest.01100E47119F9CD1.title: "Door Master"
 	quest.012DFCAD0BAAE1EC.quest_subtitle: "Decoration Block"
 	quest.0164D7D89151BAC5.quest_subtitle: "Decoration Block"
 	quest.016DE6F430DD8293.quest_desc: [
@@ -205,6 +209,7 @@
 		"It works exactly like the standard Tire - only the color changes. Craft a Tire together with green dye to make it."
 	]
 	quest.08C5D49B7352385A.quest_subtitle: "A Green-dyed Tire."
+	quest.08CE7811332D6A8E.title: "The Vault"
 	quest.08E454B4D7404865.quest_desc: [
 		"Longer barrels tighten the Shotgun's spread and extend its effective range, making it useful past point-blank."
 	]
@@ -475,6 +480,7 @@
 		"It works exactly like the standard Large Tire - only the color changes. Craft a Large Tire together with lime dye to make it."
 	]
 	quest.16EDF4808ED3BCDB.quest_subtitle: "A Lime-dyed Large Tire."
+	quest.16FDE5453C637615.title: "Lamplight"
 	quest.172BBA1DCEDD6B3A.quest_desc: [
 		"Flexible wirings that carry electrical current across your setup. They enable power transfer between generators, motors, energisers, and other energy devices"
 	]
@@ -618,6 +624,8 @@
 		"Obtained by energizing diamond"
 	]
 	quest.1D25F4E1ABD9FBC6.quest_subtitle: "Crafting item"
+	quest.1D40350E5B07A542.quest_desc: "Doors that slam, slide and impress. The aeronos door flies highest — fit it to your sky-base."
+	quest.1D40350E5B07A542.title: "Doors of Aeroscapes"
 	quest.1D4E2D891761080F.quest_desc: [
 		"Reactor Rods allow the nuclear reaction to take place."
 	]
@@ -673,6 +681,7 @@
 	quest.20E81D9330FA1564.title: "Navigation"
 	quest.212E674A67684837.quest_subtitle: "Decoration Block"
 	quest.21495368D43E2A78.quest_subtitle: "Decoration Block"
+	quest.2155D57CD145E293.title: "Rope Bridge"
 	quest.215D766150B54B17.quest_desc: [
 		"Holds wire for connecting low-current connectors. Right-click two connectors to string a wire between them while keeping the spool."
 	]
@@ -807,8 +816,10 @@
 		"Use the Data Link to connect components: radars to monitors, controllers to mounts, or whole networks together. Blue links mark a Radar Network, red links a Weapon Network."
 	]
 	quest.267D46D6C7A4135D.quest_subtitle: "Wires the radar network together"
+	quest.26E519BE94369450.title: "Iron Plate"
 	quest.26FC1ECA5BD96A5A.quest_subtitle: "Decoration Block"
 	quest.2714522D47F8DF76.quest_subtitle: "Decoration Block"
+	quest.273574676595AB5A.title: "Iron and Steel"
 	quest.27501BB6D880313F.quest_subtitle: "Decoration Block"
 	quest.27C77E7A13ADCD22.quest_desc: [
 		"An upgraded Electric Motor with more rotational force and stress capacity than the Basic Motor."
@@ -893,6 +904,8 @@
 	quest.2B3A70E34CB0CE21.quest_desc: [
 		"Automatically refills gadgets and armor that use fuel."
 	]
+	quest.2B609F9625DFC809.quest_desc: "Framed, thatched, glowing, plated — structure with character."
+	quest.2B609F9625DFC809.title: "Quark Architect"
 	quest.2B66C393EA75E762.quest_desc: [
 		"The pocket dimension remote sends players to a small room in a custom dimension made for testing or storing machines or blocks."
 	]
@@ -1190,6 +1203,7 @@
 		"The Revolver fires Revolver Rounds from a rotating cylinder, six shots before reloading. It accepts upgrades like long barrels, chamber belts and auto-fire."
 	]
 	quest.384E1F8C7B6B590B.quest_subtitle: "A six-shot repeating sidearm"
+	quest.384F49267DECC8D7.title: "Girders"
 	quest.385C311DDF5493DD.quest_desc: [
 		"It works exactly like the standard Small Tire - only the color changes. Craft a Small Tire together with cyan dye to make it."
 	]
@@ -1370,6 +1384,7 @@
 		"&nLimit Max Speed &r- Change max speed when traveling to a station."
 	]
 	quest.4181323BF72047A9.quest_subtitle: "Train Schedules are used to instruct non-player Train conductors."
+	quest.419048DD31C127C6.title: "Hearth and Home"
 	quest.41E21358995A0078.quest_desc: [
 		"Regenerative Casing slowly heals the wolf over time"
 	]
@@ -1665,6 +1680,7 @@
 	]
 	quest.4CD822763FCBF7EF.quest_subtitle: "Reads how fast you're moving"
 	quest.4CDC3999D9316A90.title: "Taste Test"
+	quest.4D2E97D378338CE7.title: "Nixie Dream"
 	quest.4D927A321278CF28.quest_desc: [
 		"A machine that extracts infinite underground ores when placed within a chunk that contains a vein. It must be fitted with a mechanical drill and powered with at least 30 RPM of rotational force (higher speeds increase production rate). The extracted raw ores are output using funnels and the machine auto‑stops at 16 internal units."
 	]
@@ -2269,6 +2285,8 @@
 	quest.6B8966D7EA9BB5FB.quest_desc: [
 		"Hand cranks with a cogwheel installed. Handy for gear ratios and tight spaces"
 	]
+	quest.6B9848CD1DA5B12E.quest_desc: "One cluster per mod — then build your sky-base."
+	quest.6B9848CD1DA5B12E.title: "Builder's Yard"
 	quest.6BC833A2D916A0DC.quest_desc: [
 		"Docking Connectors link in pairs: extend two toward each other, and once aligned they lock together into a rigid connection - perfect for docking ships or modular builds."
 	]
@@ -2277,6 +2295,8 @@
 	quest.6C049540C64342A8.quest_desc: [
 		"Create Slice \\& Dice enables a variety of features to create better compatibility between mostly &aFarmer's Delight&r and &6Create&r. While it is designed to work with &aFarmer's Delight&r, it does work without it and also adds some compatibility features for other mods."
 	]
+	quest.6C29F9D94DA12821.quest_desc: "Four disciplines, one foundation: quickslate underfoot, a frame against the clouds. Build it and claim it."
+	quest.6C29F9D94DA12821.title: "Build Your Sky-Base"
 	quest.6C806D3DFE3E3CA4.title: "Ratatouille!"
 	quest.6CD96328B7567F46.quest_desc: [
 		"The Mechanical Harvester will harvest all mature crops it comes in contact with while moving forward."
@@ -2447,6 +2467,7 @@
 		"Gatling Rounds feed the spinning barrels. The Piercing variant trades some impact for the ability to bore through armour."
 	]
 	quest.72A6685CACCD207B.quest_subtitle: "Ammunition for the Gatling"
+	quest.72FAFC3C2C6C4C5F.title: "The Glass House"
 	quest.7322A19FDA5B78E1.quest_desc: [
 		"The Valve Handle functions much like the Hand Crank, though the amount and direction it rotates with one use can be adjusted in its Value Settings Screen."
 	]
@@ -2518,6 +2539,8 @@
 	]
 	quest.74C8309747174D8C.quest_subtitle: "Shotgun capacity upgrade"
 	quest.7524EFB1D33B92E0.quest_subtitle: "Decoration Block"
+	quest.75298BA25513433E.quest_desc: "Glass with a frame is just architecture showing off. Do it."
+	quest.75298BA25513433E.title: "Framed Glass"
 	quest.752D65C71706BDE7.quest_subtitle: "Decoration Block"
 	quest.75383CA7EADFA8F5.quest_subtitle: "Decoration Block"
 	quest.7540DDBD4DB959BD.quest_subtitle: "Decoration Block"
@@ -2681,6 +2704,7 @@
 		"Use a deployer to put the Exhaust Pipe on the chassis."
 	]
 	quest.7D8A6959DA3F5E94.quest_subtitle: "Decoration Block"
+	quest.7D9E6BD07F3C4DCF.title: "Myalite Glow"
 	quest.7DBC2BE3FDC8A80F.quest_desc: [
 		"It works exactly like the standard Tire - only the color changes. Craft a Tire together with orange dye to make it."
 	]
@@ -2756,12 +2780,16 @@
 	quest.8F28746255EFDDD7.title: "Sweet Forage"
 	quest.944B7FF1DCA61756.quest_desc: "A farmer's tools become a cook's. Start with the board."
 	quest.944B7FF1DCA61756.title: "The Cutting Board"
+	quest.99AA038B061ACA64.title: "Thatch Roof"
 	quest.9B61CAB9AA0EE6B2.title: "Cabbage Patch"
+	quest.9C8C9544B2DF3883.quest_desc: "Tiles underfoot, girders overhead, nixie tubes glowing — finished."
+	quest.9C8C9544B2DF3883.title: "Yard Engineer"
 	quest.9F53B8B6BA4318AF.title: "Spice Route"
 	quest.A10B2DECBD38E319.quest_desc: "Automation feeds the sky — mass-produced meals."
 	quest.A10B2DECBD38E319.title: "The Create Kitchen"
 	quest.A830FD2983D8D5D0.quest_desc: "Till, forage, cook — the belly of Aeroscapes runs on it."
 	quest.A830FD2983D8D5D0.title: "From Soil to Table"
+	quest.A914664E215B83D5.title: "Brass and Light"
 	quest.ACFE9222BE697601.quest_desc: "The world grows food too. Forage what the wilds offer."
 	quest.ACFE9222BE697601.title: "Wild Harvest"
 	quest.AEAE1A221FBF283F.quest_desc: "Storage is half of logistics. Bag it, crate it, ship it."
@@ -2773,16 +2801,26 @@
 	quest.B9CE85C5A284D6E0.title: "Pearlescent Levitite"
 	quest.C1F55C985D049333.title: "Spice Routes"
 	quest.C263E34CC4573C02.title: "Squeeze Basin"
+	quest.C29B780170B37640.quest_desc: "Tiles, chairs, lamps and girders — the small parts that make a base feel finished."
+	quest.C29B780170B37640.title: "Tile Work"
 	quest.C39107D041C556BF.title: "Berry Picking"
 	quest.C4058F320632113D.quest_desc: "Envelope, thrust, burner and controls — assemble it all, fill the envelope with hot air, and leave the ground behind."
 	quest.C4058F320632113D.title: "First Airship"
 	quest.C5150DE0B9887B66.quest_desc: "Every field, every pot, every forager's prize — one table under the open sky. Claim the whole feast."
 	quest.C5150DE0B9887B66.title: "Feast of the Aeroscapes"
+	quest.C5F05E3BC6D0349C.quest_desc: "Every builder starts the same way: with tools in hand and a world of blocks to place."
+	quest.C5F05E3BC6D0349C.title: "Tools of the Trade"
 	quest.C7BB57EF617D1BAB.title: "Plate It"
+	quest.D76ECEE6F5D7965E.quest_desc: "Frames, ropes, lamps, hearths — the yard knows your name."
+	quest.D76ECEE6F5D7965E.title: "Yard Veteran"
 	quest.DE0A562B09E5E898.quest_desc: "One table, every cook's pride. Set it and carry it off."
 	quest.DE0A562B09E5E898.title: "The Long Table"
+	quest.DE580904EFF9D4A4.quest_desc: "The base is built, the lights are lit, the table is set. Welcome home — claim the whole wonder spread."
+	quest.DE580904EFF9D4A4.title: "Home in the Sky"
 	quest.E29521023C87C0A9.quest_desc: "Every industrial kitchen starts with heat. Build the oven."
 	quest.E29521023C87C0A9.title: "The Oven"
+	quest.E31CD69FF5317D78.quest_desc: "Timber frames turn stone walls into something that feels lived-in."
+	quest.E31CD69FF5317D78.title: "Timber Frame"
 	quest.E38A2F635242ECB5.title: "Golden Crate"
 	quest.F60B5394BA33B1E2.quest_desc: "Pot, skillet, stove — the kitchen breathes under your command."
 	quest.F60B5394BA33B1E2.title: "Sous Chef"
